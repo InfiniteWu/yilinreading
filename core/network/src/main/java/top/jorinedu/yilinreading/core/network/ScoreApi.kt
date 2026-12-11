@@ -45,7 +45,7 @@ class ScoreApi(
         val response = runCatching {
             client.post("$baseUrl/api/score?text=${text.encodeURLParameter()}") {
                 header("Authorization", "Bearer $token")
-                contentType(ContentType.parse("audio/ogg"))
+                contentType(ContentType.parse(audioContentType(audio)))
                 setBody(audio)
             }
         }.getOrElse { return ScoreOutcome.Failure("网络连接失败，请稍后重试") }
@@ -56,6 +56,23 @@ class ScoreApi(
             return ScoreOutcome.Failure(errorMessage(response.status.value, body))
         }
         return parseScore(body)
+    }
+
+    /** App 用裸 PCM（raw），网页兼容链路仍可能传 Ogg/WebM；按魔数判断。 */
+    private fun audioContentType(audio: ByteArray): String {
+        if (audio.size >= 4) {
+            if (audio[0] == 0x4f.toByte() && audio[1] == 0x67.toByte() &&
+                audio[2] == 0x67.toByte() && audio[3] == 0x53.toByte()
+            ) {
+                return "audio/ogg"
+            }
+            if (audio[0] == 0x1a.toByte() && audio[1] == 0x45.toByte() &&
+                audio[2] == 0xdf.toByte() && audio[3] == 0xa3.toByte()
+            ) {
+                return "audio/webm"
+            }
+        }
+        return "audio/raw"
     }
 
     internal fun parseScore(body: String): ScoreOutcome {

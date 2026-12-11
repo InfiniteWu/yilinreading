@@ -104,7 +104,9 @@ class ShadowingController(
     }
 
     fun score() {
-        val file = recordFile?.takeIf { it.exists() } ?: return
+        val wav = recordFile?.takeIf { it.exists() } ?: return
+        val key = recordKey ?: return
+        val rawFile = rawFileFor(key).takeIf { it.exists() } ?: wav
         scoreJob?.cancel()
         _state.update { it.copy(scoring = true, error = null, score = null) }
         scoreJob = scope.launch {
@@ -118,7 +120,7 @@ class ShadowingController(
                 }
                 return@launch
             }
-            val bytes = withContext(Dispatchers.IO) { runCatching { file.readBytes() }.getOrNull() }
+            val bytes = withContext(Dispatchers.IO) { runCatching { rawFile.readBytes() }.getOrNull() }
             if (bytes == null) {
                 _state.update { it.copy(scoring = false, error = "读取录音失败，请重录") }
                 return@launch
@@ -215,7 +217,10 @@ class ShadowingController(
     }
 
     private fun recordFileFor(key: String): File =
-        File(File(context.cacheDir, "shadowing"), "${key.replace('/', '_').replace(':', '_')}.ogg")
+        File(recordDir(), "${key.replace('/', '_').replace(':', '_')}.wav")
+
+    private fun rawFileFor(key: String): File =
+        File(recordDir(), "${key.replace('/', '_').replace(':', '_')}.raw")
 
     private fun recordDir(): File = File(context.cacheDir, "shadowing").apply { mkdirs() }
 }
