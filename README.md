@@ -1,4 +1,4 @@
-# yilinreading
+# <img src="docs/icon/icon.svg" width="72" alt="icon"> yilinreading
 
 译林初中英语跟读系统的 **Android 版**（Jetpack Compose）。
 
@@ -18,6 +18,12 @@
   （播放器为前台 ExoPlayer，底部 `◀◀ / ▶❚❚ / ▶▶`）。
 - 已实现：跟读（录音/回放/对比/静音检测）+ 登录 + AI 评分（讯飞 SUNTONE，真机实测 92 分）。
 - 安全与体积：登录 token 经 Android Keystore AES/GCM 加密后落盘；Release（R8 + 资源压缩）约 **4.6 MB**。
+
+## 图标
+
+![icon](docs/icon/icon-512.png)
+
+设计稿见 `docs/icon/icon.svg`（自适应图标前景 `icon-foreground.svg`）。
 
 ## 界面
 
