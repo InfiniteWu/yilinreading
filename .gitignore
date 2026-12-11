@@ -1,0 +1,23 @@
+# 音频资源：体积大且版权归出版社，与原项目保持一致，不纳入 Git。
+# 用 transcode.sh 从源 mp3 重新生成即可。
+audio/
+
+# Android / Gradle 构建产物
+.gradle-home/
+.gradle/
+build/
+local.properties
+.android-sdk/
+*.apk
+*.aab
+.idea/
+captures/
+.kotlin/
+
+# 编辑器 / 系统文件
+.DS_Store
+*.log
+
+# wrangler 本地状态
+.wrangler/
+.wrangler-config/

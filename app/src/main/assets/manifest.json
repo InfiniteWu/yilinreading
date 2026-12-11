@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "7a",
+      "grade": "7",
+      "volume": "A",
+      "title": "译林版初中英语 七年级上册",
+      "edition": "译林版",
+      "contentPath": "books/7a/content.json",
+      "phonemesPath": "books/7a/phonemes.json",
+      "audioManifest": "books/7a/audio-manifest.json",
+      "audioBase": "https://reading-audio.jorinedu.top/books/7a/audio/",
+      "contentVersion": 2,
+      "audioBytes": 32259699,
+      "cover": null
+    }
+  ]
+}

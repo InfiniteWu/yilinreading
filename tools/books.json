@@ -1,0 +1,26 @@
+{
+  "//": "每新增一本书，在 books 数组里登记一行；App 与 Worker 代码都不需要改。路径相对本仓库根目录。",
+  "sourceDir": "../yilin-grade7A",
+  "outputDir": "content",
+  "audioDir": "audio",
+  "appManifestPath": "app/src/main/assets/manifest.json",
+  "audioBase": "https://reading-audio.jorinedu.top",
+  "r2": {
+    "bucket": "yilin-grade7a-audio",
+    "accountId": "ec250cb47a473b15b7801f8a93bcecfe"
+  },
+  "books": [
+    {
+      "id": "7a",
+      "grade": "7",
+      "volume": "A",
+      "title": "译林版初中英语 七年级上册",
+      "edition": "译林版",
+      "contentVersion": 2,
+      "source": {
+        "data": "data.js",
+        "phonemes": "phonemes.js"
+      }
+    }
+  ]
+}
