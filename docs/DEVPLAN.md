@@ -348,6 +348,9 @@ DO 增加 `uid` 维度：全局 500/天 + 每 IP 200/天（不变）+ **每用�
 - [x] `ScoreApiLiveTest`：用真实 token + Ogg 音频直连线上 worker，验证 Ktor 链路与解析（`plosion` 对象数组兼容）
 - [x] WAF 速率规则已配置：`/api/app-login` 5 次/10 秒、Block 10 秒（免费版粒度），实测 429 生效
 - [ ] Keystore 加密 token（当前明文 DataStore）
+- [x] **新增书零代码验证**：导出脚本新增 `--config`，用临时 `7b` 配置跑通（manifest 出现 2 本书、`books/7a` 与 `books/7b` 路径/audioBase 各自独立）；
+      `core:data` 增加多书书单解析单测（2 本、未知字段兼容）
+- [x] **提交并推送**：`yilinreading@112e849`（main）、共享 Worker 仓库 `yilin-grade7A@847e0fd`（suntone）
 - [ ] 首启空态与网络错误态细化
 - [ ] 单元测试：ManifestRepository / BookContentRepository / BookAudioManager（fake ContentApi）
 
