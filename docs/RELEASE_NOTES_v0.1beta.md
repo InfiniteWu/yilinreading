@@ -13,7 +13,7 @@
 
 ### 安装
 
-1. 下载 `yilinreading-v0.1beta.apk`
+1. 下载 `yilinreader-v0.1beta.apk`
 2. 允许安装未知来源应用后安装
 3. 首次打开下载音频包（约 31 MB）
 
