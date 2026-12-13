@@ -17,9 +17,75 @@
       "title": "译林版初中英语 七年级上册",
       "edition": "译林版",
       "contentVersion": 2,
+      "audioFormat": "m4a",
+      "audioDir": "audio",
       "source": {
         "data": "data.js",
         "phonemes": "phonemes.js"
+      }
+    },
+    {
+      "id": "7b",
+      "grade": "7",
+      "volume": "B",
+      "title": "译林版初中英语 七年级下册",
+      "edition": "译林版",
+      "contentVersion": 1,
+      "audioBasePath": "books/7b/",
+      "audioVersion": "16k",
+      "audioDir": "../yilin-grade7A/audio/books/7b",
+      "source": {
+        "data": "data/7b.js",
+        "dataGlobal": "BOOK_DATA",
+        "phonemes": "phonemes-extra.js"
+      }
+    },
+    {
+      "id": "8a",
+      "grade": "8",
+      "volume": "A",
+      "title": "译林版初中英语 八年级上册",
+      "edition": "译林版",
+      "contentVersion": 1,
+      "audioBasePath": "books/8a/",
+      "audioVersion": "16k",
+      "audioDir": "../yilin-grade7A/audio/books/8a",
+      "source": {
+        "data": "data/8a.js",
+        "dataGlobal": "BOOK_DATA",
+        "phonemes": "phonemes-extra.js"
+      }
+    },
+    {
+      "id": "8b",
+      "grade": "8",
+      "volume": "B",
+      "title": "译林版初中英语 八年级下册",
+      "edition": "译林版",
+      "contentVersion": 1,
+      "audioBasePath": "books/8b/",
+      "audioVersion": "16k",
+      "audioDir": "../yilin-grade7A/audio/books/8b",
+      "source": {
+        "data": "data/8b.js",
+        "dataGlobal": "BOOK_DATA",
+        "phonemes": "phonemes-extra.js"
+      }
+    },
+    {
+      "id": "9a",
+      "grade": "9",
+      "volume": "A",
+      "title": "译林版初中英语 九年级上册",
+      "edition": "译林版",
+      "contentVersion": 1,
+      "audioBasePath": "books/9a/",
+      "audioVersion": "16k",
+      "audioDir": "../yilin-grade7A/audio/books/9a",
+      "source": {
+        "data": "data/9a.js",
+        "dataGlobal": "BOOK_DATA",
+        "phonemes": "phonemes-extra.js"
       }
     }
   ]

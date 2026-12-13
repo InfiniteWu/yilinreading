@@ -26,6 +26,8 @@ enum class ShadowingPlayback { None, Original, Mine }
 data class ShadowingUiState(
     val visible: Boolean = false,
     val lineText: String = "",
+    /** 当前句子的逐句音素（含 "|" 词边界），用于面板中按词分组展示。 */
+    val phonemes: List<String> = emptyList(),
     val isRecording: Boolean = false,
     val amplitude: Float = 0f,
     val hasRecording: Boolean = false,
@@ -59,7 +61,7 @@ class ShadowingController(
     private var playJob: Job? = null
     private var scoreJob: Job? = null
 
-    fun open(lineText: String, originalUri: Uri, key: String) {
+    fun open(lineText: String, originalUri: Uri, key: String, phonemes: List<String> = emptyList()) {
         stopEverything()
         recordKey = key
         original = originalUri
@@ -67,6 +69,7 @@ class ShadowingController(
         _state.value = ShadowingUiState(
             visible = true,
             lineText = lineText,
+            phonemes = phonemes,
             hasRecording = recordFile != null,
         )
     }

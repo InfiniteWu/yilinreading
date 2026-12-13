@@ -1,0 +1,1520 @@
+{
+  "version": 1,
+  "bookId": "8b",
+  "sections": [
+    {
+      "id": "welcome",
+      "name": "导入",
+      "en": "Welcome"
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "en": "Reading"
+    },
+    {
+      "id": "integration",
+      "name": "综合",
+      "en": "Integration"
+    },
+    {
+      "id": "words",
+      "name": "生词",
+      "en": "Word list"
+    }
+  ],
+  "units": [
+    {
+      "no": 1,
+      "title": "Past and present",
+      "titleCn": "过去与现在",
+      "words": [
+        {
+          "en": "underground",
+          "pos": "n.",
+          "cn": "地铁",
+          "phonetic": "/ˈʌndəɡraʊnd/",
+          "example": "Now it is common to take a bus, a taxi or the underground.",
+          "audio": "words/u1/underground.mp3",
+          "exampleAudio": "words/u1/example/underground.mp3"
+        },
+        {
+          "en": "speed",
+          "pos": "n.",
+          "cn": "速度",
+          "phonetic": "/spiːd/",
+          "example": "Since the late 1970s, Shenzhen has developed at an amazing speed.",
+          "audio": "words/u1/speed.mp3",
+          "exampleAudio": "words/u1/example/speed.mp3"
+        },
+        {
+          "en": "high-speed train",
+          "pos": "n.",
+          "cn": "高速列车",
+          "phonetic": "",
+          "example": "I go to Beijing by high-speed train.",
+          "audio": "words/u1/high-speed_train.mp3",
+          "exampleAudio": "words/u1/example/high-speed_train.mp3"
+        },
+        {
+          "en": "used to",
+          "pos": "modal v.",
+          "cn": "曾经",
+          "phonetic": "",
+          "example": "I <r>|used to<r> go to school by bike.",
+          "audio": "words/u1/used_to.mp3",
+          "exampleAudio": "words/u1/example/used_to.mp3"
+        },
+        {
+          "en": "crowded",
+          "pos": "adj.",
+          "cn": "拥挤的",
+          "phonetic": "/ˈkraʊdɪd/",
+          "example": "When I was young, there were only a few buses, and they were always crowded.",
+          "audio": "words/u1/crowded.mp3",
+          "exampleAudio": "words/u1/example/crowded.mp3"
+        },
+        {
+          "en": "convenient",
+          "pos": "adj.",
+          "cn": "方便的",
+          "phonetic": "/kənˈviːniənt/",
+          "example": "Really? But now they are comfortable and convenient.",
+          "audio": "words/u1/convenient.mp3",
+          "exampleAudio": "words/u1/example/convenient.mp3"
+        },
+        {
+          "en": "innovation",
+          "pos": "n.",
+          "cn": "创新",
+          "phonetic": "/ˌɪnəˈveɪʃn/",
+          "example": "Innovation lies at the heart of the city.",
+          "audio": "words/u1/innovation.mp3",
+          "exampleAudio": "words/u1/example/innovation.mp3"
+        },
+        {
+          "en": "southern",
+          "pos": "adj.",
+          "cn": "南部的，南方的",
+          "phonetic": "/ˈsʌðən/",
+          "example": "In just over 40 years, Shenzhen, a city in southern China, has developed from a fishing village into a top high-tech city.",
+          "audio": "words/u1/southern.mp3",
+          "exampleAudio": "words/u1/example/southern.mp3"
+        },
+        {
+          "en": "high-tech",
+          "pos": "adj.",
+          "cn": "高科技的（尤指电子方面）",
+          "phonetic": "/ˌhaɪ ˈtek/",
+          "example": "In just over 40 years, Shenzhen, a city in southern China, has developed from a fishing village into a top high-tech city.",
+          "audio": "words/u1/high-tech.mp3",
+          "exampleAudio": "words/u1/example/high-tech.mp3"
+        },
+        {
+          "en": "pioneer",
+          "pos": "n.",
+          "cn": "先锋，先驱",
+          "phonetic": "/ˌpaɪəˈnɪə(r)/",
+          "example": "A pioneer in China's reform and opening-up, Shenzhen has attracted people from across the world.",
+          "audio": "words/u1/pioneer.mp3",
+          "exampleAudio": "words/u1/example/pioneer.mp3"
+        },
+        {
+          "en": "reform",
+          "pos": "n.",
+          "cn": "改革",
+          "phonetic": "/rɪˈfɔːm/",
+          "example": "A pioneer in China's reform and opening-up, Shenzhen has attracted people from across the world.",
+          "audio": "words/u1/reform.mp3",
+          "exampleAudio": "words/u1/example/reform.mp3"
+        },
+        {
+          "en": "at the heart of",
+          "pos": "",
+          "cn": "在……的核心",
+          "phonetic": "",
+          "example": "Innovation lies <r>|at the heart of<r> the city.",
+          "audio": "words/u1/at_the_heart_of.mp3",
+          "exampleAudio": "words/u1/example/at_the_heart_of.mp3"
+        },
+        {
+          "en": "technology",
+          "pos": "n.",
+          "cn": "<r>¤(= tech)<r> 技术",
+          "phonetic": "/tekˈnɒlədʒi/",
+          "example": "It has risen to become an important centre for technology industries in the world and is home to many tech giants.",
+          "audio": "words/u1/technology.mp3",
+          "exampleAudio": "words/u1/example/technology.mp3"
+        },
+        {
+          "en": "industry",
+          "pos": "n.",
+          "cn": "行业；工业",
+          "phonetic": "/ˈɪndəstri/",
+          "example": "It has risen to become an important centre for technology industries in the world and is home to many tech giants.",
+          "audio": "words/u1/industry.mp3",
+          "exampleAudio": "words/u1/example/industry.mp3"
+        },
+        {
+          "en": "giant",
+          "pos": "n.",
+          "cn": "大公司；巨人，庞然大物",
+          "phonetic": "/ˈdʒaɪənt/",
+          "example": "It has risen to become an important centre for technology industries in the world and is home to many tech giants.",
+          "audio": "words/u1/giant.mp3",
+          "exampleAudio": "words/u1/example/giant.mp3"
+        },
+        {
+          "en": "lead",
+          "pos": "vt. & vi.",
+          "cn": "引领；领导",
+          "phonetic": "/liːd/",
+          "example": "Today, it is leading the move from “Made in China” to “Created in China”.",
+          "audio": "words/u1/lead.mp3",
+          "exampleAudio": "words/u1/example/lead.mp3"
+        },
+        {
+          "en": "move",
+          "pos": "n.",
+          "cn": "改变，转变",
+          "phonetic": "/muːv/",
+          "example": "Today, it is leading the move from “Made in China” to “Created in China”.",
+          "audio": "words/u1/move.mp3",
+          "exampleAudio": "words/u1/example/move.mp3"
+        },
+        {
+          "en": "wealth",
+          "pos": "n.",
+          "cn": "财富；富有",
+          "phonetic": "/welθ/",
+          "example": "It offers a wealth of cultural facilities.",
+          "audio": "words/u1/wealth.mp3",
+          "exampleAudio": "words/u1/example/wealth.mp3"
+        },
+        {
+          "en": "a wealth of",
+          "pos": "",
+          "cn": "大量的，丰富的",
+          "phonetic": "",
+          "example": "It offers a wealth of cultural facilities.",
+          "audio": "words/u1/a_wealth_of.mp3",
+          "exampleAudio": "words/u1/example/a_wealth_of.mp3"
+        },
+        {
+          "en": "facility",
+          "pos": "n.",
+          "cn": "设施，设备",
+          "phonetic": "/fəˈsɪləti/",
+          "example": "It offers a wealth of cultural facilities.",
+          "audio": "words/u1/facility.mp3",
+          "exampleAudio": "words/u1/example/facility.mp3"
+        },
+        {
+          "en": "as well as",
+          "pos": "",
+          "cn": "除……之外，也，还",
+          "phonetic": "",
+          "example": "It offers a wealth of cultural facilities, as well as many excellent cultural and educational activities.",
+          "audio": "words/u1/as_well_as.mp3",
+          "exampleAudio": "words/u1/example/as_well_as.mp3"
+        },
+        {
+          "en": "excellent",
+          "pos": "adj.",
+          "cn": "优秀的，杰出的",
+          "phonetic": "/ˈeksələnt/",
+          "example": "It offers a wealth of cultural facilities, as well as many excellent cultural and educational activities.",
+          "audio": "words/u1/excellent.mp3",
+          "exampleAudio": "words/u1/example/excellent.mp3"
+        },
+        {
+          "en": "educational",
+          "pos": "adj.",
+          "cn": "教育的，有关教育的",
+          "phonetic": "/ˌedʒuˈkeɪʃənl/",
+          "example": "It offers a wealth of cultural facilities, as well as many excellent cultural and educational activities.",
+          "audio": "words/u1/educational.mp3",
+          "exampleAudio": "words/u1/example/educational.mp3"
+        },
+        {
+          "en": "honour",
+          "pos": "n.",
+          "cn": "荣誉",
+          "phonetic": "/ˈɒnə(r)/",
+          "example": "Moreover, the city has won an honour from UNESCO for being a role model in encouraging reading among the public.",
+          "audio": "words/u1/honour.mp3",
+          "exampleAudio": "words/u1/example/honour.mp3"
+        },
+        {
+          "en": "public",
+          "pos": "n.",
+          "cn": "民众",
+          "phonetic": "/ˈpʌblɪk/",
+          "example": "Moreover, the city has won an honour from UNESCO for being a role model in encouraging reading among the public.",
+          "audio": "words/u1/public.mp3",
+          "exampleAudio": "words/u1/example/public.mp3"
+        },
+        {
+          "en": "citizen",
+          "pos": "n.",
+          "cn": "居民，市民；公民",
+          "phonetic": "/ˈsɪtɪzn/",
+          "example": "Shenzhen is working to improve the quality of life for its citizens as well.",
+          "audio": "words/u1/citizen.mp3",
+          "exampleAudio": "words/u1/example/citizen.mp3"
+        },
+        {
+          "en": "greenway",
+          "pos": "n.",
+          "cn": "绿道",
+          "phonetic": "/ˈɡriːnweɪ/",
+          "example": "The city has over 1,000 parks and more than 3,000 kilometres of <r>|greenways<r>.",
+          "audio": "words/u1/greenway.mp3",
+          "exampleAudio": "words/u1/example/greenway.mp3"
+        },
+        {
+          "en": "electric",
+          "pos": "adj.",
+          "cn": "电动的",
+          "phonetic": "/ɪˈlektrɪk/",
+          "example": "Electric buses produce less air pollution and make little noise.",
+          "audio": "words/u1/electric.mp3",
+          "exampleAudio": "words/u1/example/electric.mp3"
+        },
+        {
+          "en": "planner",
+          "pos": "n.",
+          "cn": "设计者，规划者",
+          "phonetic": "/ˈplænə(r)/",
+          "example": "“Electric buses produce less air pollution and make little noise,” said a city <r>|planner<r>.",
+          "audio": "words/u1/planner.mp3",
+          "exampleAudio": "words/u1/example/planner.mp3"
+        },
+        {
+          "en": "since",
+          "pos": "prep. & conj.",
+          "cn": "自……以来",
+          "phonetic": "/sɪns/",
+          "example": "Since the late 1970s, Shenzhen has developed at an amazing speed.",
+          "audio": "words/u1/since.mp3",
+          "exampleAudio": "words/u1/example/since.mp3"
+        },
+        {
+          "en": "development",
+          "pos": "n.",
+          "cn": "发展，成长",
+          "phonetic": "/dɪˈveləpmənt/",
+          "example": "Shenzhen has developed at an amazing speed and has become a symbol of China's development.",
+          "audio": "words/u1/development.mp3",
+          "exampleAudio": "words/u1/example/development.mp3"
+        },
+        {
+          "en": "pioneering",
+          "pos": "adj.",
+          "cn": "开拓性的",
+          "phonetic": "/ˌpaɪəˈnɪərɪŋ/",
+          "example": "The city's pioneering spirit, together with the hard work and creativity of its citizens, is certainly the key to its success.",
+          "audio": "words/u1/pioneering.mp3",
+          "exampleAudio": "words/u1/example/pioneering.mp3"
+        },
+        {
+          "en": "creativity",
+          "pos": "n.",
+          "cn": "创造力",
+          "phonetic": "/ˌkriːeɪˈtɪvəti/",
+          "example": "The city's pioneering spirit, together with the hard work and creativity of its citizens, is certainly the key to its success.",
+          "audio": "words/u1/creativity.mp3",
+          "exampleAudio": "words/u1/example/creativity.mp3"
+        },
+        {
+          "en": "certainly",
+          "pos": "adv.",
+          "cn": "无疑，肯定",
+          "phonetic": "/ˈsɜːtnli/",
+          "example": "The city's pioneering spirit, together with the hard work and creativity of its citizens, is certainly the key to its success.",
+          "audio": "words/u1/certainly.mp3",
+          "exampleAudio": "words/u1/example/certainly.mp3"
+        },
+        {
+          "en": "key",
+          "pos": "n.",
+          "cn": "关键；键，琴键",
+          "phonetic": "/kiː/",
+          "example": "The city's pioneering spirit, together with the hard work and creativity of its citizens, is certainly the key to its success.",
+          "audio": "words/u1/key.mp3",
+          "exampleAudio": "words/u1/example/key.mp3"
+        },
+        {
+          "en": "make a living",
+          "pos": "",
+          "cn": "谋生",
+          "phonetic": "",
+          "example": "In the past, most families made a living by fishing.",
+          "audio": "words/u1/make_a_living.mp3",
+          "exampleAudio": "words/u1/example/make_a_living.mp3"
+        },
+        {
+          "en": "world-famous",
+          "pos": "adj.",
+          "cn": "举世闻名的",
+          "phonetic": "/ˌwɜːld ˈfeɪməs/",
+          "example": "Shenzhen has become a world-famous city.",
+          "audio": "words/u1/world-famous.mp3",
+          "exampleAudio": "words/u1/example/world-famous.mp3"
+        },
+        {
+          "en": "transport",
+          "pos": "n.",
+          "cn": "交通运输系统",
+          "phonetic": "/ˈtrænspɔːt/",
+          "example": "Transport has also improved a lot.",
+          "audio": "words/u1/transport.mp3",
+          "exampleAudio": "words/u1/example/transport.mp3"
+        },
+        {
+          "en": "recently",
+          "pos": "adv.",
+          "cn": "最近",
+          "phonetic": "/ˈriːsntli/",
+          "example": "Recently, the air in our town has improved a lot.",
+          "audio": "words/u1/recently.mp3",
+          "exampleAudio": "words/u1/example/recently.mp3"
+        },
+        {
+          "en": "already",
+          "pos": "adv.",
+          "cn": "已经，早已",
+          "phonetic": "/ɔːlˈredi/",
+          "example": "Some people in the countryside have already moved to new buildings.",
+          "audio": "words/u1/already.mp3",
+          "exampleAudio": "words/u1/example/already.mp3"
+        },
+        {
+          "en": "yet",
+          "pos": "adv.",
+          "cn": "尚，还；迄今",
+          "phonetic": "/jet/",
+          "example": "I have not visited the museum yet.",
+          "audio": "words/u1/yet.mp3",
+          "exampleAudio": "words/u1/example/yet.mp3"
+        },
+        {
+          "en": "reporter",
+          "pos": "n.",
+          "cn": "记者",
+          "phonetic": "/rɪˈpɔːtə(r)/",
+          "example": "A reporter is interviewing a foreigner who has lived in Shenzhen for many years.",
+          "audio": "words/u1/reporter.mp3",
+          "exampleAudio": "words/u1/example/reporter.mp3"
+        },
+        {
+          "en": "line",
+          "pos": "n.",
+          "cn": "交通线；线（条）；行，列",
+          "phonetic": "/laɪn/",
+          "example": "There are more underground lines now.",
+          "audio": "words/u1/line.mp3",
+          "exampleAudio": "words/u1/example/line.mp3"
+        },
+        {
+          "en": "step",
+          "pos": "vi.",
+          "cn": "迈步，踩，踏，行走",
+          "phonetic": "/step/",
+          "example": "When you step onto the wide, clean roads of Starlight Village, you will see rows of new houses, tall trees and beautiful flowers.",
+          "audio": "words/u1/step.mp3",
+          "exampleAudio": "words/u1/example/step.mp3"
+        },
+        {
+          "en": "wide",
+          "pos": "adj.",
+          "cn": "宽的，宽阔的",
+          "phonetic": "/waɪd/",
+          "example": "When you step onto the wide, clean roads of Starlight Village, you will see rows of new houses, tall trees and beautiful flowers.",
+          "audio": "words/u1/wide.mp3",
+          "exampleAudio": "words/u1/example/wide.mp3"
+        },
+        {
+          "en": "row",
+          "pos": "n.",
+          "cn": "一排，一列，一行",
+          "phonetic": "/rəʊ/",
+          "example": "When you step onto the wide, clean roads of Starlight Village, you will see rows of new houses, tall trees and beautiful flowers.",
+          "audio": "words/u1/row.mp3",
+          "exampleAudio": "words/u1/example/row.mp3"
+        },
+        {
+          "en": "muddy",
+          "pos": "adj.",
+          "cn": "泥泞的",
+          "phonetic": "/ˈmʌdi/",
+          "example": "However, 40 years ago, the roads here were narrow and muddy, and some of the houses were old and broken.",
+          "audio": "words/u1/muddy.mp3",
+          "exampleAudio": "words/u1/example/muddy.mp3"
+        },
+        {
+          "en": "villager",
+          "pos": "n.",
+          "cn": "村民",
+          "phonetic": "/ˈvɪlɪdʒə(r)/",
+          "example": "Li Ming is a local villager.",
+          "audio": "words/u1/villager.mp3",
+          "exampleAudio": "words/u1/example/villager.mp3"
+        },
+        {
+          "en": "recent",
+          "pos": "adj.",
+          "cn": "近来的，新近的",
+          "phonetic": "/ˈriːsnt/",
+          "example": "The roads in the village have improved a lot in recent years.",
+          "audio": "words/u1/recent.mp3",
+          "exampleAudio": "words/u1/example/recent.mp3"
+        },
+        {
+          "en": "hopeful",
+          "pos": "adj.",
+          "cn": "抱有希望，满怀希望",
+          "phonetic": "/ˈhəʊpfl/",
+          "example": "Most families have built beautiful houses, and we feel hopeful about the future.",
+          "audio": "words/u1/hopeful.mp3",
+          "exampleAudio": "words/u1/example/hopeful.mp3"
+        },
+        {
+          "en": "guest",
+          "pos": "n.",
+          "cn": "旅客，房客；客人",
+          "phonetic": "/ɡest/",
+          "example": "Mr Wang opened a guest house three years ago.",
+          "audio": "words/u1/guest.mp3",
+          "exampleAudio": "words/u1/example/guest.mp3"
+        },
+        {
+          "en": "guest house",
+          "pos": "n.",
+          "cn": "小旅馆",
+          "phonetic": "",
+          "example": "Mr Wang opened a guest house three years ago.",
+          "audio": "words/u1/guest_house.mp3",
+          "exampleAudio": "words/u1/example/guest_house.mp3"
+        },
+        {
+          "en": "tourism",
+          "pos": "n.",
+          "cn": "旅游业，观光业",
+          "phonetic": "/ˈtʊərɪzəm/",
+          "example": "Tourism helps develop the village a lot.",
+          "audio": "words/u1/tourism.mp3",
+          "exampleAudio": "words/u1/example/tourism.mp3"
+        },
+        {
+          "en": "empty",
+          "pos": "adj.",
+          "cn": "空的",
+          "phonetic": "/ˈempti/",
+          "example": "Did you know that area used to be an empty field?",
+          "audio": "words/u1/empty.mp3",
+          "exampleAudio": "words/u1/example/empty.mp3"
+        },
+        {
+          "en": "public",
+          "pos": "adj.",
+          "cn": "公共的；公众的",
+          "phonetic": "/ˈpʌblɪk/",
+          "example": "In public places, people are polite enough to keep their voices down.",
+          "audio": "words/u1/public2.mp3",
+          "exampleAudio": "words/u1/example/public2.mp3"
+        },
+        {
+          "en": "common",
+          "pos": "adj.",
+          "cn": "普遍的；共同的",
+          "phonetic": "/ˈkɒmən/",
+          "example": "Now it is common to take a bus, a taxi or the underground.",
+          "audio": "words/u1/common.mp3",
+          "exampleAudio": "words/u1/example/common.mp3"
+        }
+      ],
+      "parts": [
+        {
+          "id": "u1-welcome-b",
+          "section": "welcome",
+          "key": "B",
+          "title": "Welcome to the unit (Part B)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 56.13,
+          "lines": [
+            {
+              "en": "Transport at different times.",
+              "cn": "不同时代的交通方式。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/01.mp3",
+              "start": 8.722,
+              "end": 10.742
+            },
+            {
+              "en": "Millie and her dad are talking about transport at different times.",
+              "cn": "米莉和爸爸正在谈论不同时代的交通方式。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/02.mp3",
+              "start": 13.803,
+              "end": 17.984
+            },
+            {
+              "en": "Look at the table below.",
+              "cn": "看下面的表格。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/03.mp3",
+              "start": 19.004,
+              "end": 20.504
+            },
+            {
+              "en": "In pairs, talk about your favourite type of transport.",
+              "cn": "两人一组，谈谈你最喜欢的交通方式。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/04.mp3",
+              "start": 21.624,
+              "end": 25.385
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/05.mp3",
+              "start": 26.425,
+              "end": 28.806
+            },
+            {
+              "en": "How did you go to school when you were a student, Dad?",
+              "cn": "爸爸，你上学的时候怎么去学校？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/06.mp3",
+              "start": 30.306,
+              "end": 34.187
+            },
+            {
+              "en": "I used to go to school by bike.",
+              "cn": "我以前骑自行车上学。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/07.mp3",
+              "start": 35.167,
+              "end": 37.668
+            },
+            {
+              "en": "Why didn't you take a bus?",
+              "cn": "你为什么不坐公交车呢？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/08.mp3",
+              "start": 38.448,
+              "end": 40.368
+            },
+            {
+              "en": "When I was young, there were only a few buses and they were always crowded.",
+              "cn": "我小的时候，公交车很少，而且总是很拥挤。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/09.mp3",
+              "start": 41.288,
+              "end": 47.61
+            },
+            {
+              "en": "Really?",
+              "cn": "真的吗？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/10.mp3",
+              "start": 48.33,
+              "end": 48.91
+            },
+            {
+              "en": "But now they are comfortable and convenient.",
+              "cn": "但现在它们既舒适又方便。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/11.mp3",
+              "start": 49.75,
+              "end": 53.111
+            },
+            {
+              "en": "I like going to school by bus.",
+              "cn": "我喜欢坐公交车上学。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/12.mp3",
+              "start": 54.071,
+              "end": 56.371
+            }
+          ]
+        },
+        {
+          "id": "u1-reading",
+          "section": "reading",
+          "key": "",
+          "title": "Reading",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 149.16,
+          "lines": [
+            {
+              "en": "The Rise of Shenzhen.",
+              "cn": "深圳的崛起。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/01.mp3",
+              "start": 4.201,
+              "end": 5.581
+            },
+            {
+              "en": "Millie is reading a newspaper article about Shenzhen, which has changed a lot over the years.",
+              "cn": "米莉正在读一篇关于深圳的报纸文章，这些年来深圳发生了很大变化。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/02.mp3",
+              "start": 8.421,
+              "end": 15.102
+            },
+            {
+              "en": "Here is the article.",
+              "cn": "文章如下。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/03.mp3",
+              "start": 15.782,
+              "end": 17.042
+            },
+            {
+              "en": "The Rise of Shenzhen, a City of Innovation.",
+              "cn": "深圳的崛起——一座创新之城。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/04.mp3",
+              "start": 19.403,
+              "end": 23.023
+            },
+            {
+              "en": "In just over 40 years, Shenzhen, a city in southern China, has developed from a fishing village into a top high-tech city.",
+              "cn": "在短短40多年里，中国南方的城市深圳从一个小渔村发展成了顶尖的高科技城市。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/05.mp3",
+              "start": 23.923,
+              "end": 33.465
+            },
+            {
+              "en": "A pioneer in China's reform and opening up, Shenzhen has attracted people from across the world.",
+              "cn": "作为中国改革开放的先锋，深圳吸引了来自世界各地的人们。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/06.mp3",
+              "start": 34.585,
+              "end": 41.866
+            },
+            {
+              "en": "Innovation lies at the heart of the city.",
+              "cn": "创新是这座城市的核心。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/07.mp3",
+              "start": 43.026,
+              "end": 45.366
+            },
+            {
+              "en": "It has risen to become an important center for technology industries in the world and is home to many tech giants.",
+              "cn": "它已崛起为世界重要的科技产业中心，也是许多科技巨头的所在地。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/08.mp3",
+              "start": 46.146,
+              "end": 53.827
+            },
+            {
+              "en": "Today, it is leading the move from made in China to created in China.",
+              "cn": "如今，它正引领着从“中国制造”走向“中国创造”。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/09.mp3",
+              "start": 54.827,
+              "end": 59.448
+            },
+            {
+              "en": "Shenzhen is also active in its drive to become a cultural centre.",
+              "cn": "深圳还积极推动自身成为文化中心。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/10.mp3",
+              "start": 60.848,
+              "end": 65.629
+            },
+            {
+              "en": "It offers a wealth of cultural facilities, such as libraries, museums, theatres and art spaces, as well as many excellent cultural and educational activities.",
+              "cn": "它拥有丰富的文化设施，如图书馆、博物馆、剧院和艺术空间，还有许多优秀的文化和教育活动。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/11.mp3",
+              "start": 66.669,
+              "end": 79.111
+            },
+            {
+              "en": "Moreover, the city has won an honour from UNESCO for being a role model in encouraging reading among the public.",
+              "cn": "此外，这座城市还因在鼓励公众阅读方面发挥榜样作用而获得联合国教科文组织的荣誉。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/12.mp3",
+              "start": 80.171,
+              "end": 87.952
+            },
+            {
+              "en": "Shenzhen is working to improve the quality of life for its citizens as well.",
+              "cn": "深圳也在努力提高市民的生活质量。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/13.mp3",
+              "start": 89.212,
+              "end": 94.413
+            },
+            {
+              "en": "The city has over 1,000 parks and more than 3,000 kilometers of greenways.",
+              "cn": "这座城市有1000多个公园和3000多公里的绿道。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/14.mp3",
+              "start": 95.333,
+              "end": 101.234
+            },
+            {
+              "en": "Even among the busy streets and tall buildings, you can find peace and quiet in this modern city.",
+              "cn": "即使在繁忙的街道和高楼之间，你也能在这座现代城市里找到宁静。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/15.mp3",
+              "start": 102.374,
+              "end": 109.295
+            },
+            {
+              "en": "Shenzhen is the first city in the world to use green energy for almost all its buses and taxis.",
+              "cn": "深圳是世界上第一个几乎所有公交车和出租车都使用绿色能源的城市。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/16.mp3",
+              "start": 110.415,
+              "end": 117.676
+            },
+            {
+              "en": "Electric buses produce less air pollution and make little noise.",
+              "cn": "电动公交车产生的空气污染更少，噪音也很小。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/17.mp3",
+              "start": 119.116,
+              "end": 123.517
+            },
+            {
+              "en": "And now people here are enjoying a cleaner environment, said a city planner.",
+              "cn": "一位城市规划师说：“现在这里的人们享受着更清洁的环境。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/18.mp3",
+              "start": 124.217,
+              "end": 129.398
+            },
+            {
+              "en": "Since the late 1970s, Shenzhen has developed at an amazing speed and has become a symbol of China's development.",
+              "cn": "自20世纪70年代末以来，深圳以惊人的速度发展，已成为中国发展的象征。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/19.mp3",
+              "start": 130.658,
+              "end": 139.739
+            },
+            {
+              "en": "The city's pioneering spirit, together with the hard work and creativity of its citizens, is certainly the key to its success.",
+              "cn": "这座城市的开拓精神，加上市民的辛勤工作和创造力，正是它成功的关键。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/20.mp3",
+              "start": 140.679,
+              "end": 149.44
+            }
+          ]
+        },
+        {
+          "id": "u1-int-a",
+          "section": "integration",
+          "key": "A",
+          "title": "Integration (Part A)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 70.64,
+          "lines": [
+            {
+              "en": "Great changes.",
+              "cn": "巨大的变化。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/01.mp3",
+              "start": 4.641,
+              "end": 5.521
+            },
+            {
+              "en": "Millie is reading an article about Starlight Village.",
+              "cn": "米莉正在读一篇关于星光村的文章。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/02.mp3",
+              "start": 9.002,
+              "end": 12.403
+            },
+            {
+              "en": "Read the article with her and answer the questions below.",
+              "cn": "和她一起读这篇文章，并回答下面的问题。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/03.mp3",
+              "start": 13.223,
+              "end": 16.924
+            },
+            {
+              "en": "Starlight Village.",
+              "cn": "星光村。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/04.mp3",
+              "start": 19.424,
+              "end": 20.585
+            },
+            {
+              "en": "A rising star.",
+              "cn": "一颗冉冉升起的新星。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/05.mp3",
+              "start": 21.125,
+              "end": 22.105
+            },
+            {
+              "en": "When you step onto the wide, clean roads of Starlight Village, you will see rows of new houses, tall trees and beautiful flowers.",
+              "cn": "当你踏上星光村宽阔整洁的道路时，你会看到一排排新房子、高大的树木和美丽的花朵。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/06.mp3",
+              "start": 23.225,
+              "end": 32.847
+            },
+            {
+              "en": "Life in Starlight Village is very comfortable and people are happy to live here.",
+              "cn": "星光村的生活非常舒适，人们在这里生活得很开心。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/07.mp3",
+              "start": 33.788,
+              "end": 38.789
+            },
+            {
+              "en": "However, 40 years ago, the roads here were narrow and muddy and some of the houses were old and broken.",
+              "cn": "然而，40年前，这里的道路狭窄泥泞，一些房屋又旧又破。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/08.mp3",
+              "start": 39.769,
+              "end": 47.451
+            },
+            {
+              "en": "There was often rubbish lying in the streets.",
+              "cn": "街道上经常堆着垃圾。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/09.mp3",
+              "start": 48.211,
+              "end": 50.811
+            },
+            {
+              "en": "Li Ling, a local villager, said, Thanks to the government's support, the roads in the village have improved a lot in recent years.",
+              "cn": "当地村民李玲说：“多亏了政府的支持，近年来村里的道路改善了很多。”",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/10.mp3",
+              "start": 52.012,
+              "end": 60.754
+            },
+            {
+              "en": "The lives of local people are better than before.",
+              "cn": "当地人的生活比以前更好了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/11.mp3",
+              "start": 61.834,
+              "end": 64.515
+            },
+            {
+              "en": "Most families have built beautiful houses and we feel hopeful about the future.",
+              "cn": "大多数家庭都建起了漂亮的房子，我们对未来充满希望。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/12.mp3",
+              "start": 65.415,
+              "end": 70.976
+            }
+          ]
+        },
+        {
+          "id": "u1-int-b1",
+          "section": "integration",
+          "key": "B1",
+          "title": "Integration (Part B1)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 91.51,
+          "lines": [
+            {
+              "en": "Millie is now listening to a programme about two villages in China.",
+              "cn": "米莉正在听一个关于中国两个村庄的节目。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/01.mp3",
+              "start": 2.32,
+              "end": 6.881
+            },
+            {
+              "en": "Listen to what Sally, the presenter, says and complete the table below.",
+              "cn": "听主持人萨莉说的话，并完成下面的表格。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/02.mp3",
+              "start": 7.781,
+              "end": 12.802
+            },
+            {
+              "en": "Now it's time to talk about the Beautiful Countryside programme.",
+              "cn": "现在该谈谈“美丽乡村”节目了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/03.mp3",
+              "start": 15.342,
+              "end": 19.303
+            },
+            {
+              "en": "Life in the countryside has changed a lot over the years because of this programme.",
+              "cn": "因为这些节目，这些年来乡村生活发生了很大变化。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/04.mp3",
+              "start": 20.323,
+              "end": 25.784
+            },
+            {
+              "en": "First, let's have a look at Springfield Village.",
+              "cn": "首先，我们来看看春田村。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/05.mp3",
+              "start": 27.004,
+              "end": 29.964
+            },
+            {
+              "en": "Many years ago, it was a poor village with green hills and clean rivers.",
+              "cn": "很多年前，它是一个贫穷的村庄，有青山和清澈的河流。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/06.mp3",
+              "start": 30.884,
+              "end": 35.805
+            },
+            {
+              "en": "But because of the narrow and muddy roads, few tourists went there.",
+              "cn": "但由于道路狭窄泥泞，很少有游客去那里。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/07.mp3",
+              "start": 36.585,
+              "end": 40.966
+            },
+            {
+              "en": "Now the roads are much wider than before.",
+              "cn": "现在道路比以前宽多了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/08.mp3",
+              "start": 41.946,
+              "end": 44.226
+            },
+            {
+              "en": "Everything is clean and tidy.",
+              "cn": "一切都干净整洁。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/09.mp3",
+              "start": 45.026,
+              "end": 46.887
+            },
+            {
+              "en": "Thousands of tourists visit the village every year.",
+              "cn": "每年有成千上万的游客来村里参观。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/10.mp3",
+              "start": 47.767,
+              "end": 50.807
+            },
+            {
+              "en": "They enjoy the beauty of nature in the village.",
+              "cn": "他们享受村里的自然美景。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/11.mp3",
+              "start": 51.927,
+              "end": 54.648
+            },
+            {
+              "en": "Tourism helps develop the village a lot.",
+              "cn": "旅游业极大地促进了村庄的发展。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/12.mp3",
+              "start": 55.528,
+              "end": 58.028
+            },
+            {
+              "en": "Next is Riverside Village.",
+              "cn": "接下来是河畔村。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/13.mp3",
+              "start": 59.108,
+              "end": 60.729
+            },
+            {
+              "en": "It was a quiet village with many farms but now it is a popular place for tourists.",
+              "cn": "它曾是一个有许多农场的安静村庄，但现在成了游客喜爱的热门地方。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/14.mp3",
+              "start": 61.509,
+              "end": 67.57
+            },
+            {
+              "en": "They can go fishing or pick fruit with local farmers.",
+              "cn": "他们可以和当地农民一起钓鱼或采摘水果。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/15.mp3",
+              "start": 68.51,
+              "end": 72.33
+            },
+            {
+              "en": "Farmers there are happier now because modern machines and technology help them a lot with their farm work.",
+              "cn": "那里的农民现在更开心了，因为现代机器和技术在农活上帮了他们大忙。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/16.mp3",
+              "start": 73.33,
+              "end": 80.391
+            },
+            {
+              "en": "Thanks to the internet they can also sell their products online easily.",
+              "cn": "多亏了互联网，他们也可以轻松地在网上销售产品。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/17.mp3",
+              "start": 81.251,
+              "end": 85.832
+            },
+            {
+              "en": "If you want to experience country life, these villages are perfect for you.",
+              "cn": "如果你想体验乡村生活，这些村庄非常适合你。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/18.mp3",
+              "start": 87.172,
+              "end": 91.733
+            }
+          ]
+        },
+        {
+          "id": "u1-int-b2",
+          "section": "integration",
+          "key": "B2",
+          "title": "Integration (Part B2)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 91.22,
+          "lines": [
+            {
+              "en": "Sally is asking a farmer from Riverside Village some questions.",
+              "cn": "萨莉正在问河畔村的一位农民一些问题。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/01.mp3",
+              "start": 2.841,
+              "end": 7.042
+            },
+            {
+              "en": "Listen to their conversation and write a T if a sentence is true or an F if it is false.",
+              "cn": "听他们的对话，如果句子正确写 T，如果错误写 F。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/02.mp3",
+              "start": 8.002,
+              "end": 14.983
+            },
+            {
+              "en": "Then correct the false ones.",
+              "cn": "然后改正错误的句子。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/03.mp3",
+              "start": 15.944,
+              "end": 17.644
+            },
+            {
+              "en": "Hello, Mr Wong.",
+              "cn": "你好，黄先生。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/04.mp3",
+              "start": 19.964,
+              "end": 20.965
+            },
+            {
+              "en": "I know you run a guesthouse in your village.",
+              "cn": "我知道你在村里经营一家民宿。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/05.mp3",
+              "start": 21.645,
+              "end": 24.285
+            },
+            {
+              "en": "Yes, I opened it five years ago.",
+              "cn": "是的，我五年前开的。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/06.mp3",
+              "start": 25.326,
+              "end": 27.866
+            },
+            {
+              "en": "How many bedrooms does it have?",
+              "cn": "它有多少间卧室？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/07.mp3",
+              "start": 28.706,
+              "end": 30.747
+            },
+            {
+              "en": "Six bedrooms in all, including two family rooms.",
+              "cn": "一共六间卧室，包括两间家庭房。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/08.mp3",
+              "start": 31.687,
+              "end": 35.328
+            },
+            {
+              "en": "What made you decide to open a guest house?",
+              "cn": "是什么让你决定开民宿的？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/09.mp3",
+              "start": 36.088,
+              "end": 38.749
+            },
+            {
+              "en": "We have beautiful mountains and clear waters here, and every year many tourists come to visit.",
+              "cn": "我们这里有美丽的青山和清澈的流水，每年都有很多游客来参观。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/10.mp3",
+              "start": 39.669,
+              "end": 46.43
+            },
+            {
+              "en": "They can spend the night in our guest house and enjoy country life.",
+              "cn": "他们可以在我们的民宿过夜，享受乡村生活。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/11.mp3",
+              "start": 47.291,
+              "end": 51.332
+            },
+            {
+              "en": "So, you've stopped farming to focus on tourism?",
+              "cn": "所以，你们已经不种地了，专门做旅游？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/12.mp3",
+              "start": 52.252,
+              "end": 55.212
+            },
+            {
+              "en": "No, we haven't stopped farming.",
+              "cn": "不，我们没有停止种地。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/13.mp3",
+              "start": 56.253,
+              "end": 58.333
+            },
+            {
+              "en": "In fact, many of the tourists stay at our guesthouse and enjoy helping on the farm.",
+              "cn": "事实上，很多游客住在我们的民宿，还喜欢在农场帮忙。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/14.mp3",
+              "start": 59.013,
+              "end": 64.675
+            },
+            {
+              "en": "Are the local people happy that more people visit?",
+              "cn": "当地人对更多人来访感到高兴吗？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/15.mp3",
+              "start": 65.555,
+              "end": 68.875
+            },
+            {
+              "en": "Yes.",
+              "cn": "是的。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/16.mp3",
+              "start": 70.076,
+              "end": 70.336
+            },
+            {
+              "en": "Tourism helps develop our village a lot, and our lives have become much better.",
+              "cn": "旅游业极大地促进了我们村的发展，我们的生活也好多了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/17.mp3",
+              "start": 71.056,
+              "end": 76.417
+            },
+            {
+              "en": "We're so proud that Riverside Village has grown from a little-known village to a popular place.",
+              "cn": "我们很自豪，河畔村从一个默默无闻的小村庄变成了热门地方。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/18.mp3",
+              "start": 77.337,
+              "end": 83.779
+            },
+            {
+              "en": "That's really great.",
+              "cn": "那真是太好了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/19.mp3",
+              "start": 84.519,
+              "end": 85.699
+            },
+            {
+              "en": "Hope your life will get better and better.",
+              "cn": "希望你们的生活越来越好。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/20.mp3",
+              "start": 86.379,
+              "end": 88.7
+            },
+            {
+              "en": "Thanks for talking to me, Mr Wong.",
+              "cn": "谢谢你接受我的采访，黄先生。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/21.mp3",
+              "start": 89.42,
+              "end": 91.461
+            }
+          ]
+        },
+        {
+          "id": "u1-int-c",
+          "section": "integration",
+          "key": "C",
+          "title": "Integration (Part C)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 66.19,
+          "lines": [
+            {
+              "en": "Millie is talking with her dad about a great change in Sunshine Town.",
+              "cn": "米莉正在和爸爸谈论阳光镇的一个巨大变化。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/01.mp3",
+              "start": 2.16,
+              "end": 6.681
+            },
+            {
+              "en": "Work in pairs and talk about a great change in your hometown.",
+              "cn": "两人一组，谈谈你家乡的一个巨大变化。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/02.mp3",
+              "start": 7.641,
+              "end": 11.662
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/03.mp3",
+              "start": 12.722,
+              "end": 15.343
+            },
+            {
+              "en": "I'm going to Happy Sports Park this weekend, Dad.",
+              "cn": "爸爸，这个周末我要去快乐体育公园。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/04.mp3",
+              "start": 17.883,
+              "end": 21.284
+            },
+            {
+              "en": "That's great.",
+              "cn": "太好了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/05.mp3",
+              "start": 22.184,
+              "end": 23.204
+            },
+            {
+              "en": "I hope you enjoy yourself.",
+              "cn": "希望你玩得开心。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/06.mp3",
+              "start": 24.184,
+              "end": 26.225
+            },
+            {
+              "en": "But did you know that area used to be an empty field?",
+              "cn": "但你知道那片区域以前是一片空地吗？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/07.mp3",
+              "start": 27.265,
+              "end": 31.786
+            },
+            {
+              "en": "Oh, really?",
+              "cn": "哦，真的吗？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/08.mp3",
+              "start": 32.706,
+              "end": 33.906
+            },
+            {
+              "en": "When I was your age, I often went there to play football at the weekend.",
+              "cn": "我在你这个年纪时，周末经常去那里踢足球。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/09.mp3",
+              "start": 34.846,
+              "end": 40.427
+            },
+            {
+              "en": "So, how did it become a sports park?",
+              "cn": "那它是怎么变成体育公园的？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/10.mp3",
+              "start": 41.107,
+              "end": 44.488
+            },
+            {
+              "en": "In 2002, the government began to build the sports park there.",
+              "cn": "2002年，政府开始在那里建体育公园。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/11.mp3",
+              "start": 45.768,
+              "end": 51.369
+            },
+            {
+              "en": "I see.",
+              "cn": "我明白了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/12.mp3",
+              "start": 52.329,
+              "end": 52.87
+            },
+            {
+              "en": "Our town has certainly become more modern over the years.",
+              "cn": "这些年来，我们镇确实变得更现代化了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/13.mp3",
+              "start": 54.19,
+              "end": 58.571
+            },
+            {
+              "en": "Yes, and there are more places for people to have fun now.",
+              "cn": "是的，现在人们有更多好玩的地方了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/14.mp3",
+              "start": 59.791,
+              "end": 64.592
+            },
+            {
+              "en": "That's true.",
+              "cn": "没错。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/15.mp3",
+              "start": 65.652,
+              "end": 66.532
+            }
+          ]
+        },
+        {
+          "id": "u1-int-d2",
+          "section": "integration",
+          "key": "D2",
+          "title": "Integration (Part D2)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 71.98,
+          "lines": [
+            {
+              "en": "Read Millie's article for the competition.",
+              "cn": "读米莉为比赛写的文章。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/01.mp3",
+              "start": 2.3,
+              "end": 5.061
+            },
+            {
+              "en": "Great changes in Sunshine Town.",
+              "cn": "阳光镇的巨大变化。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/02.mp3",
+              "start": 7.621,
+              "end": 9.721
+            },
+            {
+              "en": "Many changes have taken place in Sunshine Town over the last 40 years.",
+              "cn": "过去40年里，阳光镇发生了许多变化。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/03.mp3",
+              "start": 10.801,
+              "end": 15.762
+            },
+            {
+              "en": "In the past, many people lived in small, old houses.",
+              "cn": "过去，许多人住在又小又旧的房子里。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/04.mp3",
+              "start": 17.102,
+              "end": 20.622
+            },
+            {
+              "en": "Today, most people live in modern houses or flats, and the streets are clean and beautiful.",
+              "cn": "如今，大多数人住在现代化的房子或公寓里，街道干净又漂亮。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/05.mp3",
+              "start": 21.422,
+              "end": 27.203
+            },
+            {
+              "en": "Many years ago, people had to get around the town by bicycle or on foot.",
+              "cn": "很多年前，人们在镇里只能骑自行车或步行。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/06.mp3",
+              "start": 27.223,
+              "end": 33.663
+            },
+            {
+              "en": "Now it is common to take a bus, a taxi or the underground.",
+              "cn": "现在，坐公交车、出租车或地铁都很常见。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/07.mp3",
+              "start": 34.503,
+              "end": 38.684
+            },
+            {
+              "en": "Moreover, most families have got their own cars.",
+              "cn": "而且，大多数家庭都有了自己的汽车。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/08.mp3",
+              "start": 39.644,
+              "end": 42.764
+            },
+            {
+              "en": "Back then, some people went to college and had to find jobs in other places.",
+              "cn": "那时，一些人上了大学，不得不去其他地方找工作。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/09.mp3",
+              "start": 43.724,
+              "end": 48.765
+            },
+            {
+              "en": "Today, however, many college students return and do all kinds of jobs.",
+              "cn": "而如今，许多大学生毕业后回到家乡，从事各种各样的工作。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/10.mp3",
+              "start": 49.785,
+              "end": 55.086
+            },
+            {
+              "en": "They bring knowledge and skills to help the local people.",
+              "cn": "他们带来知识和技能，帮助当地人民。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/11.mp3",
+              "start": 55.966,
+              "end": 59.286
+            },
+            {
+              "en": "Thanks to the support from the government and the hard work of the citizens, the living conditions in Sunshine Town have improved a lot.",
+              "cn": "多亏了政府的支持和市民的辛勤努力，阳光镇的生活条件改善了很多。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/12.mp3",
+              "start": 60.446,
+              "end": 69.267
+            },
+            {
+              "en": "People are enjoying a happier life.",
+              "cn": "人们享受着更幸福的生活。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/13.mp3",
+              "start": 70.107,
+              "end": 72.167
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1576 @@
+{
+  "version": 1,
+  "bookId": "8a",
+  "sections": [
+    {
+      "id": "welcome",
+      "name": "导入",
+      "en": "Welcome"
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "en": "Reading"
+    },
+    {
+      "id": "integration",
+      "name": "综合",
+      "en": "Integration"
+    },
+    {
+      "id": "words",
+      "name": "生词",
+      "en": "Word list"
+    }
+  ],
+  "units": [
+    {
+      "no": 1,
+      "title": "Friendship",
+      "titleCn": "友谊",
+      "words": [
+        {
+          "en": "friendship",
+          "pos": "n.",
+          "cn": "友谊",
+          "phonetic": "/ˈfrendʃɪp/",
+          "example": "Friendship is an important part of our lives.",
+          "audio": "words/u1/friendship.mp3",
+          "exampleAudio": "words/u1/example/friendship.mp3"
+        },
+        {
+          "en": "honest",
+          "pos": "adj.",
+          "cn": "诚实的，正直的",
+          "phonetic": "/ˈɒnɪst/",
+          "example": "They should also be honest. They don’t lie to you, so you can trust them.",
+          "audio": "words/u1/honest.mp3",
+          "exampleAudio": "words/u1/example/honest.mp3"
+        },
+        {
+          "en": "cheerful",
+          "pos": "adj.",
+          "cn": "快乐的；乐观的",
+          "phonetic": "/ˈtʃɪəfl/",
+          "example": "Max is also a cheerful person.",
+          "audio": "words/u1/cheerful.mp3",
+          "exampleAudio": "words/u1/example/cheerful.mp3"
+        },
+        {
+          "en": "humorous",
+          "pos": "adj.",
+          "cn": "幽默的",
+          "phonetic": "/ˈhjuːmərəs/",
+          "example": "He was quite humorous, and I liked that about him.",
+          "audio": "words/u1/humorous.mp3",
+          "exampleAudio": "words/u1/example/humorous.mp3"
+        },
+        {
+          "en": "caring",
+          "pos": "adj.",
+          "cn": "关心他人的，体贴人的",
+          "phonetic": "/ˈkeərɪŋ/",
+          "example": "I think good friends should be kind and caring.",
+          "audio": "words/u1/caring.mp3",
+          "exampleAudio": "words/u1/example/caring.mp3"
+        },
+        {
+          "en": "truth",
+          "pos": "n.",
+          "cn": "事实",
+          "phonetic": "/truːθ/",
+          "example": "Do you think she’s telling the truth?",
+          "audio": "words/u1/truth.mp3",
+          "exampleAudio": "words/u1/example/truth.mp3"
+        },
+        {
+          "en": "joke",
+          "pos": "n.",
+          "cn": "笑话，玩笑",
+          "phonetic": "/dʒəʊk/",
+          "example": "He often tells jokes and makes us laugh.",
+          "audio": "words/u1/joke.mp3",
+          "exampleAudio": "words/u1/example/joke.mp3"
+        },
+        {
+          "en": "laugh",
+          "pos": "vi. & vt.",
+          "cn": "笑，发笑",
+          "phonetic": "/lɑːf/",
+          "example": "He often tells jokes and makes us laugh.",
+          "audio": "words/u1/laugh.mp3",
+          "exampleAudio": "words/u1/example/laugh.mp3"
+        },
+        {
+          "en": "teenager",
+          "pos": "n.",
+          "cn": "青少年",
+          "phonetic": "/ˈtiːneɪdʒə(r)/",
+          "example": "<r>|＼Teenagers<r> magazine has received many articles from students about their best friends.",
+          "audio": "words/u1/teenager.mp3",
+          "exampleAudio": "words/u1/example/teenager.mp3"
+        },
+        {
+          "en": "unhappy",
+          "pos": "adj.",
+          "cn": "不开心的",
+          "phonetic": "/ʌnˈhæpi/",
+          "example": "They support you when you are unhappy.",
+          "audio": "words/u1/unhappy.mp3",
+          "exampleAudio": "words/u1/example/unhappy.mp3"
+        },
+        {
+          "en": "lie",
+          "pos": "vi.",
+          "cn": "撒谎",
+          "phonetic": "/laɪ/",
+          "example": "They don’t lie to you, so you can trust them.",
+          "audio": "words/u1/lie.mp3",
+          "exampleAudio": "words/u1/example/lie.mp3"
+        },
+        {
+          "en": "person",
+          "pos": "n.",
+          "cn": "人，个人",
+          "phonetic": "/ˈpɜːsn/",
+          "example": "They can help you become a better person.",
+          "audio": "words/u1/person.mp3",
+          "exampleAudio": "words/u1/example/person.mp3"
+        },
+        {
+          "en": "thought",
+          "pos": "n.",
+          "cn": "想法，主意",
+          "phonetic": "/θɔːt/",
+          "example": "Thank you for sharing your thoughts, class.",
+          "audio": "words/u1/thought.mp3",
+          "exampleAudio": "words/u1/example/thought.mp3"
+        },
+        {
+          "en": "ponytail",
+          "pos": "n.",
+          "cn": "马尾辫",
+          "phonetic": "/ˈpəʊniteɪl/",
+          "example": "Her hair is longer than mine, and she usually wears it in a ponytail.",
+          "audio": "words/u1/ponytail.mp3",
+          "exampleAudio": "words/u1/example/ponytail.mp3"
+        },
+        {
+          "en": "seat",
+          "pos": "n.",
+          "cn": "座位",
+          "phonetic": "/siːt/",
+          "example": "She always gives up her seat on the bus to someone in need.",
+          "audio": "words/u1/seat.mp3",
+          "exampleAudio": "words/u1/example/seat.mp3"
+        },
+        {
+          "en": "trustworthy",
+          "pos": "adj.",
+          "cn": "值得信赖的",
+          "phonetic": "/ˈtrʌstwɜːði/",
+          "example": "Betty is also trustworthy.",
+          "audio": "words/u1/trustworthy.mp3",
+          "exampleAudio": "words/u1/example/trustworthy.mp3"
+        },
+        {
+          "en": "carefully",
+          "pos": "adv.",
+          "cn": "仔细地；小心地",
+          "phonetic": "/ˈkeəfəli/",
+          "example": "She listens to me carefully and understands me quite well.",
+          "audio": "words/u1/carefully.mp3",
+          "exampleAudio": "words/u1/example/carefully.mp3"
+        },
+        {
+          "en": "understand",
+          "pos": "vt. & vi.",
+          "cn": "理解",
+          "phonetic": "/ˌʌndəˈstænd/",
+          "example": "She listens to me carefully and understands me quite well.",
+          "audio": "words/u1/understand.mp3",
+          "exampleAudio": "words/u1/example/understand.mp3"
+        },
+        {
+          "en": "bit",
+          "pos": "n.",
+          "cn": "少量",
+          "phonetic": "/bɪt/",
+          "example": "They make him look a little bit funny.",
+          "audio": "words/u1/bit.mp3",
+          "exampleAudio": "words/u1/example/bit.mp3"
+        },
+        {
+          "en": "a little bit",
+          "pos": "",
+          "cn": "有点儿",
+          "phonetic": "",
+          "example": "They make him look a little bit funny.",
+          "audio": "words/u1/a_little_bit.mp3",
+          "exampleAudio": "words/u1/example/a_little_bit.mp3"
+        },
+        {
+          "en": "funny",
+          "pos": "adj.",
+          "cn": "好笑的",
+          "phonetic": "/ˈfʌni/",
+          "example": "They make him look a little bit funny.",
+          "audio": "words/u1/funny.mp3",
+          "exampleAudio": "words/u1/example/funny.mp3"
+        },
+        {
+          "en": "sense",
+          "pos": "n.",
+          "cn": "理解力；感觉",
+          "phonetic": "/sens/",
+          "example": "Max has a great sense of humour.",
+          "audio": "words/u1/sense.mp3",
+          "exampleAudio": "words/u1/example/sense.mp3"
+        },
+        {
+          "en": "humour",
+          "pos": "n.",
+          "cn": "(<r>¤＼AmE<r><r>¤ humor<r>) 幽默",
+          "phonetic": "/ˈhjuːmə(r)/",
+          "example": "Max has a great sense of humour.",
+          "audio": "words/u1/humour.mp3",
+          "exampleAudio": "words/u1/example/humour.mp3"
+        },
+        {
+          "en": "sense of humour",
+          "pos": "n.",
+          "cn": "幽默感",
+          "phonetic": "",
+          "example": "Max has a great sense of humour.",
+          "audio": "words/u1/sense_of_humour.mp3",
+          "exampleAudio": "words/u1/example/sense_of_humour.mp3"
+        },
+        {
+          "en": "bored",
+          "pos": "adj.",
+          "cn": "厌倦的，烦闷的",
+          "phonetic": "/bɔːd/",
+          "example": "You will never feel bored with him around.",
+          "audio": "words/u1/bored.mp3",
+          "exampleAudio": "words/u1/example/bored.mp3"
+        },
+        {
+          "en": "active",
+          "pos": "adj.",
+          "cn": "活跃的；积极的",
+          "phonetic": "/ˈæktɪv/",
+          "example": "He stays active by doing sport and other club activities and never seems to get tired.",
+          "audio": "words/u1/active.mp3",
+          "exampleAudio": "words/u1/example/active.mp3"
+        },
+        {
+          "en": "believe",
+          "pos": "vt.",
+          "cn": "相信",
+          "phonetic": "/bɪˈliːv/",
+          "example": "I believe we will be best friends for life.",
+          "audio": "words/u1/believe.mp3",
+          "exampleAudio": "words/u1/example/believe.mp3"
+        },
+        {
+          "en": "face",
+          "pos": "vt.",
+          "cn": "面临；面对",
+          "phonetic": "/feɪs/",
+          "example": "When I face difficult tasks and feel like giving up, he cheers me up and encourages me to keep going.",
+          "audio": "words/u1/face.mp3",
+          "exampleAudio": "words/u1/example/face.mp3"
+        },
+        {
+          "en": "secret",
+          "pos": "n.",
+          "cn": "秘密",
+          "phonetic": "/ˈsiːkrət/",
+          "example": "I can tell her anything because she’s great at keeping secrets.",
+          "audio": "words/u1/secret.mp3",
+          "exampleAudio": "words/u1/example/secret.mp3"
+        },
+        {
+          "en": "keep secrets",
+          "pos": "",
+          "cn": "保密",
+          "phonetic": "",
+          "example": "I can tell her anything because she’s great at keeping secrets.",
+          "audio": "words/u1/keep_secrets.mp3",
+          "exampleAudio": "words/u1/example/keep_secrets.mp3"
+        },
+        {
+          "en": "worse",
+          "pos": "adj.",
+          "cn": "（<r>¤bad<r>的比较级）更差的",
+          "phonetic": "/wɜːs/",
+          "example": "The weather got worse during the day.",
+          "audio": "words/u1/worse.mp3",
+          "exampleAudio": "words/u1/example/worse.mp3"
+        },
+        {
+          "en": "worst",
+          "pos": "adj.",
+          "cn": "（<r>¤bad<r>的最高级）最差的",
+          "phonetic": "/wɜːst/",
+          "example": "It was by far the worst speech he had ever made.",
+          "audio": "words/u1/worst.mp3",
+          "exampleAudio": "words/u1/example/worst.mp3"
+        },
+        {
+          "en": "height",
+          "pos": "n.",
+          "cn": "身高，高度",
+          "phonetic": "/haɪt/",
+          "example": "You can change the height of the desk by pressing a button.",
+          "audio": "words/u1/height.mp3",
+          "exampleAudio": "words/u1/example/height.mp3"
+        },
+        {
+          "en": "sec.",
+          "pos": "abbr.",
+          "cn": "(<r>¤= second<r>)秒",
+          "phonetic": "/sek/",
+          "example": "She ran a personal best of 13.1 <r>|sec.<r>",
+          "audio": "words/u1/sec.mp3",
+          "exampleAudio": "words/u1/example/sec.mp3"
+        },
+        {
+          "en": "test",
+          "pos": "n.",
+          "cn": "测验，考查；试验",
+          "phonetic": "/test/",
+          "example": "Simon’s test score for the standing long jump is better than Peter’s.",
+          "audio": "words/u1/test.mp3",
+          "exampleAudio": "words/u1/example/test.mp3"
+        },
+        {
+          "en": "badminton",
+          "pos": "n.",
+          "cn": "羽毛球运动",
+          "phonetic": "/ˈbædmɪntən/",
+          "example": "We played badminton for about an hour.",
+          "audio": "words/u1/badminton.mp3",
+          "exampleAudio": "words/u1/example/badminton.mp3"
+        },
+        {
+          "en": "however",
+          "pos": "adv.",
+          "cn": "然而",
+          "phonetic": "/haʊˈevə(r)/",
+          "example": "However, Simon is kind enough to give me many useful tips.",
+          "audio": "words/u1/however.mp3",
+          "exampleAudio": "words/u1/example/however.mp3"
+        },
+        {
+          "en": "balloon",
+          "pos": "n.",
+          "cn": "气球",
+          "phonetic": "/bəˈluːn/",
+          "example": "Later, a boy’s balloon got caught in a tree and Simon took it down for him.",
+          "audio": "words/u1/balloon.mp3",
+          "exampleAudio": "words/u1/example/balloon.mp3"
+        },
+        {
+          "en": "scared",
+          "pos": "adj.",
+          "cn": "害怕，恐惧",
+          "phonetic": "/skeəd/",
+          "example": "They were very scared.",
+          "audio": "words/u1/scared.mp3",
+          "exampleAudio": "words/u1/example/scared.mp3"
+        },
+        {
+          "en": "fight",
+          "pos": "vt. & vi.",
+          "cn": "搏斗，打斗；为……斗争",
+          "phonetic": "/faɪt/",
+          "example": "He knew he couldn’t fight the bear alone, so he lay down on the ground.",
+          "audio": "words/u1/fight.mp3",
+          "exampleAudio": "words/u1/example/fight.mp3"
+        },
+        {
+          "en": "dead",
+          "pos": "adj.",
+          "cn": "死的",
+          "phonetic": "/ded/",
+          "example": "The bear will leave me alone if it thinks I’m dead.",
+          "audio": "words/u1/dead.mp3",
+          "exampleAudio": "words/u1/example/dead.mp3"
+        },
+        {
+          "en": "attack",
+          "pos": "vi. & vt.",
+          "cn": "攻击，袭击",
+          "phonetic": "/əˈtæk/",
+          "example": "The bear came close to the friend on the ground and smelt his head, but it didn’t attack.",
+          "audio": "words/u1/attack.mp3",
+          "exampleAudio": "words/u1/example/attack.mp3"
+        },
+        {
+          "en": "danger",
+          "pos": "n.",
+          "cn": "危险",
+          "phonetic": "/ˈdeɪndʒə(r)/",
+          "example": "It said a true friend should not leave you in times of danger.",
+          "audio": "words/u1/danger.mp3",
+          "exampleAudio": "words/u1/example/danger.mp3"
+        },
+        {
+          "en": "brave",
+          "pos": "adj.",
+          "cn": "勇敢的",
+          "phonetic": "/breɪv/",
+          "example": "Sometimes I am not as brave as I should be.",
+          "audio": "words/u1/brave.mp3",
+          "exampleAudio": "words/u1/example/brave.mp3"
+        },
+        {
+          "en": "get along with sb",
+          "pos": "",
+          "cn": "与某人和睦相处，关系良好",
+          "phonetic": "",
+          "example": "Mr Wu is telling the students how to get along with friends.",
+          "audio": "words/u1/get_along_with_sb.mp3",
+          "exampleAudio": "words/u1/example/get_along_with_sb.mp3"
+        },
+        {
+          "en": "listener",
+          "pos": "n.",
+          "cn": "听者；听众",
+          "phonetic": "/ˈlɪsənə(r)/",
+          "example": "Dr Brian was a good listener.",
+          "audio": "words/u1/listener.mp3",
+          "exampleAudio": "words/u1/example/listener.mp3"
+        },
+        {
+          "en": "nod",
+          "pos": "vi. & vt.",
+          "cn": "点头",
+          "phonetic": "/nɒd/",
+          "example": "She nodded her head in agreement.",
+          "audio": "words/u1/nod.mp3",
+          "exampleAudio": "words/u1/example/nod.mp3"
+        },
+        {
+          "en": "feeling",
+          "pos": "n.",
+          "cn": "情感；感觉",
+          "phonetic": "/ˈfiːlɪŋ/",
+          "example": "Finally, don’t forget to be cheerful and care about your friends’ feelings.",
+          "audio": "words/u1/feeling.mp3",
+          "exampleAudio": "words/u1/example/feeling.mp3"
+        },
+        {
+          "en": "once",
+          "pos": "conj.",
+          "cn": "一……就，一旦",
+          "phonetic": "/wʌns/",
+          "example": "Once you are friends, there are some easy ways to make sure your friendship lasts.",
+          "audio": "words/u1/once.mp3",
+          "exampleAudio": "words/u1/example/once.mp3"
+        },
+        {
+          "en": "patient",
+          "pos": "adj.",
+          "cn": "有耐心的",
+          "phonetic": "/ˈpeɪʃnt/",
+          "example": "Joan is helpful and patient.",
+          "audio": "words/u1/patient.mp3",
+          "exampleAudio": "words/u1/example/patient.mp3"
+        },
+        {
+          "en": "thoughtful",
+          "pos": "adj.",
+          "cn": "体贴的；深思的",
+          "phonetic": "/ˈθɔːtfl/",
+          "example": "Joan is caring and thoughtful.",
+          "audio": "words/u1/thoughtful.mp3",
+          "exampleAudio": "words/u1/example/thoughtful.mp3"
+        },
+        {
+          "en": "secret",
+          "pos": "adj.",
+          "cn": "秘密的",
+          "phonetic": "/ˈsiːkrət/",
+          "example": "I often tell her when something worries me, and she always tries to help and keeps it secret.",
+          "audio": "words/u1/secret2.mp3",
+          "exampleAudio": "words/u1/example/secret2.mp3"
+        },
+        {
+          "en": "encourage",
+          "pos": "vt.",
+          "cn": "鼓励；激励",
+          "phonetic": "/ɪnˈkʌrɪdʒ/",
+          "example": "Sometimes I feel like giving up on difficult tasks, but he always encourages me to keep trying.",
+          "audio": "words/u1/encourage.mp3",
+          "exampleAudio": "words/u1/example/encourage.mp3"
+        },
+        {
+          "en": "energetic",
+          "pos": "adj.",
+          "cn": "精力充沛的",
+          "phonetic": "/ˌenəˈdʒetɪk/",
+          "example": "Max is very energetic.",
+          "audio": "words/u1/energetic.mp3",
+          "exampleAudio": "words/u1/example/energetic.mp3"
+        },
+        {
+          "en": "gone",
+          "pos": "adj.",
+          "cn": "走了；离开了",
+          "phonetic": "/ɡɒn/",
+          "example": "When the bear was gone, the other friend came down from the tree.",
+          "audio": "words/u1/gone.mp3",
+          "exampleAudio": "words/u1/example/gone.mp3"
+        },
+        {
+          "en": "schoolwork",
+          "pos": "n.",
+          "cn": "学业；学校作业",
+          "phonetic": "/ˈskuːlwɜːk/",
+          "example": "She often helps us with our schoolwork.",
+          "audio": "words/u1/schoolwork.mp3",
+          "exampleAudio": "words/u1/example/schoolwork.mp3"
+        }
+      ],
+      "parts": [
+        {
+          "id": "u1-welcome-b",
+          "section": "welcome",
+          "key": "B",
+          "title": "Welcome to the unit (Part B)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 83.91,
+          "lines": [
+            {
+              "en": "What makes good friends?",
+              "cn": "什么造就了好朋友？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/01.mp3",
+              "start": 9.541,
+              "end": 11.061
+            },
+            {
+              "en": "Mr. Wu is asking the Class 1, Grade 8 students what qualities are important in good friends.",
+              "cn": "吴老师正在问八（1）班的学生：好朋友身上哪些品质最重要。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/02.mp3",
+              "start": 14.202,
+              "end": 22.743
+            },
+            {
+              "en": "Work in groups and share your opinions on this topic.",
+              "cn": "分组合作，分享你对这个话题的看法。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/03.mp3",
+              "start": 23.843,
+              "end": 28.444
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/04.mp3",
+              "start": 29.504,
+              "end": 32.644
+            },
+            {
+              "en": "The words in the box may help you.",
+              "cn": "方框里的单词可能会帮到你。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/05.mp3",
+              "start": 33.585,
+              "end": 35.965
+            },
+            {
+              "en": "What do you think makes good friends, boys and girls?",
+              "cn": "同学们，你们认为什么造就了好朋友？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/06.mp3",
+              "start": 38.945,
+              "end": 42.686
+            },
+            {
+              "en": "Well, I think good friends should be kind and caring.",
+              "cn": "嗯，我认为好朋友应该善良、有爱心。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/07.mp3",
+              "start": 43.926,
+              "end": 48.467
+            },
+            {
+              "en": "They support you when you are unhappy.",
+              "cn": "当你不开心时，他们会支持你。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/08.mp3",
+              "start": 49.267,
+              "end": 52.027
+            },
+            {
+              "en": "Yes, true.",
+              "cn": "是的，没错。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/09.mp3",
+              "start": 52.707,
+              "end": 53.807
+            },
+            {
+              "en": "They should also be honest.",
+              "cn": "他们还应该诚实。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/10.mp3",
+              "start": 54.447,
+              "end": 56.748
+            },
+            {
+              "en": "They don't lie to you so you can trust them.",
+              "cn": "不会对你撒谎，所以你可以信任他们。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/11.mp3",
+              "start": 57.948,
+              "end": 61.868
+            },
+            {
+              "en": "That's very important.",
+              "cn": "这非常重要。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/12.mp3",
+              "start": 63.168,
+              "end": 64.809
+            },
+            {
+              "en": "Good friends should be interesting too.",
+              "cn": "好朋友还应该有趣。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/13.mp3",
+              "start": 65.749,
+              "end": 68.509
+            },
+            {
+              "en": "You like to spend time with them because they make you happy.",
+              "cn": "你喜欢和他们待在一起，因为他们让你开心。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/14.mp3",
+              "start": 69.549,
+              "end": 73.65
+            },
+            {
+              "en": "I agree, and they can help you become a better person.",
+              "cn": "我同意，而且他们能帮助你成为更好的人。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/15.mp3",
+              "start": 75.37,
+              "end": 79.751
+            },
+            {
+              "en": "Thank you for sharing your thoughts, class.",
+              "cn": "谢谢大家分享自己的想法。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/16.mp3",
+              "start": 81.591,
+              "end": 84.251
+            }
+          ]
+        },
+        {
+          "id": "u1-reading",
+          "section": "reading",
+          "key": "",
+          "title": "Reading",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 131.89,
+          "lines": [
+            {
+              "en": "My best friend.",
+              "cn": "我最好的朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/01.mp3",
+              "start": 5.58,
+              "end": 6.54
+            },
+            {
+              "en": "Teenagers magazine has received many articles from students about their best friends.",
+              "cn": "《青少年》杂志收到了许多学生写的关于他们最好朋友的文章。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/02.mp3",
+              "start": 8.96,
+              "end": 15.621
+            },
+            {
+              "en": "Here are two of them.",
+              "cn": "以下是其中两篇。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/03.mp3",
+              "start": 16.521,
+              "end": 17.901
+            },
+            {
+              "en": "Betty, my best friend, is a slim girl with big bright eyes.",
+              "cn": "我最好的朋友贝蒂是个身材苗条、有一双明亮大眼睛的女孩。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/04.mp3",
+              "start": 20.061,
+              "end": 26.101
+            },
+            {
+              "en": "Her hair is longer than mine and she usually wears it in a ponytail.",
+              "cn": "她的头发比我的长，她通常扎着马尾辫。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/05.mp3",
+              "start": 26.781,
+              "end": 32.361
+            },
+            {
+              "en": "Kind and helpful, Betty is ready to help anyone, anytime.",
+              "cn": "贝蒂善良又乐于助人，随时准备帮助任何人。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/06.mp3",
+              "start": 33.581,
+              "end": 39.022
+            },
+            {
+              "en": "She always gives up her seat on the bus to someone in need and she often helps us with our homework.",
+              "cn": "她总是在公交车上把座位让给有需要的人，还经常帮我们做作业。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/07.mp3",
+              "start": 39.922,
+              "end": 48.202
+            },
+            {
+              "en": "Betty is also trustworthy.",
+              "cn": "贝蒂也很值得信赖。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/08.mp3",
+              "start": 49.322,
+              "end": 51.542
+            },
+            {
+              "en": "When something worries me, I always go to her.",
+              "cn": "每当有事让我烦恼，我总是去找她。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/09.mp3",
+              "start": 52.382,
+              "end": 56.182
+            },
+            {
+              "en": "She listens to me carefully and understands me quite well.",
+              "cn": "她认真听我说，也很理解我。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/10.mp3",
+              "start": 56.942,
+              "end": 61.563
+            },
+            {
+              "en": "She knows how to cheer me up when I am feeling down.",
+              "cn": "她知道在我难过时如何让我振作起来。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/11.mp3",
+              "start": 62.603,
+              "end": 66.883
+            },
+            {
+              "en": "Betty is the most wonderful friend in my life.",
+              "cn": "贝蒂是我生命中最棒的朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/12.mp3",
+              "start": 67.883,
+              "end": 71.383
+            },
+            {
+              "en": "My best friend is Max.",
+              "cn": "我最好的朋友是马克斯。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/13.mp3",
+              "start": 74.803,
+              "end": 76.703
+            },
+            {
+              "en": "He is the tallest boy in our class, almost 1.8 meters tall.",
+              "cn": "他是我们班最高的男生，差不多1.8米高。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/14.mp3",
+              "start": 77.603,
+              "end": 84.124
+            },
+            {
+              "en": "He wears small round glasses.",
+              "cn": "他戴着一副小小的圆眼镜。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/15.mp3",
+              "start": 85.124,
+              "end": 87.624
+            },
+            {
+              "en": "They make him look a little bit funny.",
+              "cn": "这让他看起来有点滑稽。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/16.mp3",
+              "start": 88.404,
+              "end": 90.704
+            },
+            {
+              "en": "Max has a great sense of humour.",
+              "cn": "马克斯很有幽默感。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/17.mp3",
+              "start": 91.644,
+              "end": 94.164
+            },
+            {
+              "en": "He often tells jokes and makes us laugh.",
+              "cn": "他经常讲笑话逗我们笑。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/18.mp3",
+              "start": 94.944,
+              "end": 98.264
+            },
+            {
+              "en": "You will never feel bored with him around.",
+              "cn": "有他在身边，你永远不会觉得无聊。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/19.mp3",
+              "start": 99.124,
+              "end": 102.044
+            },
+            {
+              "en": "Max is always full of energy.",
+              "cn": "马克斯总是精力充沛。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/20.mp3",
+              "start": 103.124,
+              "end": 105.445
+            },
+            {
+              "en": "He stays active by doing sport and other club activities.",
+              "cn": "他通过运动和参加其他社团活动保持活力。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/21.mp3",
+              "start": 106.245,
+              "end": 110.965
+            },
+            {
+              "en": "He never gets tired.",
+              "cn": "他从不疲倦。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/22.mp3",
+              "start": 111.445,
+              "end": 112.945
+            },
+            {
+              "en": "Max is also cheerful.",
+              "cn": "马克斯还很开朗。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/23.mp3",
+              "start": 114.105,
+              "end": 115.905
+            },
+            {
+              "en": "Sometimes I want to give up on difficult tasks, but he always tells me, \"Keep trying. You can do it.\"",
+              "cn": "有时我想放弃困难的任务，但他总是告诉我：“继续努力，你能做到。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/24.mp3",
+              "start": 117.005,
+              "end": 125.545
+            },
+            {
+              "en": "That means a lot to me.",
+              "cn": "这对我意义重大。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/25.mp3",
+              "start": 126.385,
+              "end": 127.946
+            },
+            {
+              "en": "I believe we will be best friends for life.",
+              "cn": "我相信我们会成为一辈子的好朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/26.mp3",
+              "start": 129.086,
+              "end": 132.166
+            }
+          ]
+        },
+        {
+          "id": "u1-int-a",
+          "section": "integration",
+          "key": "A",
+          "title": "Integration (Part A)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 75.95,
+          "lines": [
+            {
+              "en": "Making friends.",
+              "cn": "交朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/01.mp3",
+              "start": 5.141,
+              "end": 6.041
+            },
+            {
+              "en": "Daniel found a story about friends.",
+              "cn": "丹尼尔找到了一篇关于朋友的故事。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/02.mp3",
+              "start": 9.581,
+              "end": 12.162
+            },
+            {
+              "en": "Read the story with him and answer the questions below.",
+              "cn": "和他一起读这个故事，并回答下面的问题。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/03.mp3",
+              "start": 13.062,
+              "end": 17.323
+            },
+            {
+              "en": "Two friends and the bear.",
+              "cn": "两个朋友和熊。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/04.mp3",
+              "start": 19.563,
+              "end": 21.263
+            },
+            {
+              "en": "Two friends were walking in the forest.",
+              "cn": "两个朋友正在森林里散步。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/05.mp3",
+              "start": 22.243,
+              "end": 24.604
+            },
+            {
+              "en": "It was a sunny day and they were happy.",
+              "cn": "那是个晴天，他们很开心。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/06.mp3",
+              "start": 25.444,
+              "end": 28.124
+            },
+            {
+              "en": "Suddenly, they saw a bear coming towards them.",
+              "cn": "突然，他们看见一只熊朝他们走来。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/07.mp3",
+              "start": 28.964,
+              "end": 32.125
+            },
+            {
+              "en": "They were very scared.",
+              "cn": "他们非常害怕。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/08.mp3",
+              "start": 32.965,
+              "end": 34.345
+            },
+            {
+              "en": "One of the friends quickly climbed up a tree.",
+              "cn": "其中一个朋友迅速爬上了一棵树。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/09.mp3",
+              "start": 35.385,
+              "end": 38.066
+            },
+            {
+              "en": "The other tried too, but he failed.",
+              "cn": "另一个也试着爬，但失败了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/10.mp3",
+              "start": 38.866,
+              "end": 41.486
+            },
+            {
+              "en": "He knew he couldn't fight the bear alone, so he lay down on the ground.",
+              "cn": "他知道自己一个人斗不过熊，于是躺在地上。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/11.mp3",
+              "start": 42.286,
+              "end": 47.167
+            },
+            {
+              "en": "He thought, the bear will leave me alone if it thinks I'm dead.",
+              "cn": "他想：如果熊以为我死了，就会放过我。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/12.mp3",
+              "start": 47.987,
+              "end": 52.368
+            },
+            {
+              "en": "The bear came close to the friend on the ground and smelt his head, but it didn't attack.",
+              "cn": "熊走近地上的朋友，闻了闻他的头，但没有攻击。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/13.mp3",
+              "start": 53.328,
+              "end": 59.409
+            },
+            {
+              "en": "After the bear left, the other friend came down from the tree.",
+              "cn": "熊离开后，另一个朋友从树上下来。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/14.mp3",
+              "start": 60.269,
+              "end": 64.169
+            },
+            {
+              "en": "It looked like the bear said something to you, he said.",
+              "cn": "他说：“看起来熊对你说了些什么。”",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/15.mp3",
+              "start": 65.09,
+              "end": 68.35
+            },
+            {
+              "en": "Yes, answered the friend on the ground.",
+              "cn": "“是的。”地上的朋友回答。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/16.mp3",
+              "start": 69.21,
+              "end": 71.291
+            },
+            {
+              "en": "It said a true friend should not leave you in times of danger.",
+              "cn": "“它说，真正的朋友不应该在危险时离开你。”",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/17.mp3",
+              "start": 72.231,
+              "end": 76.431
+            }
+          ]
+        },
+        {
+          "id": "u1-int-b1",
+          "section": "integration",
+          "key": "B1",
+          "title": "Integration (Part B1)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 83.86,
+          "lines": [
+            {
+              "en": "Daniel, Simon and Millie are talking about making friends.",
+              "cn": "丹尼尔、西蒙和米莉正在谈论交朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/01.mp3",
+              "start": 3.161,
+              "end": 7.801
+            },
+            {
+              "en": "Listen to their conversation and tick the advice mentioned in their talk.",
+              "cn": "听他们的对话，勾选谈话中提到的建议。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/02.mp3",
+              "start": 8.682,
+              "end": 13.722
+            },
+            {
+              "en": "What do you think is the best way to make friends?",
+              "cn": "你认为交朋友最好的方法是什么？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/03.mp3",
+              "start": 16.663,
+              "end": 20.724
+            },
+            {
+              "en": "I think one of the best ways to make friends is to join a club.",
+              "cn": "我认为交朋友最好的方法之一是加入一个社团。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/04.mp3",
+              "start": 22.084,
+              "end": 27.405
+            },
+            {
+              "en": "Yes, I agree.",
+              "cn": "是的，我同意。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/05.mp3",
+              "start": 28.585,
+              "end": 30.165
+            },
+            {
+              "en": "When you join a club, you'll meet people with the same interests as you.",
+              "cn": "加入社团后，你会遇到和你有相同兴趣的人。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/06.mp3",
+              "start": 31.085,
+              "end": 36.846
+            },
+            {
+              "en": "True, that way you'll have a lot to talk about.",
+              "cn": "没错，这样你们会有很多话题可聊。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/07.mp3",
+              "start": 37.747,
+              "end": 41.847
+            },
+            {
+              "en": "But you'll need to be brave to speak to other people at the club.",
+              "cn": "但你需要勇敢地和社团里的其他人说话。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/08.mp3",
+              "start": 42.587,
+              "end": 47.068
+            },
+            {
+              "en": "Yes, it's important to be friendly and to smile at people.",
+              "cn": "是的，友善待人、对人微笑很重要。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/09.mp3",
+              "start": 48.128,
+              "end": 53.849
+            },
+            {
+              "en": "Another good place to make friends is the school dining hall.",
+              "cn": "另一个交朋友的好地方是学校食堂。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/10.mp3",
+              "start": 55.15,
+              "end": 59.811
+            },
+            {
+              "en": "You can sit next to someone and start a cheerful chat with them.",
+              "cn": "你可以坐到别人旁边，和他们愉快地聊天。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/11.mp3",
+              "start": 60.551,
+              "end": 65.492
+            },
+            {
+              "en": "Yes, or you can ask a friend to introduce you to someone else.",
+              "cn": "是的，或者你可以请朋友把你介绍给别人。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/12.mp3",
+              "start": 66.072,
+              "end": 71.793
+            },
+            {
+              "en": "That's a good idea, but it takes time to make friends, so don't give up if it doesn't happen quickly.",
+              "cn": "这是个好主意，但交朋友需要时间，所以如果进展不快，也不要放弃。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/13.mp3",
+              "start": 73.353,
+              "end": 81.834
+            },
+            {
+              "en": "That's true.",
+              "cn": "没错。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/14.mp3",
+              "start": 83.255,
+              "end": 84.255
+            }
+          ]
+        },
+        {
+          "id": "u1-int-b2",
+          "section": "integration",
+          "key": "B2",
+          "title": "Integration (Part B2)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 95.33,
+          "lines": [
+            {
+              "en": "Mr. Wu is telling the students how to get along with friends.",
+              "cn": "吴老师正在告诉学生们如何与朋友相处。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/01.mp3",
+              "start": 3.46,
+              "end": 7.961
+            },
+            {
+              "en": "Listen to him and complete the notes below.",
+              "cn": "听他说，并完成下面的笔记。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/02.mp3",
+              "start": 8.841,
+              "end": 12.141
+            },
+            {
+              "en": "Hello, students.",
+              "cn": "同学们好。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/03.mp3",
+              "start": 15.002,
+              "end": 15.922
+            },
+            {
+              "en": "I'm going to give you some tips on how to get along with your friends.",
+              "cn": "我要给你们一些与朋友相处的建议。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/04.mp3",
+              "start": 17.242,
+              "end": 21.642
+            },
+            {
+              "en": "First, be a good listener.",
+              "cn": "首先，做一个好的倾听者。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/05.mp3",
+              "start": 23.162,
+              "end": 25.363
+            },
+            {
+              "en": "It's important to get to know your friends well, so listen to them.",
+              "cn": "好好了解你的朋友很重要，所以要倾听他们。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/06.mp3",
+              "start": 27.023,
+              "end": 31.883
+            },
+            {
+              "en": "You can ask questions to show that you're interested in what they're saying.",
+              "cn": "你可以提问，表示你对他们说的话感兴趣。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/07.mp3",
+              "start": 33.544,
+              "end": 38.844
+            },
+            {
+              "en": "Body language can also help show that you're listening.",
+              "cn": "肢体语言也能帮助表明你在倾听。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/08.mp3",
+              "start": 40.464,
+              "end": 43.885
+            },
+            {
+              "en": "Try to look at your friends when they're talking and nod your head from time to time.",
+              "cn": "朋友说话时尽量看着他们，不时点点头。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/09.mp3",
+              "start": 45.885,
+              "end": 51.825
+            },
+            {
+              "en": "Second, be a cheerful person.",
+              "cn": "其次，做一个开朗的人。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/10.mp3",
+              "start": 53.926,
+              "end": 56.466
+            },
+            {
+              "en": "When you're with friends, focus on the good things in life.",
+              "cn": "和朋友在一起时，多关注生活中美好的事物。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/11.mp3",
+              "start": 58.646,
+              "end": 62.887
+            },
+            {
+              "en": "Share funny stories and happy experiences with them.",
+              "cn": "和他们分享有趣的故事和快乐的经历。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/12.mp3",
+              "start": 64.107,
+              "end": 67.927
+            },
+            {
+              "en": "It's also good to notice and care about your friend's feelings, so you can help them if they feel bad.",
+              "cn": "注意并关心朋友的感受也很好，这样他们难过时你可以帮助他们。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/13.mp3",
+              "start": 69.547,
+              "end": 77.508
+            },
+            {
+              "en": "A good friend makes you happy and cheers you up when you feel down.",
+              "cn": "好朋友会让你开心，在你低落时让你振作。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/14.mp3",
+              "start": 79.408,
+              "end": 84.489
+            },
+            {
+              "en": "Friendships are a treasure in our life, and everybody should know how to keep their friendships strong and healthy.",
+              "cn": "友谊是我们生活中的财富，每个人都应该知道如何让友谊保持牢固和健康。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/15.mp3",
+              "start": 86.089,
+              "end": 94.71
+            },
+            {
+              "en": "See you next time.",
+              "cn": "下次见。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/16.mp3",
+              "start": 94.73,
+              "end": 95.21
+            }
+          ]
+        },
+        {
+          "id": "u1-int-c",
+          "section": "integration",
+          "key": "C",
+          "title": "Integration (Part C)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 59.28,
+          "lines": [
+            {
+              "en": "Simon and Kitty are talking about how many friends to have.",
+              "cn": "西蒙和基蒂正在谈论应该有多少朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/01.mp3",
+              "start": 3.121,
+              "end": 7.541
+            },
+            {
+              "en": "Work in pairs and discuss your own ideas.",
+              "cn": "两人一组，讨论你们自己的想法。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/02.mp3",
+              "start": 8.502,
+              "end": 11.962
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/03.mp3",
+              "start": 13.142,
+              "end": 15.843
+            },
+            {
+              "en": "Simon, which do you think is better, having lots of friends or just a few?",
+              "cn": "西蒙，你觉得朋友多好还是朋友少好？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/04.mp3",
+              "start": 19.103,
+              "end": 25.545
+            },
+            {
+              "en": "I think it's better to have lots of friends.",
+              "cn": "我觉得朋友多更好。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/05.mp3",
+              "start": 26.345,
+              "end": 29.305
+            },
+            {
+              "en": "Really?",
+              "cn": "真的吗？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/06.mp3",
+              "start": 30.105,
+              "end": 30.525
+            },
+            {
+              "en": "I think it's more important to have a few really good friends.",
+              "cn": "我觉得有几个真正的好朋友更重要。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/07.mp3",
+              "start": 31.566,
+              "end": 36.166
+            },
+            {
+              "en": "But if you have lots of friends, you can play team games together, like football or basketball.",
+              "cn": "但如果你有很多朋友，你们可以一起玩团队游戏，比如足球或篮球。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/08.mp3",
+              "start": 36.747,
+              "end": 44.508
+            },
+            {
+              "en": "Yes, that's true.",
+              "cn": "是的，没错。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/09.mp3",
+              "start": 45.428,
+              "end": 46.888
+            },
+            {
+              "en": "But if you have just a few friends, you can get to know each other better.",
+              "cn": "但如果你只有几个朋友，你们可以更深入地了解彼此。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/10.mp3",
+              "start": 47.509,
+              "end": 53.03
+            },
+            {
+              "en": "You can also have more time to support each other.",
+              "cn": "你们也可以有更多时间互相支持。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/11.mp3",
+              "start": 53.73,
+              "end": 57.35
+            },
+            {
+              "en": "Maybe you have a point.",
+              "cn": "也许你说得有道理。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/12.mp3",
+              "start": 57.99,
+              "end": 59.431
+            }
+          ]
+        },
+        {
+          "id": "u1-int-d2",
+          "section": "integration",
+          "key": "D2",
+          "title": "Integration (Part D2)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 76.78,
+          "lines": [
+            {
+              "en": "Read Kitty's article about her best friend.",
+              "cn": "读基蒂关于她最好朋友的文章。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/01.mp3",
+              "start": 3.001,
+              "end": 6.322
+            },
+            {
+              "en": "My best friend.",
+              "cn": "我最好的朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/02.mp3",
+              "start": 10.283,
+              "end": 11.583
+            },
+            {
+              "en": "My best friend is Joan.",
+              "cn": "我最好的朋友是琼。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/03.mp3",
+              "start": 12.503,
+              "end": 14.684
+            },
+            {
+              "en": "I met her at a dance club five years ago.",
+              "cn": "五年前我在一个舞蹈社团认识了她。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/04.mp3",
+              "start": 15.544,
+              "end": 19.465
+            },
+            {
+              "en": "Joan is taller than me.",
+              "cn": "琼比我高。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/05.mp3",
+              "start": 20.546,
+              "end": 22.486
+            },
+            {
+              "en": "Her hair is long and soft.",
+              "cn": "她的头发又长又柔软。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/06.mp3",
+              "start": 23.267,
+              "end": 25.647
+            },
+            {
+              "en": "I like her bright smiling eyes.",
+              "cn": "我喜欢她明亮、带笑的眼睛。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/07.mp3",
+              "start": 26.827,
+              "end": 29.548
+            },
+            {
+              "en": "Eyes.",
+              "cn": "眼睛。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/08.mp3",
+              "start": 29.568,
+              "end": 29.688
+            },
+            {
+              "en": "They make her look pretty and kind.",
+              "cn": "它们让她看起来漂亮又善良。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/09.mp3",
+              "start": 30.469,
+              "end": 33.069
+            },
+            {
+              "en": "Joan is helpful and patient.",
+              "cn": "琼乐于助人又有耐心。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/10.mp3",
+              "start": 34.43,
+              "end": 36.81
+            },
+            {
+              "en": "Sometimes I cannot do well in our dance class and she is always kind to give me help.",
+              "cn": "有时我在舞蹈课上做不好，她总是好心地帮助我。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/11.mp3",
+              "start": 37.751,
+              "end": 45.633
+            },
+            {
+              "en": "Joan is caring and thoughtful.",
+              "cn": "琼体贴又细心。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/12.mp3",
+              "start": 46.893,
+              "end": 49.254
+            },
+            {
+              "en": "I often tell her when something worries me and she always tries to help and keeps it secret.",
+              "cn": "每当有事让我烦恼，我经常告诉她，她总是尽力帮忙，并替我保密。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/13.mp3",
+              "start": 50.134,
+              "end": 57.856
+            },
+            {
+              "en": "Joan is also a cheerful person.",
+              "cn": "琼也是个开朗的人。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/14.mp3",
+              "start": 58.916,
+              "end": 61.777
+            },
+            {
+              "en": "She likes to look on the bright side.",
+              "cn": "她喜欢看到事物好的一面。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/15.mp3",
+              "start": 62.678,
+              "end": 65.338
+            },
+            {
+              "en": "Every time I feel down she will cheer me up.",
+              "cn": "每次我情绪低落，她都会让我振作起来。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/16.mp3",
+              "start": 66.319,
+              "end": 70.26
+            },
+            {
+              "en": "I think Joan is great and I hope we will be best friends forever.",
+              "cn": "我觉得琼很棒，我希望我们永远是最好的朋友。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/17.mp3",
+              "start": 71.38,
+              "end": 77.342
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

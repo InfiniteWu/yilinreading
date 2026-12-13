@@ -16,6 +16,8 @@ data class Book(
     val phonemesPath: String = "",
     val audioManifest: String = "",
     val audioBase: String = "",
+    /** 音频 URL 的版本查询参数；新书复用网页版 mp3 时需带 v=16k 绕过旧边缘缓存。 */
+    val audioVersion: String? = null,
     val contentVersion: Int = 1,
     val audioBytes: Long = 0,
     val cover: String? = null,

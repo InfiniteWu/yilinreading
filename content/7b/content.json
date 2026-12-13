@@ -1,0 +1,1359 @@
+{
+  "version": 1,
+  "bookId": "7b",
+  "sections": [
+    {
+      "id": "welcome",
+      "name": "导入",
+      "en": "Welcome"
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "en": "Reading"
+    },
+    {
+      "id": "integration",
+      "name": "综合",
+      "en": "Integration"
+    },
+    {
+      "id": "words",
+      "name": "生词",
+      "en": "Word list"
+    }
+  ],
+  "units": [
+    {
+      "no": 1,
+      "title": "Dream homes",
+      "titleCn": "梦想家园",
+      "words": [
+        {
+          "en": "cottage",
+          "pos": "n.",
+          "cn": "（尤指）村舍，小别墅",
+          "phonetic": "/ˈkɒtɪdʒ/",
+          "example": "The cottage was cold and damp.",
+          "audio": "words/u1/cottage.mp3",
+          "exampleAudio": "words/u1/example/cottage.mp3"
+        },
+        {
+          "en": "farmhouse",
+          "pos": "n.",
+          "cn": "农场住宅，农舍",
+          "phonetic": "/ˈfɑːmhaʊs/",
+          "example": "Next to our farmhouse is a yard.",
+          "audio": "words/u1/farmhouse.mp3",
+          "exampleAudio": "words/u1/example/farmhouse.mp3"
+        },
+        {
+          "en": "mobile",
+          "pos": "adj.",
+          "cn": "可移动的",
+          "phonetic": "/ˈməʊbaɪl/",
+          "example": "In the summer her mobile home heats up like an oven.",
+          "audio": "words/u1/mobile.mp3",
+          "exampleAudio": "words/u1/example/mobile.mp3"
+        },
+        {
+          "en": "mobile home",
+          "pos": "n.",
+          "cn": "活动住房",
+          "phonetic": "",
+          "example": "In the summer her mobile home heats up like an oven.",
+          "audio": "words/u1/mobile_home.mp3",
+          "exampleAudio": "words/u1/example/mobile_home.mp3"
+        },
+        {
+          "en": "town",
+          "pos": "n.",
+          "cn": "镇，市镇",
+          "phonetic": "/taʊn/",
+          "example": "I live in a town house in the west of London.",
+          "audio": "words/u1/town.mp3",
+          "exampleAudio": "words/u1/example/town.mp3"
+        },
+        {
+          "en": "town house",
+          "pos": "n.",
+          "cn": "联排式住宅",
+          "phonetic": "",
+          "example": "I live in a town house in the west of London.",
+          "audio": "words/u1/town_house.mp3",
+          "exampleAudio": "words/u1/example/town_house.mp3"
+        },
+        {
+          "en": "west",
+          "pos": "n., adj. & adv.",
+          "cn": "西部；西方的；向西",
+          "phonetic": "/west/",
+          "example": "I live in a town house in the west of London.",
+          "audio": "words/u1/west.mp3",
+          "exampleAudio": "words/u1/example/west.mp3"
+        },
+        {
+          "en": "hundred",
+          "pos": "num.",
+          "cn": "许多，大量；一百",
+          "phonetic": "/ˈhʌndrəd/",
+          "example": "There are hundreds of books in the study.",
+          "audio": "words/u1/hundred.mp3",
+          "exampleAudio": "words/u1/example/hundred.mp3"
+        },
+        {
+          "en": "study",
+          "pos": "n.",
+          "cn": "书房",
+          "phonetic": "/ˈstʌdi/",
+          "example": "There are hundreds of books in the study.",
+          "audio": "words/u1/study.mp3",
+          "exampleAudio": "words/u1/example/study.mp3"
+        },
+        {
+          "en": "relaxing",
+          "pos": "adj.",
+          "cn": "令人放松的，轻松的",
+          "phonetic": "/rɪˈlæksɪŋ/",
+          "example": "It's relaxing to read books there.",
+          "audio": "words/u1/relaxing.mp3",
+          "exampleAudio": "words/u1/example/relaxing.mp3"
+        },
+        {
+          "en": "bedroom",
+          "pos": "n.",
+          "cn": "卧室",
+          "phonetic": "/ˈbedruːm/",
+          "example": "I like my bedroom the most. It's a room of my own.",
+          "audio": "words/u1/bedroom.mp3",
+          "exampleAudio": "words/u1/example/bedroom.mp3"
+        },
+        {
+          "en": "own",
+          "pos": "adj. & pron.",
+          "cn": "自己的，本人的",
+          "phonetic": "/əʊn/",
+          "example": "I like my bedroom the most. It's a room of my own.",
+          "audio": "words/u1/own.mp3",
+          "exampleAudio": "words/u1/example/own.mp3"
+        },
+        {
+          "en": "south",
+          "pos": "n., adj. & adv.",
+          "cn": "南部；南方的；向南",
+          "phonetic": "/saʊθ/",
+          "example": "My family lives in the south of Beijing.",
+          "audio": "words/u1/south.mp3",
+          "exampleAudio": "words/u1/example/south.mp3"
+        },
+        {
+          "en": "balcony",
+          "pos": "n.",
+          "cn": "阳台",
+          "phonetic": "/ˈbælkəni/",
+          "example": "It is not big, but we have a nice balcony.",
+          "audio": "words/u1/balcony.mp3",
+          "exampleAudio": "words/u1/example/balcony.mp3"
+        },
+        {
+          "en": "view",
+          "pos": "n.",
+          "cn": "风景；看法",
+          "phonetic": "/vjuː/",
+          "example": "I like to look at the nice view of the city there.",
+          "audio": "words/u1/view.mp3",
+          "exampleAudio": "words/u1/example/view.mp3"
+        },
+        {
+          "en": "mile",
+          "pos": "n.",
+          "cn": "英里",
+          "phonetic": "/maɪl/",
+          "example": "I live in a town 15 miles from London.",
+          "audio": "words/u1/mile.mp3",
+          "exampleAudio": "words/u1/example/mile.mp3"
+        },
+        {
+          "en": "relax",
+          "pos": "vi.",
+          "cn": "放松，休息",
+          "phonetic": "/rɪˈlæks/",
+          "example": "We love to relax in our living room and chat over a cup of tea.",
+          "audio": "words/u1/relax.mp3",
+          "exampleAudio": "words/u1/example/relax.mp3"
+        },
+        {
+          "en": "living room",
+          "pos": "n.",
+          "cn": "客厅，起居室",
+          "phonetic": "",
+          "example": "We love to relax in our living room and chat over a cup of tea.",
+          "audio": "words/u1/living_room.mp3",
+          "exampleAudio": "words/u1/example/living_room.mp3"
+        },
+        {
+          "en": "ahlan",
+          "pos": "",
+          "cn": "你好（阿拉伯语问候语）",
+          "phonetic": "/ˈɑːhəlæn/",
+          "example": "Ahlan! I’m Femi.",
+          "audio": "words/u1/ahlan.mp3",
+          "exampleAudio": "words/u1/example/ahlan.mp3"
+        },
+        {
+          "en": "village",
+          "pos": "n.",
+          "cn": "村庄，村镇",
+          "phonetic": "/ˈvɪlɪdʒ/",
+          "example": "I’m from a village near Cairo.",
+          "audio": "words/u1/village.mp3",
+          "exampleAudio": "words/u1/example/village.mp3"
+        },
+        {
+          "en": "carpet",
+          "pos": "n.",
+          "cn": "地毯",
+          "phonetic": "/ˈkɑːpɪt/",
+          "example": "We often eat our meals together on a carpet.",
+          "audio": "words/u1/carpet.mp3",
+          "exampleAudio": "words/u1/example/carpet.mp3"
+        },
+        {
+          "en": "next to",
+          "pos": "prep.",
+          "cn": "紧邻，在……近旁",
+          "phonetic": "",
+          "example": "Next to our farmhouse is a yard.",
+          "audio": "words/u1/next_to.mp3",
+          "exampleAudio": "words/u1/example/next_to.mp3"
+        },
+        {
+          "en": "yard",
+          "pos": "n.",
+          "cn": "院子",
+          "phonetic": "/jɑːd/",
+          "example": "Next to our farmhouse is a yard.",
+          "audio": "words/u1/yard.mp3",
+          "exampleAudio": "words/u1/example/yard.mp3"
+        },
+        {
+          "en": "hen",
+          "pos": "n.",
+          "cn": "母鸡",
+          "phonetic": "/hen/",
+          "example": "We keep some hens there.",
+          "audio": "words/u1/hen.mp3",
+          "exampleAudio": "words/u1/example/hen.mp3"
+        },
+        {
+          "en": "collect",
+          "pos": "vt.",
+          "cn": "收集，采集",
+          "phonetic": "/kəˈlekt/",
+          "example": "My sister and I like to collect the eggs.",
+          "audio": "words/u1/collect.mp3",
+          "exampleAudio": "words/u1/example/collect.mp3"
+        },
+        {
+          "en": "firework",
+          "pos": "n.",
+          "cn": "烟火，烟花",
+          "phonetic": "/ˈfaɪəwɜːk/",
+          "example": "The night looks bright and colourful under fireworks.",
+          "audio": "words/u1/firework.mp3",
+          "exampleAudio": "words/u1/example/firework.mp3"
+        },
+        {
+          "en": "BBQ",
+          "pos": "abbr.",
+          "cn": "(<r>¤= barbecue <r><r>§/ˈbɑːbɪkjuː/<r>)户外烧烤；烤架",
+          "phonetic": "",
+          "example": "It’s the weekend again, the perfect time to have a BBQ in the garden.",
+          "audio": "words/u1/BBQ.mp3",
+          "exampleAudio": "words/u1/example/BBQ.mp3"
+        },
+        {
+          "en": "zero",
+          "pos": "num.",
+          "cn": "零",
+          "phonetic": "/ˈzɪərəʊ/",
+          "example": "One minus one is zero.",
+          "audio": "words/u1/zero.mp3",
+          "exampleAudio": "words/u1/example/zero.mp3"
+        },
+        {
+          "en": "square",
+          "pos": "adj.",
+          "cn": "平方",
+          "phonetic": "/skweə(r)/",
+          "example": "Our flat is 98 square metres in area.",
+          "audio": "words/u1/square.mp3",
+          "exampleAudio": "words/u1/example/square.mp3"
+        },
+        {
+          "en": "metre",
+          "pos": "n.",
+          "cn": "(<r>¤＼AmE <r><r>¤meter<r>)米",
+          "phonetic": "/ˈmiːtə(r)/",
+          "example": "Our flat is 98 square metres in area.",
+          "audio": "words/u1/metre.mp3",
+          "exampleAudio": "words/u1/example/metre.mp3"
+        },
+        {
+          "en": "square metre",
+          "pos": "n.",
+          "cn": "平方米",
+          "phonetic": "",
+          "example": "Our flat is 98 square metres in area.",
+          "audio": "words/u1/square_metre.mp3",
+          "exampleAudio": "words/u1/example/square_metre.mp3"
+        },
+        {
+          "en": "number",
+          "pos": "n.",
+          "cn": "号码；数字；数量",
+          "phonetic": "/ˈnʌmbə(r)/",
+          "example": "Our phone number is 010-1212 1212.",
+          "audio": "words/u1/number.mp3",
+          "exampleAudio": "words/u1/example/number.mp3"
+        },
+        {
+          "en": "million",
+          "pos": "num.",
+          "cn": "一百万",
+          "phonetic": "/ˈmɪljən/",
+          "example": "There are more than 1.4 <r>|million<r> objects here.",
+          "audio": "words/u1/million.mp3",
+          "exampleAudio": "words/u1/example/million.mp3"
+        },
+        {
+          "en": "calendar",
+          "pos": "n.",
+          "cn": "历法；日历",
+          "phonetic": "/ˈkælɪndə(r)/",
+          "example": "Her family always eat <r>＼yuanxiao<r> on the Lantern Festival—the fifteenth day of the first month in the Chinese lunar <r>|calendar<r>.",
+          "audio": "words/u1/calendar.mp3",
+          "exampleAudio": "words/u1/example/calendar.mp3"
+        },
+        {
+          "en": "lunar calendar",
+          "pos": "n.",
+          "cn": "农历，阴历",
+          "phonetic": "/ˈluːnə(r)/",
+          "example": "Her family always eat <r>＼yuanxiao<r> on the Lantern Festival—the fifteenth day of the first month in the Chinese <r>|lunar calendar<r>.",
+          "audio": "words/u1/lunar_calendar.mp3",
+          "exampleAudio": "words/u1/example/lunar_calendar.mp3"
+        },
+        {
+          "en": "seaside",
+          "pos": "n.",
+          "cn": "海边，海滨",
+          "phonetic": "/ˈsiːsaɪd/",
+          "example": "I’d like to live in a seaside town.",
+          "audio": "words/u1/seaside.mp3",
+          "exampleAudio": "words/u1/example/seaside.mp3"
+        },
+        {
+          "en": "east",
+          "pos": "n., adj. & adv.",
+          "cn": "东部；东方的；向东",
+          "phonetic": "/iːst/",
+          "example": "East or west, home is best.",
+          "audio": "words/u1/east.mp3",
+          "exampleAudio": "words/u1/example/east.mp3"
+        },
+        {
+          "en": "stone",
+          "pos": "n.",
+          "cn": "石头；石块",
+          "phonetic": "/stəʊn/",
+          "example": "I live in a cool house made of stone and seagrass by the seaside.",
+          "audio": "words/u1/stone.mp3",
+          "exampleAudio": "words/u1/example/stone.mp3"
+        },
+        {
+          "en": "seagrass",
+          "pos": "n.",
+          "cn": "海草",
+          "phonetic": "/ˈsiːɡrɑːs/",
+          "example": "I live in a cool house made of stone and seagrass by the seaside.",
+          "audio": "words/u1/seagrass.mp3",
+          "exampleAudio": "words/u1/example/seagrass.mp3"
+        },
+        {
+          "en": "hold",
+          "pos": "vi.",
+          "cn": "承受住，坚持住",
+          "phonetic": "/həʊld/",
+          "example": "The house can hold up in the strong wind.",
+          "audio": "words/u1/hold.mp3",
+          "exampleAudio": "words/u1/example/hold.mp3"
+        },
+        {
+          "en": "hold up",
+          "pos": "",
+          "cn": "支撑得住",
+          "phonetic": "",
+          "example": "The house can hold up in the strong wind.",
+          "audio": "words/u1/hold_up.mp3",
+          "exampleAudio": "words/u1/example/hold_up.mp3"
+        },
+        {
+          "en": "wind",
+          "pos": "n.",
+          "cn": "风，气流",
+          "phonetic": "/wɪnd/",
+          "example": "The house can hold up in the strong wind.",
+          "audio": "words/u1/wind.mp3",
+          "exampleAudio": "words/u1/example/wind.mp3"
+        },
+        {
+          "en": "south-west",
+          "pos": "n., adj. & adv.",
+          "cn": "西南方；西南方的；向西南方",
+          "phonetic": "/ˌsaʊθ ˈwest/",
+          "example": "The house is in a mountain area of the south-west of China.",
+          "audio": "words/u1/south_west.mp3",
+          "exampleAudio": "words/u1/example/south_west.mp3"
+        },
+        {
+          "en": "bamboo",
+          "pos": "n.",
+          "cn": "竹，竹子",
+          "phonetic": "/ˌbæmˈbuː/",
+          "example": "I live in a lovely bamboo house with two floors.",
+          "audio": "words/u1/bamboo.mp3",
+          "exampleAudio": "words/u1/example/bamboo.mp3"
+        },
+        {
+          "en": "ground floor",
+          "pos": "n.",
+          "cn": "底层，一楼",
+          "phonetic": "/ɡraʊnd/",
+          "example": "I live on the ground floor.",
+          "audio": "words/u1/ground_floor.mp3",
+          "exampleAudio": "words/u1/example/ground_floor.mp3"
+        },
+        {
+          "en": "grassland",
+          "pos": "n.",
+          "cn": "草原，草地，草场",
+          "phonetic": "/ˈɡrɑːslænd/",
+          "example": "My home is on the grasslands. It’s like a big tent.",
+          "audio": "words/u1/grassland.mp3",
+          "exampleAudio": "words/u1/example/grassland.mp3"
+        },
+        {
+          "en": "north",
+          "pos": "n., adj. & adv.",
+          "cn": "北部；北方的；向北",
+          "phonetic": "/nɔːθ/",
+          "example": "The Olympic Park is in the north of Beijing.",
+          "audio": "words/u1/north.mp3",
+          "exampleAudio": "words/u1/example/north.mp3"
+        },
+        {
+          "en": "tent",
+          "pos": "n.",
+          "cn": "帐篷",
+          "phonetic": "/tent/",
+          "example": "My home is on the grasslands. It’s like a big tent.",
+          "audio": "words/u1/tent.mp3",
+          "exampleAudio": "words/u1/example/tent.mp3"
+        },
+        {
+          "en": "wood",
+          "pos": "n.",
+          "cn": "木，木头",
+          "phonetic": "/wʊd/",
+          "example": "The house is made of wood and other materials.",
+          "audio": "words/u1/wood.mp3",
+          "exampleAudio": "words/u1/example/wood.mp3"
+        },
+        {
+          "en": "build",
+          "pos": "vi. & vt.",
+          "cn": "建筑，建造",
+          "phonetic": "/bɪld/",
+          "example": "The house is easy to build and move.",
+          "audio": "words/u1/build.mp3",
+          "exampleAudio": "words/u1/example/build.mp3"
+        },
+        {
+          "en": "fishing",
+          "pos": "n.",
+          "cn": "钓鱼，捕鱼业(或活动)",
+          "phonetic": "/ˈfɪʃɪŋ/",
+          "example": "Sometimes I go fishing with my dad at the weekend.",
+          "audio": "words/u1/fishing.mp3",
+          "exampleAudio": "words/u1/example/fishing.mp3"
+        },
+        {
+          "en": "dry",
+          "pos": "adj.",
+          "cn": "干燥的，干的",
+          "phonetic": "/draɪ/",
+          "example": "We live on the first floor and keep animals below. It’s a good way to keep dry.",
+          "audio": "words/u1/dry.mp3",
+          "exampleAudio": "words/u1/example/dry.mp3"
+        },
+        {
+          "en": "ride",
+          "pos": "vt. & vi.",
+          "cn": "骑；驾驶；搭乘",
+          "phonetic": "/raɪd/",
+          "example": "My brother and I like to ride them. It’s exciting!",
+          "audio": "words/u1/ride.mp3",
+          "exampleAudio": "words/u1/example/ride.mp3"
+        },
+        {
+          "en": "centre",
+          "pos": "n.",
+          "cn": "(<r>¤＼AmE<r><r>¤ center<r>)（市镇的）中心区；中心",
+          "phonetic": "/ˈsentə(r)/",
+          "example": "My dream home is a house with two floors, away from the city centre.",
+          "audio": "words/u1/centre.mp3",
+          "exampleAudio": "words/u1/example/centre.mp3"
+        },
+        {
+          "en": "bathroom",
+          "pos": "n.",
+          "cn": "浴室；〈美〉卫生间",
+          "phonetic": "/ˈbɑːθruːm/",
+          "example": "There's a bathroom in my house.",
+          "audio": "words/u1/bathroom.mp3",
+          "exampleAudio": "words/u1/example/bathroom.mp3"
+        },
+        {
+          "en": "smell",
+          "pos": "vt.",
+          "cn": "闻，嗅（气味）",
+          "phonetic": "/smel/",
+          "example": "I can smell the flowers and hear the birds sing.",
+          "audio": "words/u1/smell.mp3",
+          "exampleAudio": "words/u1/example/smell.mp3"
+        },
+        {
+          "en": "sky",
+          "pos": "n.",
+          "cn": "天空",
+          "phonetic": "/skaɪ/",
+          "example": "I love to sit there at night and look at the stars in the sky.",
+          "audio": "words/u1/sky.mp3",
+          "exampleAudio": "words/u1/example/sky.mp3"
+        }
+      ],
+      "parts": [
+        {
+          "id": "u1-welcome-b",
+          "section": "welcome",
+          "key": "B",
+          "title": "Welcome to the unit (Part B)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 65.04,
+          "lines": [
+            {
+              "en": "Different types of houses.",
+              "cn": "不同类型的房屋。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/01.mp3",
+              "start": 2.7,
+              "end": 4.681
+            },
+            {
+              "en": "Simon is talking online with his foreign friend, Will, about different types of houses.",
+              "cn": "西蒙正在网上和他的外国朋友威尔谈论不同类型的房屋。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/02.mp3",
+              "start": 7.181,
+              "end": 14.462
+            },
+            {
+              "en": "Work in pairs and talk about your home.",
+              "cn": "两人一组，谈谈你的家。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/03.mp3",
+              "start": 15.562,
+              "end": 18.742
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/04.mp3",
+              "start": 19.902,
+              "end": 22.703
+            },
+            {
+              "en": "What type of house do you live in, Will?",
+              "cn": "威尔，你住在什么样的房子里？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/05.mp3",
+              "start": 24.223,
+              "end": 27.503
+            },
+            {
+              "en": "I live in a townhouse in the west of London.",
+              "cn": "我住在伦敦西部的一栋联排别墅里。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/06.mp3",
+              "start": 28.483,
+              "end": 32.384
+            },
+            {
+              "en": "What's your favourite place at home?",
+              "cn": "你家里最喜欢的地方是哪里？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/07.mp3",
+              "start": 33.404,
+              "end": 35.944
+            },
+            {
+              "en": "I like the study best.",
+              "cn": "我最喜欢书房。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/08.mp3",
+              "start": 36.904,
+              "end": 38.865
+            },
+            {
+              "en": "There are hundreds of books in the study.",
+              "cn": "书房里有几百本书。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/09.mp3",
+              "start": 39.565,
+              "end": 42.565
+            },
+            {
+              "en": "It's relaxing to read books there.",
+              "cn": "在那里看书很放松。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/10.mp3",
+              "start": 43.385,
+              "end": 46.166
+            },
+            {
+              "en": "What about you?",
+              "cn": "你呢？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/11.mp3",
+              "start": 47.046,
+              "end": 47.926
+            },
+            {
+              "en": "I live in a flat in a tall building.",
+              "cn": "我住在一栋高楼里的一套公寓里。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/12.mp3",
+              "start": 49.226,
+              "end": 52.406
+            },
+            {
+              "en": "I like my bedroom the most.",
+              "cn": "我最喜欢我的卧室。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/13.mp3",
+              "start": 53.386,
+              "end": 55.307
+            },
+            {
+              "en": "It's a room of my own.",
+              "cn": "这是我自己的房间。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/14.mp3",
+              "start": 56.327,
+              "end": 58.427
+            },
+            {
+              "en": "I can put up my favourite pictures on the wall.",
+              "cn": "我可以把我最喜欢的画挂在墙上。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/15.mp3",
+              "start": 59.747,
+              "end": 63.748
+            },
+            {
+              "en": "That's nice.",
+              "cn": "那真好。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/16.mp3",
+              "start": 64.388,
+              "end": 65.348
+            }
+          ]
+        },
+        {
+          "id": "u1-reading",
+          "section": "reading",
+          "key": "",
+          "title": "Reading",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 125.28,
+          "lines": [
+            {
+              "en": "Homes around the world.",
+              "cn": "世界各地的家。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/01.mp3",
+              "start": 1.8,
+              "end": 3.6
+            },
+            {
+              "en": "Simon wants to learn about homes around the world.",
+              "cn": "西蒙想了解世界各地的家。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/02.mp3",
+              "start": 5.16,
+              "end": 9.201
+            },
+            {
+              "en": "Here are three blog posts by students from different countries.",
+              "cn": "以下是来自不同国家的学生写的三篇博客文章。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/03.mp3",
+              "start": 10.381,
+              "end": 15.161
+            },
+            {
+              "en": "Ni hao.",
+              "cn": "你好。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/04.mp3",
+              "start": 18.481,
+              "end": 18.961
+            },
+            {
+              "en": "My name is Li Mengjian.",
+              "cn": "我叫李梦健。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/05.mp3",
+              "start": 20.121,
+              "end": 22.161
+            },
+            {
+              "en": "My family lives in the south of Beijing.",
+              "cn": "我家住在北京南部。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/06.mp3",
+              "start": 23.401,
+              "end": 26.462
+            },
+            {
+              "en": "Our flat is on the 22nd floor.",
+              "cn": "我们的公寓在22楼。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/07.mp3",
+              "start": 28.242,
+              "end": 31.082
+            },
+            {
+              "en": "It is not big, but we have a nice balcony.",
+              "cn": "它不大，但我们有一个漂亮的阳台。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/08.mp3",
+              "start": 32.342,
+              "end": 35.882
+            },
+            {
+              "en": "I like to look at the nice view of the city there.",
+              "cn": "我喜欢在那里欣赏城市的美景。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/09.mp3",
+              "start": 37.142,
+              "end": 40.403
+            },
+            {
+              "en": "I often help my parents in the kitchen and share stories about school with them.",
+              "cn": "我经常在厨房帮父母，并和他们分享学校里的故事。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/10.mp3",
+              "start": 41.783,
+              "end": 47.423
+            },
+            {
+              "en": "Hello, I'm Neil.",
+              "cn": "你好，我是尼尔。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/11.mp3",
+              "start": 49.043,
+              "end": 50.643
+            },
+            {
+              "en": "I live in a town 15 miles from London.",
+              "cn": "我住在一个离伦敦15英里的镇上。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/12.mp3",
+              "start": 51.883,
+              "end": 55.323
+            },
+            {
+              "en": "My family and I live in a house with two floors.",
+              "cn": "我和家人住在一栋两层的房子里。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/13.mp3",
+              "start": 56.424,
+              "end": 61.104
+            },
+            {
+              "en": "We love to relax in our living room and chat over a cup of tea.",
+              "cn": "我们喜欢在客厅里放松，边喝茶边聊天。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/14.mp3",
+              "start": 61.984,
+              "end": 67.604
+            },
+            {
+              "en": "I like the garden best.",
+              "cn": "我最喜欢花园。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/15.mp3",
+              "start": 69.024,
+              "end": 70.764
+            },
+            {
+              "en": "My brother Tom and I like to water the flowers.",
+              "cn": "我和弟弟汤姆喜欢给花浇水。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/16.mp3",
+              "start": 71.825,
+              "end": 75.825
+            },
+            {
+              "en": "We always have fun with our dog there too.",
+              "cn": "我们和狗在那里也总是玩得很开心。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/17.mp3",
+              "start": 76.985,
+              "end": 80.625
+            },
+            {
+              "en": "Ahlan, I'm Femi.",
+              "cn": "你好，我是费米。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/18.mp3",
+              "start": 82.385,
+              "end": 84.445
+            },
+            {
+              "en": "I'm from a village near Cairo.",
+              "cn": "我来自开罗附近的一个村庄。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/19.mp3",
+              "start": 85.405,
+              "end": 87.746
+            },
+            {
+              "en": "There are seven people in my family.",
+              "cn": "我家有七口人。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/20.mp3",
+              "start": 88.626,
+              "end": 91.726
+            },
+            {
+              "en": "We often eat our meals together on a carpet.",
+              "cn": "我们经常一起坐在地毯上吃饭。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/21.mp3",
+              "start": 92.606,
+              "end": 96.946
+            },
+            {
+              "en": "Next to our farmhouse is a yard.",
+              "cn": "我们的农舍旁边有一个院子。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/22.mp3",
+              "start": 98.386,
+              "end": 101.886
+            },
+            {
+              "en": "We keep some hens there.",
+              "cn": "我们在那里养了一些母鸡。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/23.mp3",
+              "start": 102.666,
+              "end": 104.907
+            },
+            {
+              "en": "My sister and I like to collect the eggs.",
+              "cn": "我和妹妹喜欢捡鸡蛋。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/24.mp3",
+              "start": 105.807,
+              "end": 109.847
+            },
+            {
+              "en": "That's my favourite part of the day.",
+              "cn": "那是我一天中最喜欢的时刻。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/25.mp3",
+              "start": 110.627,
+              "end": 113.507
+            },
+            {
+              "en": "We also have a cotton field by the Nile River.",
+              "cn": "我们在尼罗河边还有一块棉田。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/26.mp3",
+              "start": 114.727,
+              "end": 119.448
+            },
+            {
+              "en": "During the busy season, we children often help in the field.",
+              "cn": "在农忙季节，我们孩子经常在地里帮忙。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/27.mp3",
+              "start": 120.228,
+              "end": 125.508
+            }
+          ]
+        },
+        {
+          "id": "u1-int-b",
+          "section": "integration",
+          "key": "B",
+          "title": "Integration (Part B)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 105.58,
+          "lines": [
+            {
+              "en": "Sweet home.",
+              "cn": "甜蜜的家。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/01.mp3",
+              "start": 1.78,
+              "end": 2.68
+            },
+            {
+              "en": "Simon is listening to three students introduce their homes.",
+              "cn": "西蒙正在听三位学生介绍他们的家。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/02.mp3",
+              "start": 5.301,
+              "end": 10.322
+            },
+            {
+              "en": "Listen with him and complete the notes below.",
+              "cn": "和他一起听，并完成下面的笔记。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/03.mp3",
+              "start": 11.482,
+              "end": 14.762
+            },
+            {
+              "en": "Hi, I'm Li Yan.",
+              "cn": "你好，我是李燕。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/04.mp3",
+              "start": 16.983,
+              "end": 18.603
+            },
+            {
+              "en": "I live in a cool house made of stone and seagrass by the seaside.",
+              "cn": "我住在海边一栋用石头和海草建成的漂亮房子里。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/05.mp3",
+              "start": 19.443,
+              "end": 24.784
+            },
+            {
+              "en": "We have two bedrooms and a living room.",
+              "cn": "我们有两间卧室和一间客厅。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/06.mp3",
+              "start": 26.044,
+              "end": 29.104
+            },
+            {
+              "en": "Sometimes I go fishing with my dad at the weekend.",
+              "cn": "周末我有时和爸爸去钓鱼。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/07.mp3",
+              "start": 30.085,
+              "end": 34.225
+            },
+            {
+              "en": "We also get to jump into the sea for a swim now and then.",
+              "cn": "我们偶尔也会跳进海里游泳。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/08.mp3",
+              "start": 35.125,
+              "end": 39.786
+            },
+            {
+              "en": "I love my home.",
+              "cn": "我爱我的家。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/09.mp3",
+              "start": 40.706,
+              "end": 41.946
+            },
+            {
+              "en": "Hello, my name is Yu Tao.",
+              "cn": "你好，我叫于涛。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/10.mp3",
+              "start": 44.047,
+              "end": 46.767
+            },
+            {
+              "en": "I live in a lovely bamboo house with two floors.",
+              "cn": "我住在一栋可爱的两层竹楼里。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/11.mp3",
+              "start": 48.227,
+              "end": 52.728
+            },
+            {
+              "en": "We live on the first floor and keep animals below.",
+              "cn": "我们住在二楼，楼下养着动物。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/12.mp3",
+              "start": 53.708,
+              "end": 58.069
+            },
+            {
+              "en": "It's a good way to keep dry.",
+              "cn": "这是保持干燥的好办法。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/13.mp3",
+              "start": 59.089,
+              "end": 60.929
+            },
+            {
+              "en": "Almost all the things in my house are made of bamboo.",
+              "cn": "我家几乎所有东西都是用竹子做的。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/14.mp3",
+              "start": 62.309,
+              "end": 66.47
+            },
+            {
+              "en": "We sometimes cook rice in bamboo.",
+              "cn": "我们有时用竹子煮米饭。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/15.mp3",
+              "start": 67.73,
+              "end": 70.171
+            },
+            {
+              "en": "It's delicious.",
+              "cn": "很好吃。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/16.mp3",
+              "start": 71.131,
+              "end": 72.151
+            },
+            {
+              "en": "Hi, I'm Hulan.",
+              "cn": "你好，我是胡兰。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/17.mp3",
+              "start": 75.091,
+              "end": 76.992
+            },
+            {
+              "en": "My home is on the grasslands.",
+              "cn": "我的家在草原上。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/18.mp3",
+              "start": 78.212,
+              "end": 80.372
+            },
+            {
+              "en": "It's like a big tent.",
+              "cn": "它就像一个大帐篷。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/19.mp3",
+              "start": 81.372,
+              "end": 82.752
+            },
+            {
+              "en": "We move three or four times every year.",
+              "cn": "我们每年搬三四次家。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/20.mp3",
+              "start": 83.713,
+              "end": 86.833
+            },
+            {
+              "en": "My family has 1,000 sheep and 80 cows.",
+              "cn": "我家有1000只羊和80头牛。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/21.mp3",
+              "start": 88.013,
+              "end": 92.694
+            },
+            {
+              "en": "Sometimes I help look after them.",
+              "cn": "有时我会帮忙照看它们。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/22.mp3",
+              "start": 93.754,
+              "end": 96.274
+            },
+            {
+              "en": "But the best part?",
+              "cn": "但最棒的是什么呢？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/23.mp3",
+              "start": 97.435,
+              "end": 98.515
+            },
+            {
+              "en": "We have horses.",
+              "cn": "我们有马。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/24.mp3",
+              "start": 99.435,
+              "end": 100.375
+            },
+            {
+              "en": "My brother and I like to ride them.",
+              "cn": "我和哥哥喜欢骑马。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/25.mp3",
+              "start": 101.555,
+              "end": 103.916
+            },
+            {
+              "en": "It's exciting!",
+              "cn": "太刺激了！",
+              "role": "",
+              "audio": "audio/u1/u1-int-b/26.mp3",
+              "start": 104.796,
+              "end": 106.036
+            }
+          ]
+        },
+        {
+          "id": "u1-int-c",
+          "section": "integration",
+          "key": "C",
+          "title": "Integration (Part C)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 52.04,
+          "lines": [
+            {
+              "en": "Amy and Sandy are talking about where they would like to live.",
+              "cn": "埃米和桑迪正在谈论他们想住在哪里。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/01.mp3",
+              "start": 2.28,
+              "end": 7.101
+            },
+            {
+              "en": "Work in pairs and talk about the topic.",
+              "cn": "两人一组，谈谈这个话题。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/02.mp3",
+              "start": 8.161,
+              "end": 11.362
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/03.mp3",
+              "start": 12.542,
+              "end": 15.382
+            },
+            {
+              "en": "China is very large and people in different areas enjoy different lives.",
+              "cn": "中国很大，不同地区的人们过着不同的生活。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/04.mp3",
+              "start": 16.342,
+              "end": 23.704
+            },
+            {
+              "en": "Where would you like to live, Sandy?",
+              "cn": "桑迪，你想住在哪里？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/05.mp3",
+              "start": 24.564,
+              "end": 26.864
+            },
+            {
+              "en": "I'd like to live on the grasslands.",
+              "cn": "我想住在草原上。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/06.mp3",
+              "start": 28.404,
+              "end": 30.865
+            },
+            {
+              "en": "Why?",
+              "cn": "为什么？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/07.mp3",
+              "start": 32.145,
+              "end": 32.445
+            },
+            {
+              "en": "Because life there is free and relaxing, and it's interesting to move with the seasons.",
+              "cn": "因为那里的生活自由又放松，而且随着季节迁徙很有趣。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/08.mp3",
+              "start": 33.945,
+              "end": 41.626
+            },
+            {
+              "en": "What about you, Amy?",
+              "cn": "你呢，埃米？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/09.mp3",
+              "start": 42.766,
+              "end": 43.987
+            },
+            {
+              "en": "I'd like to live in a seaside town.",
+              "cn": "我想住在海边的小镇。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/10.mp3",
+              "start": 45.127,
+              "end": 47.787
+            },
+            {
+              "en": "The beach is a great place to relax and have fun.",
+              "cn": "海滩是放松和玩耍的好地方。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/11.mp3",
+              "start": 48.527,
+              "end": 52.248
+            }
+          ]
+        },
+        {
+          "id": "u1-int-d2",
+          "section": "integration",
+          "key": "D2",
+          "title": "Integration (Part D2)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 66.46,
+          "lines": [
+            {
+              "en": "Read Millie's article about her dream home.",
+              "cn": "读米莉关于她梦想家园的文章。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/01.mp3",
+              "start": 2.401,
+              "end": 6.161
+            },
+            {
+              "en": "My dream home.",
+              "cn": "我的梦想家园。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/02.mp3",
+              "start": 6.982,
+              "end": 8.522
+            },
+            {
+              "en": "My dream home is a house with two floors away from the city centre.",
+              "cn": "我的梦想家园是一栋远离市中心的两层房子。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/03.mp3",
+              "start": 9.882,
+              "end": 16.104
+            },
+            {
+              "en": "It has a nice garden with lots of flowers and trees.",
+              "cn": "它有一个漂亮的花园，里面有很多花和树。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/04.mp3",
+              "start": 17.244,
+              "end": 21.705
+            },
+            {
+              "en": "I can smell the flowers and hear the birds singing.",
+              "cn": "我能闻到花香，听到鸟儿歌唱。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/05.mp3",
+              "start": 22.705,
+              "end": 26.526
+            },
+            {
+              "en": "On the first floor there is a balcony.",
+              "cn": "一楼有一个阳台。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/06.mp3",
+              "start": 28.127,
+              "end": 30.807
+            },
+            {
+              "en": "I love to sit there at night and look at the stars in the sky.",
+              "cn": "我喜欢晚上坐在那里看天上的星星。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/07.mp3",
+              "start": 31.668,
+              "end": 36.449
+            },
+            {
+              "en": "The house is big, so my grandparents can live with us and we can take good care of them.",
+              "cn": "房子很大，所以我的祖父母可以和我们一起住，我们可以好好照顾他们。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/08.mp3",
+              "start": 38.149,
+              "end": 45.611
+            },
+            {
+              "en": "At the weekend, we often have a big dinner.",
+              "cn": "周末我们经常吃一顿丰盛的晚餐。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/09.mp3",
+              "start": 47.291,
+              "end": 50.992
+            },
+            {
+              "en": "After that, I enjoy playing Chinese chess with Grandpa.",
+              "cn": "之后，我喜欢和爷爷下中国象棋。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/10.mp3",
+              "start": 52.412,
+              "end": 56.953
+            },
+            {
+              "en": "Sometimes, I help Mum and Dad with some cleaning.",
+              "cn": "有时我会帮爸爸妈妈打扫卫生。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/11.mp3",
+              "start": 58.154,
+              "end": 61.895
+            },
+            {
+              "en": "This is my dream home.",
+              "cn": "这就是我的梦想家园。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/12.mp3",
+              "start": 63.095,
+              "end": 65.035
+            },
+            {
+              "en": "I love it!",
+              "cn": "我爱它！",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/13.mp3",
+              "start": 65.876,
+              "end": 66.596
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

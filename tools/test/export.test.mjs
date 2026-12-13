@@ -20,9 +20,12 @@ import {
 
 const book = { id: "7a", contentVersion: 2 };
 
-test("toRelativeAudio 去掉 audio/ 前缀并改后缀", () => {
-  assert.equal(toRelativeAudio("audio/u1-welcome-a/01.mp3"), "u1-welcome-a/01.m4a");
-  assert.equal(toRelativeAudio("audio/words/u1/example/greet.mp3"), "words/u1/example/greet.m4a");
+test("toRelativeAudio 复用网页版 mp3，只做相对化", () => {
+  assert.equal(toRelativeAudio("audio/u1-welcome-a/01.mp3"), "u1-welcome-a/01.mp3");
+  assert.equal(toRelativeAudio("audio/words/u1/example/greet.mp3"), "words/u1/example/greet.mp3");
+  assert.equal(toRelativeAudio("audio/books/7b/audio/u1/u1-welcome-b/01.mp3", "7b"), "audio/u1/u1-welcome-b/01.mp3");
+  assert.equal(toRelativeAudio("audio/books/7b/words/u1/cottage.mp3", "7b"), "words/u1/cottage.mp3");
+  assert.equal(toRelativeAudio("audio/u1-welcome-a/01.mp3", "7a", "m4a"), "u1-welcome-a/01.m4a");
   assert.equal(toRelativeAudio(""), "");
   assert.equal(toRelativeAudio(undefined), "");
 });
@@ -80,20 +83,23 @@ test("buildContent 把生词保留在 unit 层并重写音频路径", () => {
   assert.equal(content.bookId, "7a");
   assert.equal(content.units.length, 1);
   assert.equal(content.units[0].words.length, 1);
-  assert.equal(content.units[0].words[0].audio, "words/u1/greet.m4a");
-  assert.equal(content.units[0].words[0].exampleAudio, "words/u1/example/greet.m4a");
+  assert.equal(content.units[0].words[0].audio, "words/u1/greet.mp3");
+  assert.equal(content.units[0].words[0].exampleAudio, "words/u1/example/greet.mp3");
   assert.equal(content.units[0].parts[0].duration, 10.5);
-  assert.equal(content.units[0].parts[0].lines[0].audio, "u1-welcome-a/01.m4a");
+  assert.equal(content.units[0].parts[0].lines[0].audio, "u1-welcome-a/01.mp3");
   assert.deepEqual([...collectAudioRefs(content)].sort(), [
-    "u1-welcome-a/01.m4a",
-    "words/u1/example/greet.m4a",
-    "words/u1/greet.m4a",
+    "u1-welcome-a/01.mp3",
+    "words/u1/example/greet.mp3",
+    "words/u1/greet.mp3",
   ]);
 });
 
 test("buildPhonemes 转换 key", () => {
   const phonemes = buildPhonemes({ "audio/u1-welcome-a/01.mp3": ["g", "ʊ"] });
-  assert.deepEqual(phonemes, { "u1-welcome-a/01.m4a": ["g", "ʊ"] });
+  assert.deepEqual(phonemes, { "u1-welcome-a/01.mp3": ["g", "ʊ"] });
+  assert.deepEqual(buildPhonemes({ "audio/u1-welcome-a/01.mp3": ["g", "ʊ"] }, "7a", "m4a"), {
+    "u1-welcome-a/01.m4a": ["g", "ʊ"],
+  });
 });
 
 test("validateBook 能报出缺失音频、音素表错位", () => {
@@ -115,13 +121,13 @@ test("validateBook 能报出缺失音频、音素表错位", () => {
             title: "",
             note: { en: "", cn: "" },
             duration: 1,
-            lines: [{ en: "Hi", cn: "", role: "", audio: "missing.m4a", start: 0, end: 1 }],
+            lines: [{ en: "Hi", cn: "", role: "", audio: "missing.mp3", start: 0, end: 1 }],
           },
         ],
       },
     ],
   };
-  const report = validateBook("7a", content, { "other.m4a": ["a"] }, { version: 1, bookId: "7a", files: [] });
+  const report = validateBook("7a", content, { "other.mp3": ["a"] }, { version: 1, bookId: "7a", files: [] });
   assert.equal(report.errors.length, 2);
   assert.ok(report.errors.some((line) => line.includes("引用缺失")));
   assert.ok(report.errors.some((line) => line.includes("音素表 key")));
@@ -137,8 +143,17 @@ test("buildManifestBook 生成 R2 路径与 audioBase", () => {
   assert.equal(entry.contentPath, "books/7a/content.json");
   assert.equal(entry.audioManifest, "books/7a/audio-manifest.json");
   assert.equal(entry.audioBase, "https://reading-audio.jorinedu.top/books/7a/audio/");
+  assert.equal(entry.audioVersion, null);
   assert.equal(entry.audioBytes, 100);
   assert.equal(entry.cover, null);
+
+  const newer = buildManifestBook(
+    { audioBase: "https://reading-audio.jorinedu.top" },
+    { id: "7b", audioBasePath: "books/7b/", audioVersion: "16k" },
+    { files: [] }
+  );
+  assert.equal(newer.audioBase, "https://reading-audio.jorinedu.top/books/7b/");
+  assert.equal(newer.audioVersion, "16k");
 });
 
 test("真实源数据：8 单元 / 46 parts / 584 句 / 396 词 / 1372 音频", async (t) => {
@@ -155,7 +170,9 @@ test("真实源数据：8 单元 / 46 parts / 584 句 / 396 词 / 1372 音频", 
     await import("node:fs/promises").then((fs) => fs.readFile(path.join(sourceDir, "data.js"), "utf8")),
     "STUDENT_DATA"
   );
-  const content = buildContent(book, data);
+  // 7A 沿用在 R2 上已有的 m4a 路径，不复用网页版 mp3。
+  const book7a = { ...book, audioFormat: "m4a" };
+  const content = buildContent(book7a, data);
   const counts = content.units.reduce(
     (acc, unit) => {
       acc.parts += unit.parts.length;
@@ -172,7 +189,8 @@ test("真实源数据：8 单元 / 46 parts / 584 句 / 396 词 / 1372 音频", 
   assert.equal(counts.words, 396);
   assert.equal(collectAudioRefs(content).size, 1372);
 
-  const audioDir = resolveFromRoot(config.audioDir);
+  // 复用网页版 mp3：7A 音频清单来自源项目的 audio/ 目录。
+  const audioDir = resolveFromRoot(config.books[0].audioDir);
   try {
     await stat(path.join(audioDir, "u1-welcome-a/01.m4a"));
   } catch {
@@ -189,7 +207,7 @@ test("真实源数据：8 单元 / 46 parts / 584 句 / 396 词 / 1372 音频", 
     ),
     "PHONEMES"
   );
-  const report = validateBook("7a", content, buildPhonemes(phonemes), audioManifest);
+  const report = validateBook("7a", content, buildPhonemes(phonemes, "7a", "m4a"), audioManifest);
   assert.deepEqual(report.errors, []);
   assert.equal(report.stats.phonemes, 584);
   assert.ok(ROOT.endsWith("yilinreading"));

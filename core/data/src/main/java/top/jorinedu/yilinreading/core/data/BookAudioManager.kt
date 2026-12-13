@@ -85,6 +85,19 @@ class BookAudioManager(
         }.getOrDefault(false)
     }
 
+    /**
+     * 根据本地 `.ready` 标记判定一批书的下载状态；只读磁盘，不走网络。
+     *
+     * 正在下载的书会被跳过，以免覆盖 WorkManager 正在推进的进度与自动进入逻辑。
+     * 判定结果无论真假都会写回（见 [DownloadStateResolver.detected]），不会留下 Checking 悬空态。
+     */
+    suspend fun detect(books: List<Book>): Map<String, DownloadState> =
+        withContext(dispatchers.io) {
+            books
+                .filter { DownloadStateResolver.needsDetect(state(it.id)) }
+                .associate { it.id to DownloadStateResolver.detected(checkReady(it)) }
+        }
+
     fun enqueue(book: Book) {
         val request = OneTimeWorkRequestBuilder<BookDownloadWorker>()
             .setInputData(workDataOf(KEY_BOOK to AppJson.encodeToString(Book.serializer(), book)))
@@ -98,6 +111,13 @@ class BookAudioManager(
         update(book.id, DownloadState.Checking)
         runCatching {
             val manifest = fetchManifest(book)
+            // 音频格式/体积变化（如转码 m4a -> 复用网页版 mp3）时清掉旧文件，
+            // 避免新旧两份音频同时占用空间。marker 不存在时不清理，以保留断点续传进度。
+            val marker = markerFile(book.id)
+            if (marker.exists() && marker.readText().trim() != book.audioBytes.toString()) {
+                audioDir(book.id).deleteRecursively()
+                marker.delete()
+            }
             val total = manifest.files.size
             val totalBytes = manifest.files.sumOf { it.size }
             val done = AtomicInteger(0)
@@ -162,7 +182,10 @@ class BookAudioManager(
     private suspend fun ensureFile(book: Book, file: top.jorinedu.yilinreading.core.model.AudioFile) {
         val target = localFile(book.id, file.path)
         if (target.exists() && target.length() == file.size) return
-        val data = api.getBytes(book.audioBase + file.path)
+        // 新书复用网页版 mp3：网页版 URL 带 ?v=16k，App 也要带，
+        // 否则会命中边缘缓存里的旧（未压缩）对象，导致 sha256/大小校验失败。
+        val version = book.audioVersion?.takeIf { it.isNotBlank() }?.let { "?v=$it" } ?: ""
+        val data = api.getBytes(book.audioBase + file.path + version)
         require(data.size.toLong() == file.size) { "文件大小不符：${file.path}" }
         require(sha256(data).equals(file.sha256, ignoreCase = true)) { "校验和不符：${file.path}" }
         target.parentFile?.mkdirs()

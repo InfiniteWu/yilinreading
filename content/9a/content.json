@@ -1,0 +1,1607 @@
+{
+  "version": 1,
+  "bookId": "9a",
+  "sections": [
+    {
+      "id": "welcome",
+      "name": "导入",
+      "en": "Welcome"
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "en": "Reading"
+    },
+    {
+      "id": "integration",
+      "name": "综合",
+      "en": "Integration"
+    },
+    {
+      "id": "words",
+      "name": "生词",
+      "en": "Word list"
+    }
+  ],
+  "units": [
+    {
+      "no": 1,
+      "title": "Know yourself",
+      "titleCn": "了解自己",
+      "words": [
+        {
+          "en": "energetic",
+          "pos": "adj.",
+          "cn": "精力充沛的",
+          "phonetic": "/ˌenəˈdʒetɪk/",
+          "example": "I’m active and energetic, and I love working with people.",
+          "audio": "words/u1/energetic.mp3",
+          "exampleAudio": "words/u1/example/energetic.mp3"
+        },
+        {
+          "en": "organized",
+          "pos": "adj.",
+          "cn": "有条理的",
+          "phonetic": "/ˈɔːɡənaɪzd/",
+          "example": "Suzy is very organized. She keeps all her things in good order.",
+          "audio": "words/u1/organized.mp3",
+          "exampleAudio": "words/u1/example/organized.mp3"
+        },
+        {
+          "en": "order",
+          "pos": "n.",
+          "cn": "条理；顺序",
+          "phonetic": "/ˈɔːdə(r)/",
+          "example": "Suzy is very organized. She keeps all her things in good order.",
+          "audio": "words/u1/order.mp3",
+          "exampleAudio": "words/u1/example/order.mp3"
+        },
+        {
+          "en": "keep ... in (good) order",
+          "pos": "",
+          "cn": "保持整齐",
+          "phonetic": "",
+          "example": "Suzy is very organized. She keeps all her things in good order.",
+          "audio": "words/u1/keep_in_good_order.mp3",
+          "exampleAudio": "words/u1/example/keep_in_good_order.mp3"
+        },
+        {
+          "en": "explain",
+          "pos": "vt. & vi.",
+          "cn": "解释",
+          "phonetic": "/ɪkˈspleɪn/",
+          "example": "Mr Wu is patient. He explains the grammar rules to us carefully.",
+          "audio": "words/u1/explain.mp3",
+          "exampleAudio": "words/u1/example/explain.mp3"
+        },
+        {
+          "en": "come up with",
+          "pos": "",
+          "cn": "想出，找到（答案）",
+          "phonetic": "",
+          "example": "Daniel is creative. He often comes up with new ideas.",
+          "audio": "words/u1/come_up_with.mp3",
+          "exampleAudio": "words/u1/example/come_up_with.mp3"
+        },
+        {
+          "en": "careless",
+          "pos": "adj.",
+          "cn": "粗心的",
+          "phonetic": "/ˈkeələs/",
+          "example": "I’m careless sometimes, especially with numbers.",
+          "audio": "words/u1/careless.mp3",
+          "exampleAudio": "words/u1/example/careless.mp3"
+        },
+        {
+          "en": "neither",
+          "pos": "adv., det. & pron.",
+          "cn": "<r>¤＼adv. <r>也不 <r>¤＼det. & pron. <r>两者都不",
+          "phonetic": "/ˈnaɪðə(r)/",
+          "example": "Neither my parents nor I think I will make a good accountant.",
+          "audio": "words/u1/neither.mp3",
+          "exampleAudio": "words/u1/example/neither.mp3"
+        },
+        {
+          "en": "neither ... nor ...",
+          "pos": "",
+          "cn": "既不……也不……",
+          "phonetic": "",
+          "example": "Neither my parents nor I think I will make a good accountant.",
+          "audio": "words/u1/neither_nor.mp3",
+          "exampleAudio": "words/u1/example/neither_nor.mp3"
+        },
+        {
+          "en": "nor",
+          "pos": "conj. & adv.",
+          "cn": "也不",
+          "phonetic": "/nɔː(r)/",
+          "example": "Neither my parents nor I think I will make a good accountant.",
+          "audio": "words/u1/nor.mp3",
+          "exampleAudio": "words/u1/example/nor.mp3"
+        },
+        {
+          "en": "accountant",
+          "pos": "n.",
+          "cn": "会计",
+          "phonetic": "/əˈkaʊntənt/",
+          "example": "Neither my parents nor I think I will make a good accountant.",
+          "audio": "words/u1/accountant.mp3",
+          "exampleAudio": "words/u1/example/accountant.mp3"
+        },
+        {
+          "en": "suppose",
+          "pos": "vt. & vi.",
+          "cn": "认为，推断；假设",
+          "phonetic": "/səˈpəʊz/",
+          "example": "I would be good at creative jobs, I suppose.",
+          "audio": "words/u1/suppose.mp3",
+          "exampleAudio": "words/u1/example/suppose.mp3"
+        },
+        {
+          "en": "social",
+          "pos": "adj.",
+          "cn": "好交际的；社交的",
+          "phonetic": "/ˈsəʊʃl/",
+          "example": "I’m active and social. I love talking with people.",
+          "audio": "words/u1/social.mp3",
+          "exampleAudio": "words/u1/example/social.mp3"
+        },
+        {
+          "en": "either ... or ...",
+          "pos": "",
+          "cn": "要么……要么……，不是……就是……",
+          "phonetic": "",
+          "example": "Maybe I’ll be either a teacher or a social worker in the future.",
+          "audio": "words/u1/either_or.mp3",
+          "exampleAudio": "words/u1/example/either_or.mp3"
+        },
+        {
+          "en": "impress",
+          "pos": "vt. & vi.",
+          "cn": "使留下深刻印象",
+          "phonetic": "/ɪmˈpres/",
+          "example": "Wu Wei’s creative work impresses not only his friends but also the whole town.",
+          "audio": "words/u1/impress.mp3",
+          "exampleAudio": "words/u1/example/impress.mp3"
+        },
+        {
+          "en": "imagination",
+          "pos": "n.",
+          "cn": "想象力",
+          "phonetic": "/ɪˌmædʒɪˈneɪʃn/",
+          "example": "I’ve always enjoyed using my imagination to make great art.",
+          "audio": "words/u1/imagination.mp3",
+          "exampleAudio": "words/u1/example/imagination.mp3"
+        },
+        {
+          "en": "manager",
+          "pos": "n.",
+          "cn": "经理",
+          "phonetic": "/ˈmænɪdʒə(r)/",
+          "example": "Su Ming is now the sales manager of the company.",
+          "audio": "words/u1/manager.mp3",
+          "exampleAudio": "words/u1/example/manager.mp3"
+        },
+        {
+          "en": "suit",
+          "pos": "vt.",
+          "cn": "适合",
+          "phonetic": "/suːt/",
+          "example": "I’m happy that I changed my job. This one suits me better.",
+          "audio": "words/u1/suit.mp3",
+          "exampleAudio": "words/u1/example/suit.mp3"
+        },
+        {
+          "en": "railway",
+          "pos": "n.",
+          "cn": "铁路；铁路系统",
+          "phonetic": "/ˈreɪlweɪ/",
+          "example": "He has just completed the <r>^<r>high-speed <r>|railway<r> project.",
+          "audio": "words/u1/railway.mp3",
+          "exampleAudio": "words/u1/example/railway.mp3"
+        },
+        {
+          "en": "mention",
+          "pos": "vt.",
+          "cn": "提到，说到，写到",
+          "phonetic": "/ˈmenʃn/",
+          "example": "One of his team members <r>|mentioned<r>, “He always works to high standards, but he’s modest and easy to work with.”",
+          "audio": "words/u1/mention.mp3",
+          "exampleAudio": "words/u1/example/mention.mp3"
+        },
+        {
+          "en": "standard",
+          "pos": "n.",
+          "cn": "标准",
+          "phonetic": "/ˈstændəd/",
+          "example": "One of his team members mentioned, “He always works to high <r>|standards<r>, but he’s modest and easy to work with.”",
+          "audio": "words/u1/standard.mp3",
+          "exampleAudio": "words/u1/example/standard.mp3"
+        },
+        {
+          "en": "tough",
+          "pos": "adj.",
+          "cn": "艰难的",
+          "phonetic": "/tʌf/",
+          "example": "Working at a hospital can be tough, as doctors must be very careful at all times and often work long hours.",
+          "audio": "words/u1/tough.mp3",
+          "exampleAudio": "words/u1/example/tough.mp3"
+        },
+        {
+          "en": "at all times",
+          "pos": "",
+          "cn": "总是，随时，永远",
+          "phonetic": "",
+          "example": "Working at a hospital can be tough, as doctors must be very careful <r>|at all times<r> and often work long hours.",
+          "audio": "words/u1/at_all_times.mp3",
+          "exampleAudio": "words/u1/example/at_all_times.mp3"
+        },
+        {
+          "en": "passenger",
+          "pos": "n.",
+          "cn": "乘客",
+          "phonetic": "/ˈpæsɪndʒə(r)/",
+          "example": "When I grow up, I will work to make train travel faster and more enjoyable for passengers.",
+          "audio": "words/u1/passenger.mp3",
+          "exampleAudio": "words/u1/example/passenger.mp3"
+        },
+        {
+          "en": "personality",
+          "pos": "n.",
+          "cn": "性格，个性",
+          "phonetic": "/ˌpɜːsəˈnæləti/",
+          "example": "Before you choose a job, it is best to think about your personality as well as your goals.",
+          "audio": "words/u1/personality.mp3",
+          "exampleAudio": "words/u1/example/personality.mp3"
+        },
+        {
+          "en": "winner",
+          "pos": "n.",
+          "cn": "获胜者",
+          "phonetic": "/ˈwɪnə(r)/",
+          "example": "I think both Alice and John will be the winner of the art competition.",
+          "audio": "words/u1/winner.mp3",
+          "exampleAudio": "words/u1/example/winner.mp3"
+        },
+        {
+          "en": "outgoing",
+          "pos": "adj.",
+          "cn": "外向的，友好的",
+          "phonetic": "/ˌaʊtˈɡəʊɪŋ/",
+          "example": "All my family members except my brother are outgoing.",
+          "audio": "words/u1/outgoing.mp3",
+          "exampleAudio": "words/u1/example/outgoing.mp3"
+        },
+        {
+          "en": "opposite",
+          "pos": "n.",
+          "cn": "对立的人（或事物）",
+          "phonetic": "/ˈɒpəzɪt/",
+          "example": "All my family members except my brother are outgoing. My brother is the <r>|opposite<r>─he is quite shy!",
+          "audio": "words/u1/opposite.mp3",
+          "exampleAudio": "words/u1/example/opposite.mp3"
+        },
+        {
+          "en": "kindness",
+          "pos": "n.",
+          "cn": "善良",
+          "phonetic": "/ˈkaɪndnəs/",
+          "example": "These qualities, together with her kindness, would make her a perfect teacher.",
+          "audio": "words/u1/kindness.mp3",
+          "exampleAudio": "words/u1/example/kindness.mp3"
+        },
+        {
+          "en": "let sb down",
+          "pos": "",
+          "cn": "使失望",
+          "phonetic": "",
+          "example": "She encourages me a lot. I hope that I won’t let her down!",
+          "audio": "words/u1/let_sb_down.mp3",
+          "exampleAudio": "words/u1/example/let_sb_down.mp3"
+        },
+        {
+          "en": "pass sth on (to sb)",
+          "pos": "",
+          "cn": "传递给（某人）",
+          "phonetic": "",
+          "example": "Some parts of your personality are <r>|passed on to you<r> by your parents.",
+          "audio": "words/u1/pass_sth_on_to_sb.mp3",
+          "exampleAudio": "words/u1/example/pass_sth_on_to_sb.mp3"
+        },
+        {
+          "en": "son",
+          "pos": "n.",
+          "cn": "儿子",
+          "phonetic": "/sʌn/",
+          "example": "Like father, like son.",
+          "audio": "words/u1/son.mp3",
+          "exampleAudio": "words/u1/example/son.mp3"
+        },
+        {
+          "en": "remain",
+          "pos": "linking v.",
+          "cn": "保持不变，仍然是",
+          "phonetic": "/rɪˈmeɪn/",
+          "example": "Sometimes, these qualities do not change easily and may remain the same all your life.",
+          "audio": "words/u1/remain.mp3",
+          "exampleAudio": "words/u1/example/remain.mp3"
+        },
+        {
+          "en": "confident",
+          "pos": "adj.",
+          "cn": "自信的",
+          "phonetic": "/ˈkɒnfɪdənt/",
+          "example": "You may become confident when you successfully complete difficult tasks through hard work.",
+          "audio": "words/u1/confident.mp3",
+          "exampleAudio": "words/u1/example/confident.mp3"
+        },
+        {
+          "en": "likely",
+          "pos": "adv. & adj.",
+          "cn": "<r>¤＼adv. <r>可能 <r>¤＼adj. <r>可能的",
+          "phonetic": "/ˈlaɪkli/",
+          "example": "In other words, a mix of nature and the environment most likely shapes your personality.",
+          "audio": "words/u1/likely.mp3",
+          "exampleAudio": "words/u1/example/likely.mp3"
+        },
+        {
+          "en": "negative",
+          "pos": "adj.",
+          "cn": "消极的；否定的",
+          "phonetic": "/ˈneɡətɪv/",
+          "example": "On the other hand, if people focus too much on the negative side, they’re less likely to be successful in their jobs.",
+          "audio": "words/u1/negative.mp3",
+          "exampleAudio": "words/u1/example/negative.mp3"
+        },
+        {
+          "en": "study",
+          "pos": "n.",
+          "cn": "<r>¤(<r><r>¤＼pl<r><r>¤. studies)<r> 研究；学业",
+          "phonetic": "/ˈstʌdi/",
+          "example": "According to studies, successful people share many qualities.",
+          "audio": "words/u1/study.mp3",
+          "exampleAudio": "words/u1/example/study.mp3"
+        },
+        {
+          "en": "point",
+          "pos": "vt. & vi.",
+          "cn": "指向，指引",
+          "phonetic": "/pɔɪnt/",
+          "example": "She pointed out the mistake in the report.",
+          "audio": "words/u1/point.mp3",
+          "exampleAudio": "words/u1/example/point.mp3"
+        },
+        {
+          "en": "point out",
+          "pos": "",
+          "cn": "指出",
+          "phonetic": "",
+          "example": "She pointed out the mistake in the report.",
+          "audio": "words/u1/point_out.mp3",
+          "exampleAudio": "words/u1/example/point_out.mp3"
+        },
+        {
+          "en": "pay off",
+          "pos": "",
+          "cn": "成功，奏效",
+          "phonetic": "",
+          "example": "Your hard work paid off.",
+          "audio": "words/u1/pay_off.mp3",
+          "exampleAudio": "words/u1/example/pay_off.mp3"
+        },
+        {
+          "en": "challenge",
+          "pos": "n.",
+          "cn": "挑战",
+          "phonetic": "/ˈtʃælɪndʒ/",
+          "example": "So now, no matter what challenges I meet, I won’t give up until I find a way to succeed.",
+          "audio": "words/u1/challenge.mp3",
+          "exampleAudio": "words/u1/example/challenge.mp3"
+        },
+        {
+          "en": "succeed",
+          "pos": "vi.",
+          "cn": "成功",
+          "phonetic": "/səkˈsiːd/",
+          "example": "So now, no matter what challenges I meet, I won’t give up until I find a way to succeed.",
+          "audio": "words/u1/succeed.mp3",
+          "exampleAudio": "words/u1/example/succeed.mp3"
+        },
+        {
+          "en": "president",
+          "pos": "n.",
+          "cn": "主席；院长；董事长",
+          "phonetic": "/ˈprezɪdənt/",
+          "example": "I am writing to recommend David Wei for president of the Students’ Union.",
+          "audio": "words/u1/president.mp3",
+          "exampleAudio": "words/u1/example/president.mp3"
+        },
+        {
+          "en": "position",
+          "pos": "n.",
+          "cn": "职位；位置",
+          "phonetic": "/pəˈzɪʃn/",
+          "example": "I believe he has all of the qualities for the position.",
+          "audio": "words/u1/position.mp3",
+          "exampleAudio": "words/u1/example/position.mp3"
+        },
+        {
+          "en": "cooperate",
+          "pos": "vi.",
+          "cn": "合作",
+          "phonetic": "/kəʊˈɒpəreɪt/",
+          "example": "These abilities allow him to cooperate well with both students and teachers.",
+          "audio": "words/u1/cooperate.mp3",
+          "exampleAudio": "words/u1/example/cooperate.mp3"
+        },
+        {
+          "en": "voice",
+          "pos": "vt.",
+          "cn": "表达",
+          "phonetic": "/vɔɪs/",
+          "example": "David is confident and never afraid to voice his ideas.",
+          "audio": "words/u1/voice.mp3",
+          "exampleAudio": "words/u1/example/voice.mp3"
+        },
+        {
+          "en": "consider",
+          "pos": "vt. & vi.",
+          "cn": "仔细考虑",
+          "phonetic": "/kənˈsɪdə(r)/",
+          "example": "I hope that you consider him for this position.",
+          "audio": "words/u1/consider.mp3",
+          "exampleAudio": "words/u1/example/consider.mp3"
+        }
+      ],
+      "parts": [
+        {
+          "id": "u1-welcome-b",
+          "section": "welcome",
+          "key": "B",
+          "title": "Welcome to the unit (Part B)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 77.3,
+          "lines": [
+            {
+              "en": "Different personalities.",
+              "cn": "不同的性格。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/01.mp3",
+              "start": 9.401,
+              "end": 10.801
+            },
+            {
+              "en": "Millie and her classmates are talking about their personalities and possible future jobs.",
+              "cn": "米莉和同学们正在谈论他们的性格以及未来可能从事的职业。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/02.mp3",
+              "start": 14.562,
+              "end": 20.882
+            },
+            {
+              "en": "Work in groups and talk about the topic.",
+              "cn": "分组合作，谈谈这个话题。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/03.mp3",
+              "start": 21.902,
+              "end": 24.763
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/04.mp3",
+              "start": 25.783,
+              "end": 28.223
+            },
+            {
+              "en": "I'm patient and I don't get angry easily.",
+              "cn": "我很有耐心，不容易生气。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/05.mp3",
+              "start": 30.863,
+              "end": 34.464
+            },
+            {
+              "en": "That makes me good at working with people.",
+              "cn": "这让我擅长与人打交道。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/06.mp3",
+              "start": 35.244,
+              "end": 37.804
+            },
+            {
+              "en": "What about you, Paul?",
+              "cn": "你呢，保罗？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/07.mp3",
+              "start": 38.684,
+              "end": 39.924
+            },
+            {
+              "en": "I'm careless sometimes, especially with numbers.",
+              "cn": "我有时很粗心，尤其是在数字方面。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/08.mp3",
+              "start": 41.765,
+              "end": 44.885
+            },
+            {
+              "en": "Neither my parents nor I think I will make a good accountant.",
+              "cn": "我父母和我都认为我不会成为一名好会计。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/09.mp3",
+              "start": 45.825,
+              "end": 49.726
+            },
+            {
+              "en": "What job would you be good at, Sandy?",
+              "cn": "桑迪，你适合做什么工作？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/10.mp3",
+              "start": 50.726,
+              "end": 53.206
+            },
+            {
+              "en": "My art teacher says I often have exciting ideas.",
+              "cn": "我的美术老师说我经常有令人兴奋的想法。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/11.mp3",
+              "start": 54.606,
+              "end": 58.807
+            },
+            {
+              "en": "I would be good at creative jobs, I suppose.",
+              "cn": "我想我会擅长创造性的工作。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/12.mp3",
+              "start": 59.887,
+              "end": 63.187
+            },
+            {
+              "en": "How about you, David?",
+              "cn": "你呢，戴维？",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/13.mp3",
+              "start": 64.327,
+              "end": 65.747
+            },
+            {
+              "en": "I'm active and social.",
+              "cn": "我活泼又善于社交。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/14.mp3",
+              "start": 67.628,
+              "end": 69.588
+            },
+            {
+              "en": "I love talking with people.",
+              "cn": "我喜欢和人交谈。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/15.mp3",
+              "start": 70.148,
+              "end": 71.768
+            },
+            {
+              "en": "Maybe I'll be either a teacher or a social worker in the future.",
+              "cn": "将来也许我会成为老师或社会工作者。",
+              "role": "",
+              "audio": "audio/u1/u1-welcome-b/16.mp3",
+              "start": 72.648,
+              "end": 77.509
+            }
+          ]
+        },
+        {
+          "id": "u1-reading",
+          "section": "reading",
+          "key": "",
+          "title": "Reading",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 166.11,
+          "lines": [
+            {
+              "en": "People who are happy with their jobs.",
+              "cn": "对自己的工作感到满意的人。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/01.mp3",
+              "start": 4.601,
+              "end": 6.761
+            },
+            {
+              "en": "Millie is reading an article in Sunshine Daily.",
+              "cn": "米莉正在读《阳光日报》上的一篇文章。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/02.mp3",
+              "start": 9.221,
+              "end": 12.421
+            },
+            {
+              "en": "It introduces four people in Sunshine Town who are happy with their jobs.",
+              "cn": "文章介绍了阳光镇四位对自己的工作感到满意的人。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/03.mp3",
+              "start": 13.361,
+              "end": 18.682
+            },
+            {
+              "en": "Here is the article.",
+              "cn": "文章如下。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/04.mp3",
+              "start": 19.362,
+              "end": 20.522
+            },
+            {
+              "en": "Wu Wei, artist.",
+              "cn": "吴伟，艺术家。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/05.mp3",
+              "start": 22.863,
+              "end": 24.383
+            },
+            {
+              "en": "He's a born artist.",
+              "cn": "他天生就是个艺术家。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/06.mp3",
+              "start": 25.143,
+              "end": 26.583
+            },
+            {
+              "en": "He's quiet, but his work shouts.",
+              "cn": "他很安静，但他的作品却能“大声说话”。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/07.mp3",
+              "start": 27.203,
+              "end": 29.583
+            },
+            {
+              "en": "This is how Wu Wei's best friend described him.",
+              "cn": "这是吴伟最好的朋友对他的描述。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/08.mp3",
+              "start": 30.303,
+              "end": 33.584
+            },
+            {
+              "en": "Wu Wei's creative work impresses not only his friends but also the whole town.",
+              "cn": "吴伟富有创造力的作品不仅打动了朋友，也打动了整个小镇。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/09.mp3",
+              "start": 34.684,
+              "end": 40.384
+            },
+            {
+              "en": "His sculptures for Sunshine Town Square have won high praise from the art community.",
+              "cn": "他为阳光镇广场创作的雕塑赢得了艺术界的高度赞誉。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/10.mp3",
+              "start": 41.205,
+              "end": 46.925
+            },
+            {
+              "en": "I've always enjoyed using my imagination to make great art, he said.",
+              "cn": "他说：“我一直喜欢用想象力创作伟大的艺术。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/11.mp3",
+              "start": 48.005,
+              "end": 53.266
+            },
+            {
+              "en": "I want to keep sharing new, interesting work with people.",
+              "cn": "“我想继续与人们分享新的、有趣的作品。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/12.mp3",
+              "start": 53.986,
+              "end": 57.586
+            },
+            {
+              "en": "Su Ming, sales manager.",
+              "cn": "苏明，销售经理。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/13.mp3",
+              "start": 60.747,
+              "end": 62.687
+            },
+            {
+              "en": "Su Ming left her job as an accountant five years ago and started working in sales for a big company.",
+              "cn": "苏明五年前辞去了会计工作，开始在一家大公司做销售。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/14.mp3",
+              "start": 63.507,
+              "end": 70.688
+            },
+            {
+              "en": "I'm active and energetic and I love working with people but in my last job I had to work with numbers most of the time.",
+              "cn": "“我活泼、精力充沛，喜欢和人打交道，但在上一份工作中，我大部分时间都在和数字打交道。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/15.mp3",
+              "start": 71.668,
+              "end": 80.329
+            },
+            {
+              "en": "Su Ming is is now the sales manager of the company.",
+              "cn": "苏明现在是这家公司的销售经理。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/16.mp3",
+              "start": 81.349,
+              "end": 84.729
+            },
+            {
+              "en": "I'm happy that I changed my job.",
+              "cn": "“我很高兴自己换了工作。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/17.mp3",
+              "start": 85.65,
+              "end": 87.69
+            },
+            {
+              "en": "This one suits me better, she added.",
+              "cn": "她补充说：“这份工作更适合我。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/18.mp3",
+              "start": 88.29,
+              "end": 90.67
+            },
+            {
+              "en": "Liu Hao, engineer.",
+              "cn": "刘浩，工程师。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/19.mp3",
+              "start": 93.47,
+              "end": 95.151
+            },
+            {
+              "en": "Liu Hao, together with his team, has just completed the high-speed railway project between Sunshine Town and Tianjin.",
+              "cn": "刘浩和他的团队刚刚完成了阳光镇与天津之间的高速铁路项目。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/20.mp3",
+              "start": 96.091,
+              "end": 104.572
+            },
+            {
+              "en": "As the lead engineer, he is serious about his work and pays attention to every detail.",
+              "cn": "作为首席工程师，他对工作很认真，注重每一个细节。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/21.mp3",
+              "start": 105.652,
+              "end": 112.553
+            },
+            {
+              "en": "To us, a miss is as good as a mile.",
+              "cn": "“对我们来说，差之毫厘，谬以千里。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/22.mp3",
+              "start": 113.393,
+              "end": 116.153
+            },
+            {
+              "en": "Any mistake may cost lives, said Mr Liu.",
+              "cn": "刘先生说：“任何错误都可能付出生命的代价。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/23.mp3",
+              "start": 117.013,
+              "end": 120.113
+            },
+            {
+              "en": "One of his team members mentioned he always works to high standards, but he's modest and easy to work with.",
+              "cn": "他的一位团队成员提到，他总是按高标准工作，但他很谦虚，容易相处。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/24.mp3",
+              "start": 121.214,
+              "end": 129.514
+            },
+            {
+              "en": "Fang Yuan, doctor.",
+              "cn": "方媛，医生。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/25.mp3",
+              "start": 131.915,
+              "end": 133.795
+            },
+            {
+              "en": "Fang Yuan, a doctor at Sunshine Hospital, is kind and patient.",
+              "cn": "方媛是阳光医院的一名医生，她善良又有耐心。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/26.mp3",
+              "start": 135.215,
+              "end": 140.296
+            },
+            {
+              "en": "She loves her job very much.",
+              "cn": "她非常热爱自己的工作。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/27.mp3",
+              "start": 141.076,
+              "end": 142.756
+            },
+            {
+              "en": "I wanted to be a doctor when I was very young.",
+              "cn": "“我很小的时候就想当医生。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/28.mp3",
+              "start": 143.796,
+              "end": 146.716
+            },
+            {
+              "en": "I think nothing is more meaningful than helping the sick and saving lives, she explained.",
+              "cn": "她解释说：“我认为没有什么比帮助病人、拯救生命更有意义。”",
+              "role": "",
+              "audio": "audio/u1/u1-reading/29.mp3",
+              "start": 147.836,
+              "end": 153.877
+            },
+            {
+              "en": "Working at a hospital can be tough, as doctors must be very careful at all times and often work long hours.",
+              "cn": "在医院工作可能很辛苦，因为医生必须时刻非常小心，而且经常长时间工作。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/30.mp3",
+              "start": 154.937,
+              "end": 163.338
+            },
+            {
+              "en": "But Miss Fang thinks it is worth it.",
+              "cn": "但方医生认为这很值得。",
+              "role": "",
+              "audio": "audio/u1/u1-reading/31.mp3",
+              "start": 164.018,
+              "end": 166.159
+            }
+          ]
+        },
+        {
+          "id": "u1-int-a",
+          "section": "integration",
+          "key": "A",
+          "title": "Integration (Part A)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 91.12,
+          "lines": [
+            {
+              "en": "Integration, personality and job success.",
+              "cn": "综合：性格与职业成功。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/01.mp3",
+              "start": 3.781,
+              "end": 7.201
+            },
+            {
+              "en": "Simon is reading a magazine article about what influences personality.",
+              "cn": "西蒙正在读一篇关于什么影响性格的杂志文章。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/02.mp3",
+              "start": 10.982,
+              "end": 16.223
+            },
+            {
+              "en": "Read the article and answer the questions below.",
+              "cn": "读这篇文章，并回答下面的问题。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/03.mp3",
+              "start": 17.143,
+              "end": 20.344
+            },
+            {
+              "en": "How is your personality formed?",
+              "cn": "你的性格是如何形成的？",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/04.mp3",
+              "start": 22.144,
+              "end": 24.165
+            },
+            {
+              "en": "Your personality is a special mix of your thoughts, feelings and actions.",
+              "cn": "你的性格是你的思想、情感和行为的特殊组合。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/05.mp3",
+              "start": 25.325,
+              "end": 30.546
+            },
+            {
+              "en": "How is your personality formed?",
+              "cn": "你的性格是如何形成的？",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/06.mp3",
+              "start": 31.606,
+              "end": 33.487
+            },
+            {
+              "en": "Most people believe that it is influenced by both nature and the environment.",
+              "cn": "大多数人认为它受先天因素和环境的影响。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/07.mp3",
+              "start": 34.267,
+              "end": 38.868
+            },
+            {
+              "en": "By nature.",
+              "cn": "先天因素。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/08.mp3",
+              "start": 39.948,
+              "end": 40.628
+            },
+            {
+              "en": "Some parts of your personality are passed on to you by your parents.",
+              "cn": "你性格的某些部分是由父母遗传给你的。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/09.mp3",
+              "start": 41.508,
+              "end": 45.669
+            },
+            {
+              "en": "That is why people say, like father, like son.",
+              "cn": "这就是人们说“有其父必有其子”的原因。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/10.mp3",
+              "start": 46.369,
+              "end": 49.55
+            },
+            {
+              "en": "Sometimes these qualities do not change easily and may remain the same all your life.",
+              "cn": "有时这些品质不容易改变，可能一生都保持不变。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/11.mp3",
+              "start": 50.77,
+              "end": 56.491
+            },
+            {
+              "en": "By the environment.",
+              "cn": "环境因素。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/12.mp3",
+              "start": 57.671,
+              "end": 58.891
+            },
+            {
+              "en": "The environment, including your education, your experiences, as well as the people around you, can change your personality.",
+              "cn": "环境，包括你的教育、经历以及周围的人，都能改变你的性格。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/13.mp3",
+              "start": 59.932,
+              "end": 68.533
+            },
+            {
+              "en": "For example, you may become confident when you successfully complete difficult tasks through hard work.",
+              "cn": "例如，当你通过努力成功完成困难的任务时，你可能会变得自信。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/14.mp3",
+              "start": 69.293,
+              "end": 76.035
+            },
+            {
+              "en": "That is how your experiences influence your personality.",
+              "cn": "这就是你的经历影响性格的方式。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/15.mp3",
+              "start": 76.895,
+              "end": 80.496
+            },
+            {
+              "en": "These things all influence your personality.",
+              "cn": "这些因素都会影响你的性格。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/16.mp3",
+              "start": 81.596,
+              "end": 84.656
+            },
+            {
+              "en": "In other words, a mix of nature and the environment most likely shapes your personality.",
+              "cn": "换句话说，先天因素和环境的共同作用最有可能塑造你的性格。",
+              "role": "",
+              "audio": "audio/u1/u1-int-a/17.mp3",
+              "start": 85.377,
+              "end": 91.678
+            }
+          ]
+        },
+        {
+          "id": "u1-int-b1",
+          "section": "integration",
+          "key": "B1",
+          "title": "Integration (Part B1)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 91.72,
+          "lines": [
+            {
+              "en": "Simon is listening to a talk about the relationship between personality and job success.",
+              "cn": "西蒙正在听一个关于性格与职业成功之间关系的讲座。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/01.mp3",
+              "start": 2.06,
+              "end": 8.081
+            },
+            {
+              "en": "Listen to the talk and complete the notes below.",
+              "cn": "听讲座，并完成下面的笔记。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/02.mp3",
+              "start": 9.041,
+              "end": 11.942
+            },
+            {
+              "en": "Good afternoon, ladies and gentlemen.",
+              "cn": "女士们、先生们，下午好。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/03.mp3",
+              "start": 14.262,
+              "end": 16.623
+            },
+            {
+              "en": "I'm here today to talk about the relationship between personality and job success.",
+              "cn": "我今天在这里谈谈性格与职业成功之间的关系。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/04.mp3",
+              "start": 17.483,
+              "end": 23.504
+            },
+            {
+              "en": "According to studies, some personalities are more likely to lead to success at work than others.",
+              "cn": "研究表明，某些性格比其他性格更有可能带来工作上的成功。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/05.mp3",
+              "start": 24.444,
+              "end": 30.905
+            },
+            {
+              "en": "People with great job success are usually hardworking, careful and confident.",
+              "cn": "工作非常成功的人通常勤奋、细心且自信。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/06.mp3",
+              "start": 31.725,
+              "end": 37.546
+            },
+            {
+              "en": "But those aren't the only qualities that help you do well at work.",
+              "cn": "但这些并不是帮助你在工作中表现出色的唯一品质。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/07.mp3",
+              "start": 38.306,
+              "end": 42.387
+            },
+            {
+              "en": "When people look on the bright side of situations, they're also more likely to be successful.",
+              "cn": "当人们看到事物积极的一面时，他们也更有可能成功。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/08.mp3",
+              "start": 43.567,
+              "end": 49.608
+            },
+            {
+              "en": "This quality helps people work through challenges.",
+              "cn": "这种品质帮助人们克服挑战。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/09.mp3",
+              "start": 50.528,
+              "end": 53.548
+            },
+            {
+              "en": "On the other hand, if people focus too much on the negative side, they're less likely to be successful in their jobs.",
+              "cn": "另一方面，如果人们过于关注消极的一面，他们在工作中就不太可能成功。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/10.mp3",
+              "start": 54.708,
+              "end": 62.79
+            },
+            {
+              "en": "Moreover, when people get angry, afraid or worried easily, they often have problems at work.",
+              "cn": "此外，当人们容易生气、害怕或担忧时，他们常常在工作中遇到问题。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/11.mp3",
+              "start": 63.71,
+              "end": 70.951
+            },
+            {
+              "en": "This often makes them less happy with their jobs and less successful.",
+              "cn": "这往往使他们对工作不那么满意，也不那么成功。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/12.mp3",
+              "start": 71.851,
+              "end": 76.572
+            },
+            {
+              "en": "But there's good news.",
+              "cn": "但有个好消息。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/13.mp3",
+              "start": 77.652,
+              "end": 78.692
+            },
+            {
+              "en": "We can change our personalities to some degree.",
+              "cn": "我们可以在一定程度上改变自己的性格。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/14.mp3",
+              "start": 79.272,
+              "end": 82.293
+            },
+            {
+              "en": "So if we want to do well in our jobs, we should try to improve prove ourselves, to make up for some of the weaknesses in our personalities.",
+              "cn": "因此，如果我们想在工作中表现出色，就应该努力提升自己，弥补性格中的一些弱点。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b1/15.mp3",
+              "start": 83.113,
+              "end": 92.334
+            }
+          ]
+        },
+        {
+          "id": "u1-int-b2",
+          "section": "integration",
+          "key": "B2",
+          "title": "Integration (Part B2)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 88.41,
+          "lines": [
+            {
+              "en": "Simon is talking to his cousin Judy about how their personalities influence their lives.",
+              "cn": "西蒙正在和他的表姐朱迪谈论他们的性格如何影响生活。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/01.mp3",
+              "start": 2.22,
+              "end": 8.241
+            },
+            {
+              "en": "Listen to their conversation and complete the table below.",
+              "cn": "听他们的对话，并完成下面的表格。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/02.mp3",
+              "start": 9.081,
+              "end": 12.641
+            },
+            {
+              "en": "Hey, Judy.",
+              "cn": "嘿，朱迪。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/03.mp3",
+              "start": 15.222,
+              "end": 15.862
+            },
+            {
+              "en": "Do you think your personality influences your life?",
+              "cn": "你觉得你的性格影响你的生活吗？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/04.mp3",
+              "start": 16.782,
+              "end": 20.382
+            },
+            {
+              "en": "Of course.",
+              "cn": "当然。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/05.mp3",
+              "start": 21.262,
+              "end": 21.882
+            },
+            {
+              "en": "How exactly?",
+              "cn": "具体是怎么影响的？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/06.mp3",
+              "start": 22.642,
+              "end": 23.722
+            },
+            {
+              "en": "Well, I'm quite confident, right?",
+              "cn": "嗯，我挺自信的，对吧？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/07.mp3",
+              "start": 24.483,
+              "end": 26.983
+            },
+            {
+              "en": "So when I come across a difficult problem, either in my studies or daily life, I believe I'll be able to solve it.",
+              "cn": "所以当我遇到难题时，无论是学习上还是生活中，我相信我都能解决。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/08.mp3",
+              "start": 27.763,
+              "end": 36.164
+            },
+            {
+              "en": "I know that if I focus and work hard, I can usually find a way out.",
+              "cn": "我知道只要我专注努力，通常都能找到出路。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/09.mp3",
+              "start": 37.204,
+              "end": 42.264
+            },
+            {
+              "en": "No wonder you're not worried about any problem.",
+              "cn": "难怪你什么都不担心。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/10.mp3",
+              "start": 43.365,
+              "end": 46.785
+            },
+            {
+              "en": "That's right.",
+              "cn": "没错。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/11.mp3",
+              "start": 47.765,
+              "end": 48.545
+            },
+            {
+              "en": "I actually look forward to getting through challenges instead of worrying about them.",
+              "cn": "我其实期待克服挑战，而不是为它们担忧。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/12.mp3",
+              "start": 49.225,
+              "end": 54.466
+            },
+            {
+              "en": "It sounds like your personality has a big influence on your life.",
+              "cn": "听起来你的性格对你的生活影响很大。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/13.mp3",
+              "start": 55.706,
+              "end": 60.726
+            },
+            {
+              "en": "It does.",
+              "cn": "确实如此。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/14.mp3",
+              "start": 61.786,
+              "end": 62.367
+            },
+            {
+              "en": "And so does yours.",
+              "cn": "你的也是。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/15.mp3",
+              "start": 63.067,
+              "end": 64.267
+            },
+            {
+              "en": "Really?",
+              "cn": "真的吗？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/16.mp3",
+              "start": 65.307,
+              "end": 65.687
+            },
+            {
+              "en": "How?",
+              "cn": "怎么影响？",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/17.mp3",
+              "start": 66.567,
+              "end": 66.867
+            },
+            {
+              "en": "You're a great team player, Simon.",
+              "cn": "西蒙，你是个很好的团队合作者。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/18.mp3",
+              "start": 67.847,
+              "end": 70.387
+            },
+            {
+              "en": "That not only makes you a good football player, but also means that you know how to work well with others.",
+              "cn": "这不仅让你成为优秀的足球运动员，也意味着你知道如何与他人良好合作。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/19.mp3",
+              "start": 71.087,
+              "end": 77.988
+            },
+            {
+              "en": "This is useful in many different areas of your life.",
+              "cn": "这在生活的许多不同领域都很有用。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/20.mp3",
+              "start": 78.728,
+              "end": 82.269
+            },
+            {
+              "en": "That's true.",
+              "cn": "没错。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/21.mp3",
+              "start": 82.989,
+              "end": 83.789
+            },
+            {
+              "en": "Our personalities really influence our lives a lot.",
+              "cn": "我们的性格确实对我们的生活影响很大。",
+              "role": "",
+              "audio": "audio/u1/u1-int-b2/22.mp3",
+              "start": 84.749,
+              "end": 88.609
+            }
+          ]
+        },
+        {
+          "id": "u1-int-c",
+          "section": "integration",
+          "key": "C",
+          "title": "Integration (Part C)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 59.79,
+          "lines": [
+            {
+              "en": "Simon is talking to Sandy about the things that have influenced his personality.",
+              "cn": "西蒙正在和桑迪谈论影响他性格的事情。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/01.mp3",
+              "start": 2.261,
+              "end": 7.502
+            },
+            {
+              "en": "Work in pairs and talk about the topic.",
+              "cn": "两人一组，谈谈这个话题。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/02.mp3",
+              "start": 8.343,
+              "end": 10.983
+            },
+            {
+              "en": "Use the conversation below as a model.",
+              "cn": "以下面的对话为例。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/03.mp3",
+              "start": 11.764,
+              "end": 13.984
+            },
+            {
+              "en": "What do you think influences your personality, Simon?",
+              "cn": "西蒙，你觉得什么影响了你的性格？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/04.mp3",
+              "start": 17.605,
+              "end": 21.367
+            },
+            {
+              "en": "I think that playing football has influenced my personality and taught me never to give up.",
+              "cn": "我觉得踢足球影响了我的性格，教会了我永不放弃。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/05.mp3",
+              "start": 22.687,
+              "end": 29.149
+            },
+            {
+              "en": "What do you mean?",
+              "cn": "你是什么意思？",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/06.mp3",
+              "start": 30.269,
+              "end": 31.03
+            },
+            {
+              "en": "Well, at first, I wasn't very good at football, but I really enjoyed it.",
+              "cn": "嗯，一开始我足球踢得不好，但我真的很喜欢。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/07.mp3",
+              "start": 32.17,
+              "end": 38.132
+            },
+            {
+              "en": "I decided to practice as often as I could.",
+              "cn": "我决定尽可能多地练习。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/08.mp3",
+              "start": 39.072,
+              "end": 42.093
+            },
+            {
+              "en": "Now I'm in the school team.",
+              "cn": "现在我进了校队。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/09.mp3",
+              "start": 42.953,
+              "end": 44.694
+            },
+            {
+              "en": "That's great.",
+              "cn": "太棒了。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/10.mp3",
+              "start": 45.814,
+              "end": 46.954
+            },
+            {
+              "en": "Your hard work paid off.",
+              "cn": "你的努力得到了回报。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/11.mp3",
+              "start": 47.295,
+              "end": 49.035
+            },
+            {
+              "en": "So now, no matter what challenges I meet, I won't give up until I find a way to succeed.",
+              "cn": "所以现在，无论遇到什么挑战，我都不会放弃，直到找到成功的方法。",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/12.mp3",
+              "start": 50.335,
+              "end": 57.398
+            },
+            {
+              "en": "What an excellent quality!",
+              "cn": "多么优秀的品质啊！",
+              "role": "",
+              "audio": "audio/u1/u1-int-c/13.mp3",
+              "start": 58.478,
+              "end": 60.299
+            }
+          ]
+        },
+        {
+          "id": "u1-int-d2",
+          "section": "integration",
+          "key": "D2",
+          "title": "Integration (Part D2)",
+          "note": {
+            "en": "",
+            "cn": ""
+          },
+          "duration": 98.31,
+          "lines": [
+            {
+              "en": "Read Simon's Recommendation Letter Below.",
+              "cn": "读下面西蒙的推荐信。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/01.mp3",
+              "start": 2.06,
+              "end": 4.881
+            },
+            {
+              "en": "Dear Mr. Wu,",
+              "cn": "亲爱的吴老师：",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/02.mp3",
+              "start": 9.001,
+              "end": 10.182
+            },
+            {
+              "en": "I am writing to recommend David Wei for President of the Students' Union.",
+              "cn": "我写信推荐戴维·魏担任学生会主席。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/03.mp3",
+              "start": 11.382,
+              "end": 16.683
+            },
+            {
+              "en": "I believe he has all of the qualities for the position.",
+              "cn": "我相信他具备担任这一职位所需的所有品质。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/04.mp3",
+              "start": 17.683,
+              "end": 21.164
+            },
+            {
+              "en": "David has excellent communication skills and works well with others.",
+              "cn": "戴维有出色的沟通能力，善于与他人合作。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/05.mp3",
+              "start": 22.704,
+              "end": 27.805
+            },
+            {
+              "en": "He not only knows how to express himself clearly, but is also good at listening to others.",
+              "cn": "他不仅懂得如何清楚地表达自己，也善于倾听他人。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/06.mp3",
+              "start": 28.805,
+              "end": 35.866
+            },
+            {
+              "en": "What's more, he is a good team player and knows how to work with different kinds of people.",
+              "cn": "此外，他善于团队合作，知道如何与不同类型的人共事。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/07.mp3",
+              "start": 37.106,
+              "end": 44.067
+            },
+            {
+              "en": "These abilities allow him to cooperate well with both students and teachers.",
+              "cn": "这些能力使他能与学生和老师良好合作。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/08.mp3",
+              "start": 45.067,
+              "end": 50.488
+            },
+            {
+              "en": "David has many other good qualities.",
+              "cn": "戴维还有许多其他优秀品质。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/09.mp3",
+              "start": 52.029,
+              "end": 54.469
+            },
+            {
+              "en": "He is very helpful.",
+              "cn": "他非常乐于助人。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/10.mp3",
+              "start": 55.429,
+              "end": 56.629
+            },
+            {
+              "en": "He spends a lot of time on our class projects.",
+              "cn": "他在我们班的项目上花了很多时间。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/11.mp3",
+              "start": 57.43,
+              "end": 60.67
+            },
+            {
+              "en": "He is creative too.",
+              "cn": "他也很有创造力。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/12.mp3",
+              "start": 61.65,
+              "end": 63.01
+            },
+            {
+              "en": "Recently, he came up with some new ideas of improving our school's recycling project.",
+              "cn": "最近，他提出了一些改进学校回收项目的新想法。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/13.mp3",
+              "start": 64.031,
+              "end": 70.572
+            },
+            {
+              "en": "David is confident and never afraid to voice his ideas.",
+              "cn": "戴维很自信，从不害怕表达自己的想法。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/14.mp3",
+              "start": 71.832,
+              "end": 76.873
+            },
+            {
+              "en": "He thinks he can do things well if he tries his best.",
+              "cn": "他认为只要尽力，就能把事情做好。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/15.mp3",
+              "start": 77.913,
+              "end": 81.494
+            },
+            {
+              "en": "For all of these reasons, I believe that David Wei is the right choice for president of the Students' Union.",
+              "cn": "基于以上所有原因，我相信戴维·魏是学生会主席的合适人选。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/16.mp3",
+              "start": 82.894,
+              "end": 90.655
+            },
+            {
+              "en": "I hope that you consider him for this position.",
+              "cn": "希望您考虑让他担任这一职位。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/17.mp3",
+              "start": 91.635,
+              "end": 94.916
+            },
+            {
+              "en": "Yours sincerely, Luo Yang",
+              "cn": "此致敬礼，罗阳。",
+              "role": "",
+              "audio": "audio/u1/u1-int-d2/18.mp3",
+              "start": 96.076,
+              "end": 98.516
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

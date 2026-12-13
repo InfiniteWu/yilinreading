@@ -1,0 +1,1121 @@
+{
+  "version": 1,
+  "bookId": "8b",
+  "files": [
+    {
+      "path": "audio/u1/u1-int-a/01.mp3",
+      "size": 3552,
+      "sha256": "6dabbd727c24854bfeb204a0f6da68c78a4db1edc0a7c5aeb4981e54b6b04599"
+    },
+    {
+      "path": "audio/u1/u1-int-a/02.mp3",
+      "size": 8592,
+      "sha256": "b07f3e521bddef2088e63195791b681092ead9d0f5778e2a876df44b4db7c40b"
+    },
+    {
+      "path": "audio/u1/u1-int-a/03.mp3",
+      "size": 9216,
+      "sha256": "58101c46b088e30f347f448961b2e72467095581b9165736885ec8566971afc5"
+    },
+    {
+      "path": "audio/u1/u1-int-a/04.mp3",
+      "size": 4128,
+      "sha256": "ed0f1aa280c68bd5823a0173d5476e7483a63e15286ca7e7d7159a2b24243157"
+    },
+    {
+      "path": "audio/u1/u1-int-a/05.mp3",
+      "size": 3744,
+      "sha256": "88bc274f847eab8b6cd1bc847fc96186049b2c7229109e51c3a670ac89e2f883"
+    },
+    {
+      "path": "audio/u1/u1-int-a/06.mp3",
+      "size": 21024,
+      "sha256": "eb201f58d705dcac14d01edee9a19d51cd9dcc40dd85f3748e3f1a1528c4cf60"
+    },
+    {
+      "path": "audio/u1/u1-int-a/07.mp3",
+      "size": 11808,
+      "sha256": "36fd5c29dd65484331a0feedb53485a431e89ca43b0617b3b848ac2ec9d221c1"
+    },
+    {
+      "path": "audio/u1/u1-int-a/08.mp3",
+      "size": 17136,
+      "sha256": "698353e9d3d1281b1974b3d37a6a54a9712b9a7d432d70987d3596504f4f1efa"
+    },
+    {
+      "path": "audio/u1/u1-int-a/09.mp3",
+      "size": 7008,
+      "sha256": "8b181375d7bbf181ee2b42e6bbf150108dcf21f5c910e2bc8cc07f6b7ef4ab7c"
+    },
+    {
+      "path": "audio/u1/u1-int-a/10.mp3",
+      "size": 19296,
+      "sha256": "3f9b94842249ff677f99d3b543e8ac51047cd7583417bfef1ed7e6af2d31294c"
+    },
+    {
+      "path": "audio/u1/u1-int-a/11.mp3",
+      "size": 7152,
+      "sha256": "93489ad3ae4cb7ff08ed62451ef2803278980791405eeae1001f50e12fbeb2aa"
+    },
+    {
+      "path": "audio/u1/u1-int-a/12.mp3",
+      "size": 12912,
+      "sha256": "2e91d5ab4074103c703f9d5a8bb6babbbfadd44b7184db3d00ba873381166781"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/01.mp3",
+      "size": 10896,
+      "sha256": "357b0dbae73bfc3ba7b0aea3bd6db9b2e1cd842d9ae69480fed5ff74aae5d1b0"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/02.mp3",
+      "size": 11856,
+      "sha256": "2f82c3b9f7a8230fb0f14631bb63a6895aea286bc1c9cff9ef8af7b185968c85"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/03.mp3",
+      "size": 9696,
+      "sha256": "3347ee4435eb58d988f206239715f3105a62ef981f8185315f44864d581992e4"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/04.mp3",
+      "size": 12720,
+      "sha256": "2f6ac2b3893fcd60c1f10c0c34e5e80e090f46f24103a38477b9c30fd3f6b4f4"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/05.mp3",
+      "size": 7728,
+      "sha256": "083221abb1a4790053e9c136158c606217a86dc3cf2d19bcb77b9be7775d43a1"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/06.mp3",
+      "size": 11616,
+      "sha256": "7fb3236d11ac85d42e7df8cf647cef2f837581664682107122bae5fcfb2eedf8"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/07.mp3",
+      "size": 10560,
+      "sha256": "f65369c566425820f4d5b1486cd4c6afff161881c0ca5120d4189519cdeba6e1"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/08.mp3",
+      "size": 6336,
+      "sha256": "9dd1f3ba6e8ba650e166d65cef234bdbe0a422ce75daeee6a44a1995bcd65ac9"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/09.mp3",
+      "size": 5520,
+      "sha256": "96b159abcfbe8f5a04e45ce81db50ab41c6746ff7d91758f769b56dac6819204"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/10.mp3",
+      "size": 7872,
+      "sha256": "099bca6e831aae5747ad44cd899b728581dfb34ebca8077621e98059fa370a6f"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/11.mp3",
+      "size": 7248,
+      "sha256": "0816babe1366538cda644c3d5739b4916a0e92c4b55144c351cae48b378415e7"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/12.mp3",
+      "size": 6768,
+      "sha256": "79b90de31053b3db05488588f2c7cdd950168391ae5cce405d0264c7d19ac354"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/13.mp3",
+      "size": 5040,
+      "sha256": "1d844dbcc7404c57b6ae3670e72d75664981b60210996d30f16d7c1dd443bbd0"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/14.mp3",
+      "size": 13920,
+      "sha256": "089f001d8ac61a08a380e8e88f4f7affa77835fa115bd763f41d855f7f2a12bf"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/15.mp3",
+      "size": 9408,
+      "sha256": "8a17499de137c37985ed82017d413214f61ed79ae1cb9d43f43c7d01c1b64ff4"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/16.mp3",
+      "size": 15936,
+      "sha256": "86f3dc4fafb1e0c67e045208a0bf7123a8f73d3e410f58527dec2c1257690604"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/17.mp3",
+      "size": 10944,
+      "sha256": "4bc96d7029d74fcc75115b03063b6bc5fb78c0c70f87afc08a27db39486c697a"
+    },
+    {
+      "path": "audio/u1/u1-int-b1/18.mp3",
+      "size": 10896,
+      "sha256": "c0ae6ba40d24bcfcfd34ffa67a97ed00a080585ef1ebc8c34e9308db9719b887"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/01.mp3",
+      "size": 10176,
+      "sha256": "b4311d89e36b9f9c4618771f890b1ed72c08210657bb1ab3fc5ca5276575fcb8"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/02.mp3",
+      "size": 15744,
+      "sha256": "7f3d2262e8e16fac17cea2134184f921219353d261ce00dac1d2347bccd058fc"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/03.mp3",
+      "size": 5184,
+      "sha256": "96e56c24be8589a6f7c21b40705edc6e8402d733b20746297016a00b65fa69a1"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/04.mp3",
+      "size": 3792,
+      "sha256": "7cfca6bb01834703d839338ad61a8f25f7b6217c18a39bf46fdcf1818e31ca12"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/05.mp3",
+      "size": 7056,
+      "sha256": "93913b5d4aa87a03d7287acbdbf83e8c625a3c3f65aadc2015c9797112d3f1d9"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/06.mp3",
+      "size": 6864,
+      "sha256": "f463bf90aa920ec67857ce24a0c1756e5008bd2bfba380269f5aada36df64978"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/07.mp3",
+      "size": 5856,
+      "sha256": "c7349fc449e42ad42e08a8aa4aa2f1824ec61efe892683d6674d451744da40fd"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/08.mp3",
+      "size": 9072,
+      "sha256": "b2d1451259f5067c2bad3c92af4e59254f2c84e73d7a147666f7cc01aedbac89"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/09.mp3",
+      "size": 7104,
+      "sha256": "28e5f5dad384cc5d57587397efdb568740eca65b3fcb9efba9b0f22194b5871d"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/10.mp3",
+      "size": 15312,
+      "sha256": "e6e64d56855669398ee0b379cb873add64bd335f5ec721443ec3666eee2b4ba6"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/11.mp3",
+      "size": 9888,
+      "sha256": "663f6ab033f26f4e19e891f7d47e0e56270ebb7fbd262994450fa369b59253e0"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/12.mp3",
+      "size": 7728,
+      "sha256": "34268ee5cafea61bdee74358b0f5a29b19fea1fb3569e91d19111030d67daf6c"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/13.mp3",
+      "size": 5952,
+      "sha256": "d7ca0014d65569030b6094399b31e5bd4a33e1fb0ce1e79f3d2e9583c0e4785a"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/14.mp3",
+      "size": 13104,
+      "sha256": "a9516d1c3ba7ed6985af1423826d44a02d9cc4891c6b69ccc5759ecf70fe35ec"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/15.mp3",
+      "size": 8448,
+      "sha256": "50b75d33e97d19267f55f6abc2f6ecf1e2c9127d1d1df00760c09feab8f50486"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/16.mp3",
+      "size": 2304,
+      "sha256": "fbe985a0d73e4f1851f7a5ab705ece19920658dbb37a9afe536e3ec43c0d917e"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/17.mp3",
+      "size": 12528,
+      "sha256": "83614d230b0b63c9592c08221fe5410111aeffdb8a824c3ca2a62bd47c087178"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/18.mp3",
+      "size": 14688,
+      "sha256": "5fdaccaf3592c313eacb0599dd40bece214d97d85fd4c0f529d0bb32f03f51ca"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/19.mp3",
+      "size": 4128,
+      "sha256": "de09cb25055fec6e6b55d13621c540a9936c2ce07dcf29d39ec19e5b2b96aa48"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/20.mp3",
+      "size": 6432,
+      "sha256": "39375b6fa13d683685760cc6d2e544572cb05333cf405c38cd3f0e5bd7266254"
+    },
+    {
+      "path": "audio/u1/u1-int-b2/21.mp3",
+      "size": 5856,
+      "sha256": "b1bf118388fdf50c0e0164b69af6633e39796a45d7ffdffda9dae6cfd1b407f5"
+    },
+    {
+      "path": "audio/u1/u1-int-c/01.mp3",
+      "size": 10848,
+      "sha256": "ab6a15497df4907e1630cf1aa425634bc79733098b514f3b74b824cc304777d5"
+    },
+    {
+      "path": "audio/u1/u1-int-c/02.mp3",
+      "size": 9840,
+      "sha256": "c0de71bc339e0557f6ff9a1e00fc15a6ddc85e9ec78c150d7fc4400667029e3f"
+    },
+    {
+      "path": "audio/u1/u1-int-c/03.mp3",
+      "size": 7056,
+      "sha256": "a5ac5f384aa57a932c15805d1d5413ddf55d668721f1a65d475e3f74c9a404ad"
+    },
+    {
+      "path": "audio/u1/u1-int-c/04.mp3",
+      "size": 8592,
+      "sha256": "a5618224ef21dc321bf0badeb6c91d323c5fbc5968ece54eba64af3b2bfef1b5"
+    },
+    {
+      "path": "audio/u1/u1-int-c/05.mp3",
+      "size": 3840,
+      "sha256": "edf16d11b9bcd1689b152e79c7819318b6b4597818e99f1bd90cd4f333e39e29"
+    },
+    {
+      "path": "audio/u1/u1-int-c/06.mp3",
+      "size": 5856,
+      "sha256": "98b3a112df9b062ee816b0653c67fa6c7adfa8a38e69a0e11aeac0df98122368"
+    },
+    {
+      "path": "audio/u1/u1-int-c/07.mp3",
+      "size": 10848,
+      "sha256": "ad81ff5c8d988c2ec46fad5a3617e985924266925ac7d04943d5f2c60643e831"
+    },
+    {
+      "path": "audio/u1/u1-int-c/08.mp3",
+      "size": 4176,
+      "sha256": "fe2461c17554563af0db2691e04dc293fab2307c984b8d750e349c0c0e32acf8"
+    },
+    {
+      "path": "audio/u1/u1-int-c/09.mp3",
+      "size": 12960,
+      "sha256": "73676dd1c7ee659a09e0c075746b4301c53505235dc64b6ba7ec86778c59ecb7"
+    },
+    {
+      "path": "audio/u1/u1-int-c/10.mp3",
+      "size": 8544,
+      "sha256": "b773065ed7d6231805d866bc21b5ed34423b9075b4732a85678c4da78e82b928"
+    },
+    {
+      "path": "audio/u1/u1-int-c/11.mp3",
+      "size": 13008,
+      "sha256": "baae410dd5dcabe2e4e9ce3b1174bdbc683187a9af839664f6a020679e6f2693"
+    },
+    {
+      "path": "audio/u1/u1-int-c/12.mp3",
+      "size": 2880,
+      "sha256": "1e115f10a3aadf90f753b24575a13da82ade4cb1040e523e935c9fd452de9b22"
+    },
+    {
+      "path": "audio/u1/u1-int-c/13.mp3",
+      "size": 10560,
+      "sha256": "f26e06c1fdc5a74ac35be87d93322084111ac34703b6f49a720fc3fba7a69858"
+    },
+    {
+      "path": "audio/u1/u1-int-c/14.mp3",
+      "size": 11376,
+      "sha256": "e93e586c9793629767623b743916c3eb1f40f22026baea4ea16ef3e5d7a18700"
+    },
+    {
+      "path": "audio/u1/u1-int-c/15.mp3",
+      "size": 3552,
+      "sha256": "db98f3c8e14f0ddc05271de42be668e1784065cee79c8fcd3387fbee0c268699"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/01.mp3",
+      "size": 7296,
+      "sha256": "95316e29ed4fa78012250187256fac2aacdc61320f772ded4b04c98063aec060"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/02.mp3",
+      "size": 6000,
+      "sha256": "de67cabf19c4ee12bcacb781995e6f3b1227c723c7a45cb92aa563bf3bb21472"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/03.mp3",
+      "size": 11712,
+      "sha256": "025240c0c7b93484c163fa67a8990dd479e7d8f3151343552b9be59bdfea0eef"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/04.mp3",
+      "size": 8832,
+      "sha256": "cffa0761f3fd55d9f6a5aab24b3392fe4ddda398627f8508b545a61fe21f61af"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/05.mp3",
+      "size": 13344,
+      "sha256": "e223fa66f6d4790414dc92a89e6468d84e928d445a8d71be5d7087f9c8d98403"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/06.mp3",
+      "size": 14688,
+      "sha256": "a34299dcc6824986bcb24f290b583d0f671efc02c6c04051c1d69cc708884f05"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/07.mp3",
+      "size": 10176,
+      "sha256": "200dd91dcd0fe5e8ec43817828db3dd6b5db0ed8c65ee1dd125628a304c8be24"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/08.mp3",
+      "size": 8016,
+      "sha256": "86653b5af6ca8fe4d99729da220139e8427505664c01960718edd9b4b8b5f210"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/09.mp3",
+      "size": 11856,
+      "sha256": "4a36f4f9f17fc9d252cbed02213df1eb1cfc580b7db6c8bed247c0f4488635f0"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/10.mp3",
+      "size": 12384,
+      "sha256": "f2faae901d4278af26df37397ada7c166ab178acf2d7f308739de7b80ee49297"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/11.mp3",
+      "size": 8448,
+      "sha256": "62d78f069925dd463b8b81e958a351a2209646201e377c152eeda73e3f3a9c3b"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/12.mp3",
+      "size": 19440,
+      "sha256": "8d5ca8552d0e9b39462ce001389c8eda19b813f82e6aa2fba1dcf2e15c293060"
+    },
+    {
+      "path": "audio/u1/u1-int-d2/13.mp3",
+      "size": 5904,
+      "sha256": "179178502458dc6fc93af0de4cd25294f18e2afbf9587a9d8918a5d201fefb1c"
+    },
+    {
+      "path": "audio/u1/u1-reading/01.mp3",
+      "size": 4560,
+      "sha256": "e407930455bb436c40f3b1f6658a3347b5ea5ba15b60b84dcde8781104b59350"
+    },
+    {
+      "path": "audio/u1/u1-reading/02.mp3",
+      "size": 15168,
+      "sha256": "c03245006930f49be572d3334a8c91f92058379585c12fc31ece56867a26f4e5"
+    },
+    {
+      "path": "audio/u1/u1-reading/03.mp3",
+      "size": 4320,
+      "sha256": "b90f944b53842d58b3d453e207b4fe47245fddc610f9b7d305b651b8428daf4c"
+    },
+    {
+      "path": "audio/u1/u1-reading/04.mp3",
+      "size": 9024,
+      "sha256": "62ae424cf51f80f100b76f67a7f7e3171bd401128b6f3eef912947a2f7635a66"
+    },
+    {
+      "path": "audio/u1/u1-reading/05.mp3",
+      "size": 20880,
+      "sha256": "434308ab16c0af49efeb2363e84d44e81b77d144f5e9e078240f874bc78e1025"
+    },
+    {
+      "path": "audio/u1/u1-reading/06.mp3",
+      "size": 16368,
+      "sha256": "b6e45b98b4a7ed52d25defc9290fbca1295a0dd85467f6e6ba5d8ea778598543"
+    },
+    {
+      "path": "audio/u1/u1-reading/07.mp3",
+      "size": 6480,
+      "sha256": "b0fce1371b4870d4113afae42e676aaea7bf3f783f9733ff8f3121fda0db0a9c"
+    },
+    {
+      "path": "audio/u1/u1-reading/08.mp3",
+      "size": 17136,
+      "sha256": "5877bf032649952496b5e9b4f61a5c21e74f932c35f9642c4c988870ef36cb8f"
+    },
+    {
+      "path": "audio/u1/u1-reading/09.mp3",
+      "size": 11040,
+      "sha256": "33561db691c997f42f382cb472bf16f43f40131b65c27e336272afa9edffd34b"
+    },
+    {
+      "path": "audio/u1/u1-reading/10.mp3",
+      "size": 11376,
+      "sha256": "9e1bc6460359c018aa621227917033f9f49742a9bc37ce1725e43e96f2910573"
+    },
+    {
+      "path": "audio/u1/u1-reading/11.mp3",
+      "size": 26688,
+      "sha256": "cfa2cff22987d1cd349698e53399e24120ff4aef93e05dcbe49e34ab3767d9df"
+    },
+    {
+      "path": "audio/u1/u1-reading/12.mp3",
+      "size": 17376,
+      "sha256": "b4954e06bd94a44727041199a66817ddd282472e74f05d18c8d6e85f2fbcac92"
+    },
+    {
+      "path": "audio/u1/u1-reading/13.mp3",
+      "size": 12192,
+      "sha256": "617eac1e220a678854f42035bc89c601d927ff620ffd2c6ade4a6916f42863b8"
+    },
+    {
+      "path": "audio/u1/u1-reading/14.mp3",
+      "size": 13584,
+      "sha256": "3f8816935c9e9292485cffc1e3b72a47d66fa3ed986fb093f0748a66dd9f061c"
+    },
+    {
+      "path": "audio/u1/u1-reading/15.mp3",
+      "size": 15648,
+      "sha256": "00fae79e1d4162aea78a55a624ca9681f2726c58cddd4ddfe43c3e41a3a1eabc"
+    },
+    {
+      "path": "audio/u1/u1-reading/16.mp3",
+      "size": 16320,
+      "sha256": "5875ddca713e84692c223deeb1c7e1486759dbf72c3f4a3aa0a52e7353c055c6"
+    },
+    {
+      "path": "audio/u1/u1-reading/17.mp3",
+      "size": 10608,
+      "sha256": "18d61236b9b9178f2c19b1054e1dc2d66f84e25cf8c59248ced1026090f9fd22"
+    },
+    {
+      "path": "audio/u1/u1-reading/18.mp3",
+      "size": 12144,
+      "sha256": "f6b870d19558c27ee07c964a71af09667608dda41d9b45efb5c0b10d1401af9b"
+    },
+    {
+      "path": "audio/u1/u1-reading/19.mp3",
+      "size": 19968,
+      "sha256": "328382c0e6d11de034ac9d0d7eda913371916a40d55bff48ce212549857901ca"
+    },
+    {
+      "path": "audio/u1/u1-reading/20.mp3",
+      "size": 19296,
+      "sha256": "ca7562eafd13dc127f2aa4d2c3922928b1359f1e43d9c4f850fbd0c0a6a3a511"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/01.mp3",
+      "size": 5808,
+      "sha256": "f278c32460c18bd5f79c0c9cbdff2589171c960e628f7ab47473f778eee006fc"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/02.mp3",
+      "size": 10176,
+      "sha256": "da20264c4fea7118e8058cd5fa12e930f0aafc037c34b84f3580ea2e86a7ae13"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/03.mp3",
+      "size": 4800,
+      "sha256": "d694dcc33478804ed36a0afba11298fc917539d8e76d00403da4404b30b53737"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/04.mp3",
+      "size": 9312,
+      "sha256": "25615e7b8d6dc797930e2cf1f1ce60595b37380770d8c8fa7ff9c9ab2c066f0d"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/05.mp3",
+      "size": 6576,
+      "sha256": "5ca93d151a6aed916b41225dc95be95c45d90e373586aaee0b8278a4725d56ca"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/06.mp3",
+      "size": 9552,
+      "sha256": "f9758c9fe875bd21a632889296c6ae394287d24c84524028b44addf232f8ec88"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/07.mp3",
+      "size": 6816,
+      "sha256": "38979b8662ce6a01e6fabc1168b388d01e3dbd74aaf1f6b7c57866929f874a19"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/08.mp3",
+      "size": 5616,
+      "sha256": "6728d583bce2076b926d5b0074df58668ae482f61659e0c1424b750be49d4bd4"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/09.mp3",
+      "size": 14448,
+      "sha256": "ace488cb030399e285279d4303a75936e3138a8f8b59e6d8f1a50e56a0e3d37f"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/10.mp3",
+      "size": 2928,
+      "sha256": "2a005921bcab42c8d8a5a0f2adc5ff42135909af93543971f12668801d20d058"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/11.mp3",
+      "size": 8496,
+      "sha256": "ce0a11ee5116e78a76de72de32325e1b3c3df10a9e23c9dfd3a4ba5b14cdb739"
+    },
+    {
+      "path": "audio/u1/u1-welcome-b/12.mp3",
+      "size": 6384,
+      "sha256": "a8e271ad4ef30c33985bbb551a07338a40043bc27433b69d04c9f87a277c329e"
+    },
+    {
+      "path": "words/u1/a_wealth_of.mp3",
+      "size": 8304,
+      "sha256": "5989525d0bfaa5400ac465ab757979afef7ef6f40f90f8cd755ff31545e74eca"
+    },
+    {
+      "path": "words/u1/already.mp3",
+      "size": 5424,
+      "sha256": "d6c09b0939ebf8ff24824a96c21d2153a085bfe4c05b35ac679a89f5aa67f64f"
+    },
+    {
+      "path": "words/u1/as_well_as.mp3",
+      "size": 8448,
+      "sha256": "0fd1eff802f0f10ceaf655b00e8d02c1e26d3b083f9d07206b44d9803b5fa28b"
+    },
+    {
+      "path": "words/u1/at_the_heart_of.mp3",
+      "size": 8832,
+      "sha256": "ddd70c8e711031144af7641985d05471a47c31aa47b1b83b63f0998211504a6a"
+    },
+    {
+      "path": "words/u1/certainly.mp3",
+      "size": 6864,
+      "sha256": "bb8d9f7031464b5c4b17297ac4df8a08e8db98eb6ff90d9a1315c1f91b6fcdef"
+    },
+    {
+      "path": "words/u1/citizen.mp3",
+      "size": 8352,
+      "sha256": "e59ed2105bdf3eb719e9f12d33ce9850d60e07445ad1c84b57a1c6096c473bd5"
+    },
+    {
+      "path": "words/u1/common.mp3",
+      "size": 5808,
+      "sha256": "a98922adf937f0e9e1e42cf0b66384c52b535d8680337d7ace1c52d4ba72d754"
+    },
+    {
+      "path": "words/u1/convenient.mp3",
+      "size": 6864,
+      "sha256": "5ada0f50706eb6dad4c54ca5d0522090ab5849f936be9e67cbba29d0f709b531"
+    },
+    {
+      "path": "words/u1/creativity.mp3",
+      "size": 7920,
+      "sha256": "86d66f7595a815a3f31101ea571c5ce6aca327e0970d27ad2d02e294890c9efa"
+    },
+    {
+      "path": "words/u1/crowded.mp3",
+      "size": 5376,
+      "sha256": "e22a257972b9c9de2a82078ae2e2887087372f0bc3e5a232ad15077b16a36acd"
+    },
+    {
+      "path": "words/u1/development.mp3",
+      "size": 7440,
+      "sha256": "4bd46b12ba62a9547656e91c9d618644846de5696fed4fae68f8195c27552d3e"
+    },
+    {
+      "path": "words/u1/educational.mp3",
+      "size": 8160,
+      "sha256": "8357066f1f13ff308f8775dfb777667098a86b6f2be9dd8230e87a66a2e5cc6f"
+    },
+    {
+      "path": "words/u1/electric.mp3",
+      "size": 7296,
+      "sha256": "ba586fd13947e69363541b8a22c1c2af27fd310c0b7cc2dbcb049dc0c1e16312"
+    },
+    {
+      "path": "words/u1/empty.mp3",
+      "size": 6768,
+      "sha256": "b9f2a024ea9aa8c490da349b9452e9d15318a5fcd44f86f12bda5cacdc3f3206"
+    },
+    {
+      "path": "words/u1/example/a_wealth_of.mp3",
+      "size": 7344,
+      "sha256": "7d5103bfac2dd4f53c5d07d9da535d7f2ab0c2fb143156c2dfa3cc138f77371c"
+    },
+    {
+      "path": "words/u1/example/already.mp3",
+      "size": 11280,
+      "sha256": "4077efc6d263f57d24e8195b9fb34ff1afe921e60c353644bc77c7aa1ed10266"
+    },
+    {
+      "path": "words/u1/example/as_well_as.mp3",
+      "size": 17472,
+      "sha256": "b6e0b8893b76e4b0d17b156d84756c1a9a9d9fc44bc80b0bbd94ae7e4ff73c39"
+    },
+    {
+      "path": "words/u1/example/at_the_heart_of.mp3",
+      "size": 7680,
+      "sha256": "4ec029ad6c6ce6e12b04570cb702e88e403dc941dd677ef5f4dc3e3521f0082c"
+    },
+    {
+      "path": "words/u1/example/certainly.mp3",
+      "size": 18672,
+      "sha256": "19ba69fcb3cbd09ed1c019d3616bbcd4fd566e31b77d8ece465b5a3c093ac815"
+    },
+    {
+      "path": "words/u1/example/citizen.mp3",
+      "size": 13152,
+      "sha256": "35be3c9fd9fcc9b8242f058cdd5f799c78ac5e240cf819a501ad233da0d91e6a"
+    },
+    {
+      "path": "words/u1/example/common.mp3",
+      "size": 11904,
+      "sha256": "eae245b2fd771a21e5f55667217d2a18adca09755807b50cbc1ef7581e202eb6"
+    },
+    {
+      "path": "words/u1/example/convenient.mp3",
+      "size": 9696,
+      "sha256": "f048767d52d5be3d5a294e6eae4a6fcd6d9b39dd5867c773353c51cc248a0369"
+    },
+    {
+      "path": "words/u1/example/creativity.mp3",
+      "size": 18672,
+      "sha256": "f2efd77b84df5f4acead3d076cd030cdbe5eecb442ad66a318aa5f218383df06"
+    },
+    {
+      "path": "words/u1/example/crowded.mp3",
+      "size": 12672,
+      "sha256": "aa89121d194c4a3e583f297e6346c9950369b9fee8e588c6077d5b2063fd5f25"
+    },
+    {
+      "path": "words/u1/example/development.mp3",
+      "size": 14784,
+      "sha256": "f31b2ad277b7c6e4dfda45e0a2c9d71fe8871135065674187dc1cccdce7bc391"
+    },
+    {
+      "path": "words/u1/example/educational.mp3",
+      "size": 17472,
+      "sha256": "887655ac444cdeaa6de13cd3573b98f7c0343ad0ed1d1496f88edbc4fd6a6651"
+    },
+    {
+      "path": "words/u1/example/electric.mp3",
+      "size": 10800,
+      "sha256": "885f722684ba5fe79d08527307a204ab3077100130450843245cb4519d3d712c"
+    },
+    {
+      "path": "words/u1/example/empty.mp3",
+      "size": 8160,
+      "sha256": "8e66093bf045dbbcad9e93eba72399fdbe2f863bb6a560458231892a166c3378"
+    },
+    {
+      "path": "words/u1/example/excellent.mp3",
+      "size": 17472,
+      "sha256": "9ef238ea09db830db11017e04c3a35ad249c6e15e831e57f0362dfdee4f2b8ef"
+    },
+    {
+      "path": "words/u1/example/facility.mp3",
+      "size": 7344,
+      "sha256": "9c76633acb26a92ef0f4006f256da258263bfff4051bfffcb08568934196f450"
+    },
+    {
+      "path": "words/u1/example/giant.mp3",
+      "size": 19536,
+      "sha256": "d507fadd2f8fbcba2206ff8c5dda65b74f41e232983b4ccf16aa4fbe34df1a83"
+    },
+    {
+      "path": "words/u1/example/greenway.mp3",
+      "size": 13872,
+      "sha256": "40bfee7ef6776c9e651b2cb74154702e1fe3d297315d0f5392a32a713c125006"
+    },
+    {
+      "path": "words/u1/example/guest_house.mp3",
+      "size": 7872,
+      "sha256": "f8557cc6ef33c95bc3242313161994319d1197bb73be642eb62d0fc1e5a43df1"
+    },
+    {
+      "path": "words/u1/example/guest.mp3",
+      "size": 7872,
+      "sha256": "67cda8982dece7bbeabcecacea832d6b8561f59b64e846630bbb3c248cd166de"
+    },
+    {
+      "path": "words/u1/example/high-speed_train.mp3",
+      "size": 7056,
+      "sha256": "7b00893619ade9fa9e51c576e8448cd26bf9d25baf24442015e11ad154207d08"
+    },
+    {
+      "path": "words/u1/example/high-tech.mp3",
+      "size": 20928,
+      "sha256": "1d78dca819a94b2ff4bf47c481964d7c13eb5aab52d0c458f7da9a54a729370b"
+    },
+    {
+      "path": "words/u1/example/honour.mp3",
+      "size": 20160,
+      "sha256": "4883d862cfd321322b64a838377713977f6801c533a957c0071258c5814e1777"
+    },
+    {
+      "path": "words/u1/example/hopeful.mp3",
+      "size": 12816,
+      "sha256": "bfb3c4345b5bc748e84ef3f49d64325f7b9214d0e9cf9dca0556230ca240b3d1"
+    },
+    {
+      "path": "words/u1/example/industry.mp3",
+      "size": 19536,
+      "sha256": "065bef85a659224251f287593e509c404379ef8ecff5c63a9771a28dd803b3a9"
+    },
+    {
+      "path": "words/u1/example/innovation.mp3",
+      "size": 7680,
+      "sha256": "ce74eb72b7bddfae53d196e37acd16f3ac91ee5163c523c9bab10f89bbb5e213"
+    },
+    {
+      "path": "words/u1/example/key.mp3",
+      "size": 18672,
+      "sha256": "55080a5b1ed8ef16f51f6981536a69fee9cb39feb35e3c7dbbda7656f5c9c4ee"
+    },
+    {
+      "path": "words/u1/example/lead.mp3",
+      "size": 13344,
+      "sha256": "59bd339bd616ef9be6322c2374061aad2f3ec45825c87935dc3e2519b7445f80"
+    },
+    {
+      "path": "words/u1/example/line.mp3",
+      "size": 6192,
+      "sha256": "71bd416e6806a476648116115b7ae0d7e6fd52c2c81bcbb0cebd3c3caa0fbcf7"
+    },
+    {
+      "path": "words/u1/example/make_a_living.mp3",
+      "size": 8400,
+      "sha256": "f35a7bd95577381c0f20aba5ed552729e06dc4f216210ddf910a82576d36e790"
+    },
+    {
+      "path": "words/u1/example/move.mp3",
+      "size": 13344,
+      "sha256": "59bd339bd616ef9be6322c2374061aad2f3ec45825c87935dc3e2519b7445f80"
+    },
+    {
+      "path": "words/u1/example/muddy.mp3",
+      "size": 16752,
+      "sha256": "71eb8f481504290d6159622f5ff25d46dce078f5fb603b7173ad2f47c3801188"
+    },
+    {
+      "path": "words/u1/example/pioneer.mp3",
+      "size": 16752,
+      "sha256": "3bc89ee61cdd6f35e56b264b9df3de3639600ae5a1e6d10027b3089d342c2c2e"
+    },
+    {
+      "path": "words/u1/example/pioneering.mp3",
+      "size": 18672,
+      "sha256": "b5e611348ef7d6a8a4a3b82e41372d1d1d1b669c7c331874c214f450d14b025d"
+    },
+    {
+      "path": "words/u1/example/planner.mp3",
+      "size": 14304,
+      "sha256": "2e13f46120591ab87a90652edf8717bff435881f95645dbf34032d6a9750224c"
+    },
+    {
+      "path": "words/u1/example/public.mp3",
+      "size": 20160,
+      "sha256": "ed76967098e96f938c413b79730201f8d07e535beaad073b1061a356ecac244e"
+    },
+    {
+      "path": "words/u1/example/public2.mp3",
+      "size": 11568,
+      "sha256": "2427fc4444d212eb4a879f03dfa58ab61268cad9d79b76ee6cb678c38f541035"
+    },
+    {
+      "path": "words/u1/example/recent.mp3",
+      "size": 9360,
+      "sha256": "bc31d5516741ad51bfd092d153bf9c35f303b6bc451c84301d00e6a4e87f5a38"
+    },
+    {
+      "path": "words/u1/example/recently.mp3",
+      "size": 9264,
+      "sha256": "79442e61fe56695e8fc61a390985f7ea0a9c294faee5beaac0b1c4183d805709"
+    },
+    {
+      "path": "words/u1/example/reform.mp3",
+      "size": 16752,
+      "sha256": "934c370115cbad8fb4dc630617df9d73b4baafa864f48d67abdd759e7a97c5ff"
+    },
+    {
+      "path": "words/u1/example/reporter.mp3",
+      "size": 12864,
+      "sha256": "57dad48abf7c2335da7d8bce24187dc9cf51b141df4c58e2b19509e2491a64f4"
+    },
+    {
+      "path": "words/u1/example/row.mp3",
+      "size": 20208,
+      "sha256": "05957fffaaad68feec3c2a446d825a3a3f3e726ed936fdf9038ea43691acb2b9"
+    },
+    {
+      "path": "words/u1/example/since.mp3",
+      "size": 12240,
+      "sha256": "c81b5b044643af27037e1f4d2133b09b4a807216f76e3642b719db5f5e00170c"
+    },
+    {
+      "path": "words/u1/example/southern.mp3",
+      "size": 20928,
+      "sha256": "1d78dca819a94b2ff4bf47c481964d7c13eb5aab52d0c458f7da9a54a729370b"
+    },
+    {
+      "path": "words/u1/example/speed.mp3",
+      "size": 14448,
+      "sha256": "b78630d1df32f6385cbc6a7447748f821995a7a50173dc010de687253be3b75a"
+    },
+    {
+      "path": "words/u1/example/step.mp3",
+      "size": 20208,
+      "sha256": "05957fffaaad68feec3c2a446d825a3a3f3e726ed936fdf9038ea43691acb2b9"
+    },
+    {
+      "path": "words/u1/example/technology.mp3",
+      "size": 19536,
+      "sha256": "b51e5aab7762a607e0614f371cab616d6c44b2fd670ab4be2e45e6f962ae6646"
+    },
+    {
+      "path": "words/u1/example/tourism.mp3",
+      "size": 6912,
+      "sha256": "bd2e117fb4ae218b73bcfa2e27def8070c22935630e7b00f02aca267474f0541"
+    },
+    {
+      "path": "words/u1/example/transport.mp3",
+      "size": 6480,
+      "sha256": "5768184059137e478dc0a9bca17fa7f5fc7edffdb0165be3124681508eeba57b"
+    },
+    {
+      "path": "words/u1/example/underground.mp3",
+      "size": 12384,
+      "sha256": "0c0892acf0198f92ffd0e32d2391eb0bdf5310d1e21f8fe89f3535e3edb3dbb8"
+    },
+    {
+      "path": "words/u1/example/used_to.mp3",
+      "size": 5952,
+      "sha256": "47c723a605ac853286ade841056a521dd1ba77768fa9116de77c4af8d5af40aa"
+    },
+    {
+      "path": "words/u1/example/villager.mp3",
+      "size": 5952,
+      "sha256": "648ebfe750126941d8213fa84c000bd67940606dc1bd667d114b5608ffeadfc3"
+    },
+    {
+      "path": "words/u1/example/wealth.mp3",
+      "size": 7344,
+      "sha256": "8c74e9590a282098be7590571676ccc69480894f5b21a9e7fd40b102537f05ea"
+    },
+    {
+      "path": "words/u1/example/wide.mp3",
+      "size": 20208,
+      "sha256": "05957fffaaad68feec3c2a446d825a3a3f3e726ed936fdf9038ea43691acb2b9"
+    },
+    {
+      "path": "words/u1/example/world-famous.mp3",
+      "size": 8256,
+      "sha256": "2482c53b71da7dd27797ba5d9b13a135dfd32ec326c36c503800a50f05d0039e"
+    },
+    {
+      "path": "words/u1/example/yet.mp3",
+      "size": 6528,
+      "sha256": "8c994a1e6b66267c6f248f012d6506a5204f19721faec8cf20a9ef14d6860f2e"
+    },
+    {
+      "path": "words/u1/excellent.mp3",
+      "size": 6624,
+      "sha256": "333925a00185de792dc2adfebf5737884721649e11bc713763bd3b566033da35"
+    },
+    {
+      "path": "words/u1/facility.mp3",
+      "size": 7104,
+      "sha256": "127499283ec599b4ebf5527bed9f9f0495d70dc46a076ed7365e183418dcb06d"
+    },
+    {
+      "path": "words/u1/giant.mp3",
+      "size": 6384,
+      "sha256": "c691450f77a566c385daab3dae33cc3c245fa42a3b0ccaeba853bac78939a4bd"
+    },
+    {
+      "path": "words/u1/greenway.mp3",
+      "size": 7056,
+      "sha256": "ccec6e023d9a99a39b7fece51159c0060441815acee92103c30a7ba2c145353a"
+    },
+    {
+      "path": "words/u1/guest_house.mp3",
+      "size": 6528,
+      "sha256": "3bcd5ef67956b218f7087e8a8951e23f26fcc3651d55f9e60a64da39efed0218"
+    },
+    {
+      "path": "words/u1/guest.mp3",
+      "size": 5424,
+      "sha256": "0456247e1a2813399363ffa6496c7f252f93b238b8d1382575b07e28edfe03ea"
+    },
+    {
+      "path": "words/u1/high-speed_train.mp3",
+      "size": 8880,
+      "sha256": "0311cfa6ad55de0532de8375d9692b959351b5a23345f106918a9862434e7362"
+    },
+    {
+      "path": "words/u1/high-tech.mp3",
+      "size": 6528,
+      "sha256": "c7ba7daf2374bc3e965558bb5fc0befe070ec5538ae7c2e266f6260c9e1b1624"
+    },
+    {
+      "path": "words/u1/honour.mp3",
+      "size": 4992,
+      "sha256": "f93e93e91cb7b21f847b06aa292b0e0162c183d4fd89d82827a9547cc48aa0e0"
+    },
+    {
+      "path": "words/u1/hopeful.mp3",
+      "size": 6144,
+      "sha256": "eb9394b83a8712b1baa9e04dbe077b0288e6d958f9cfd5bdb8ca9b67b3f002cc"
+    },
+    {
+      "path": "words/u1/industry.mp3",
+      "size": 6384,
+      "sha256": "1da2230093540dac9bd33d5e8d234c623f7bd5b23b29459b4ee48514b39d2ad5"
+    },
+    {
+      "path": "words/u1/innovation.mp3",
+      "size": 7248,
+      "sha256": "36fb756b744db4b6cd11a8385159541cb24123350f5d2d8cfaeca265fac2896a"
+    },
+    {
+      "path": "words/u1/key.mp3",
+      "size": 5856,
+      "sha256": "d755eaaa746659416c9b69e616606148a1d6a2e8be1e9f53886f2fae5ed772ea"
+    },
+    {
+      "path": "words/u1/lead.mp3",
+      "size": 4656,
+      "sha256": "aecb7d3651710e2b2f1b461554750306d6bb134b705aecb6ed67da5e9ba2de5f"
+    },
+    {
+      "path": "words/u1/line.mp3",
+      "size": 6000,
+      "sha256": "f21685e63c226833d71263d5a15d7aacd6558e6c8067f5645b21220d58ce12a1"
+    },
+    {
+      "path": "words/u1/make_a_living.mp3",
+      "size": 8064,
+      "sha256": "d7d7175b7928d8c5f7547bcd7cbfad3ac0630871a493b70a503554bf27b8dc7f"
+    },
+    {
+      "path": "words/u1/move.mp3",
+      "size": 6096,
+      "sha256": "0bcb79769a59945c4ff91c0f853e1ab28a187eb1985501bb6815bdab95fd6395"
+    },
+    {
+      "path": "words/u1/muddy.mp3",
+      "size": 5904,
+      "sha256": "718e77f57bf43a245d2035e0bf64163b71b26d17482fb1b3c16ddaa4286273a2"
+    },
+    {
+      "path": "words/u1/pioneer.mp3",
+      "size": 6912,
+      "sha256": "b3a7c0ac923159939a8b018fdecb33b40ae51043fa9d703ce9b56b520267f284"
+    },
+    {
+      "path": "words/u1/pioneering.mp3",
+      "size": 8688,
+      "sha256": "6a49d829455585e8409d43952ec84360a822c6ef5c30309214cf5dfbb5bf7f65"
+    },
+    {
+      "path": "words/u1/planner.mp3",
+      "size": 5280,
+      "sha256": "bd8916b0c73ced5935a03a478dc7bc354b26b9be98bbdf742d82d78729ad44e1"
+    },
+    {
+      "path": "words/u1/public.mp3",
+      "size": 5712,
+      "sha256": "ee204e0a016c1b124c1c7a99e3ff49943efa8bf18a91288dc7b0177b86ad90f5"
+    },
+    {
+      "path": "words/u1/public2.mp3",
+      "size": 5904,
+      "sha256": "36a7a2bf6a43fba084d01fb4ed20e7998b19a7be66deeb0f4711bfe610ac2bf7"
+    },
+    {
+      "path": "words/u1/recent.mp3",
+      "size": 5568,
+      "sha256": "7b327c865fffaa2942d9347386c761871e697c07ec8df343098b4acc1c541fcf"
+    },
+    {
+      "path": "words/u1/recently.mp3",
+      "size": 6432,
+      "sha256": "3198b46190d059b8cb0b50c23e6faf82b36db93f3034602aea95cf2f9ddcc62d"
+    },
+    {
+      "path": "words/u1/reform.mp3",
+      "size": 6624,
+      "sha256": "f43a9c6800a84cb6b486379594dc9184ca3ea6e6203ec955dd34246e46707066"
+    },
+    {
+      "path": "words/u1/reporter.mp3",
+      "size": 5904,
+      "sha256": "37cafbbea07ba68377978337af276cd922689fa7fd5a65936a83998c801a56bb"
+    },
+    {
+      "path": "words/u1/row.mp3",
+      "size": 4896,
+      "sha256": "fe3c18c52b2116fa13a971e6ec1b7a61a9c99f21d953e598e0a374ff92425b30"
+    },
+    {
+      "path": "words/u1/since.mp3",
+      "size": 7152,
+      "sha256": "7ed48597334d09ad6547616ee512bb5317c603e450a05c0687e0699e7441d9ba"
+    },
+    {
+      "path": "words/u1/southern.mp3",
+      "size": 6336,
+      "sha256": "dee6ab1a55dbe97654e72201afd9ade994673800310cd4aa788d7b42da70b72f"
+    },
+    {
+      "path": "words/u1/speed.mp3",
+      "size": 6288,
+      "sha256": "c4c655efaa7f007f21e6cfa27bdd2a02cbdc891dc6b0dabe8ef6b3d1662f447e"
+    },
+    {
+      "path": "words/u1/step.mp3",
+      "size": 6384,
+      "sha256": "2a095b765b8b4e05757e898d7b8273a4b983efa82b75d353e65329864d018820"
+    },
+    {
+      "path": "words/u1/technology.mp3",
+      "size": 12672,
+      "sha256": "c1b1cc4c65328838dd637b872ce2108f5fcd3416a49383d74adaa752909f8067"
+    },
+    {
+      "path": "words/u1/tourism.mp3",
+      "size": 6384,
+      "sha256": "76c91fa0368256e7196eb34c31e5704bcc407608684a077daad01c142052cc03"
+    },
+    {
+      "path": "words/u1/transport.mp3",
+      "size": 5664,
+      "sha256": "ef97d2e07e4daec126230e91acea870c0fd25fc93f940d30ab19f7ec5db4403b"
+    },
+    {
+      "path": "words/u1/underground.mp3",
+      "size": 7248,
+      "sha256": "e4fe3284eb0166eb9ac1d657fb43eda6baa8a238060cba6e73e3eaa045b4bda8"
+    },
+    {
+      "path": "words/u1/used_to.mp3",
+      "size": 7632,
+      "sha256": "53fd2a9837b51a3f23c1553d2e6b233fe1514727518b167b80e958da8bfb7666"
+    },
+    {
+      "path": "words/u1/villager.mp3",
+      "size": 6624,
+      "sha256": "63beb2d2361cdd60a82dd6fe024365ad0a77e3aecc07fc31a02d4b3ba8c4137a"
+    },
+    {
+      "path": "words/u1/wealth.mp3",
+      "size": 6000,
+      "sha256": "ce8d02a6b1b2895ac32260362f8e8a43edcf4b40b1c0c136eef3ab5fcba759af"
+    },
+    {
+      "path": "words/u1/wide.mp3",
+      "size": 4944,
+      "sha256": "76ce92e20bd5aed863948afa13e1367afd1b38905c90046a8a6299ec3c471cf0"
+    },
+    {
+      "path": "words/u1/world-famous.mp3",
+      "size": 8640,
+      "sha256": "bc6f6b0cd233dc31400b8863d88e1c4818fa400b14aa8da3ff63976e6e9fbcd8"
+    },
+    {
+      "path": "words/u1/yet.mp3",
+      "size": 4896,
+      "sha256": "29160583f62b3f7db17ad8a93214549a7786cfb7516887b884614a6c174f2551"
+    }
+  ]
+}

@@ -59,10 +59,34 @@ export function evaluateWindowScript(source, globalName, filename = globalName) 
   return value;
 }
 
-/** "audio/u1-welcome-a/01.mp3" -> "u1-welcome-a/01.m4a" */
-export function toRelativeAudio(audioPath) {
+/**
+ * 源音频路径 -> App 清单里的相对路径（直接复用网页版已上传的 mp3，保留扩展名）。
+ *
+ * 7A:       "audio/u1-welcome-a/01.mp3"      -> "u1-welcome-a/01.mp3"
+ * 多书句子: "audio/books/7b/audio/u1/xx.mp3" -> "audio/u1/xx.mp3"
+ * 多书生词: "audio/books/7b/words/u1/xx.mp3" -> "words/u1/xx.mp3"
+ *
+ * 与 buildManifestBook 的 audioBasePath 配套：
+ * 7A 的 audioBase 是域名根，新书的 audioBase 是 .../books/<id>/，
+ * 所以新书路径需要保留 audio/、words/ 前缀来区分两类音频。
+ */
+export function toRelativeAudio(audioPath, bookId, audioFormat = "mp3") {
   if (!audioPath) return "";
-  return String(audioPath).replace(/^audio\//, "").replace(/\.mp3$/i, ".m4a");
+  let value = String(audioPath);
+  if (bookId) {
+    const prefix = `audio/books/${bookId}/`;
+    if (value.startsWith(prefix)) {
+      // 新书复用网页版 mp3：保留 audio/、words/ 前缀，由 audioBasePath 决定根。
+      value = value.slice(prefix.length);
+    } else {
+      value = value.replace(/^audio\//, "");
+    }
+  } else {
+    value = value.replace(/^audio\//, "");
+  }
+  // 7A 沿用在 R2 上已有的 m4a（audioBase 指 books/7a/audio/），不重复上传。
+  if (audioFormat === "m4a") value = value.replace(/\.mp3$/i, ".m4a");
+  return value;
 }
 
 /** 把 data.js 的 STUDENT_DATA 变成 content.json（生词在 unit 层，音频路径相对）。 */
@@ -88,8 +112,8 @@ export function buildContent(book, data) {
         cn: word.cn ?? "",
         phonetic: word.phonetic ?? "",
         example: word.example ?? "",
-        audio: toRelativeAudio(word.audio),
-        exampleAudio: toRelativeAudio(word.exampleAudio),
+        audio: toRelativeAudio(word.audio, book.id, book.audioFormat),
+        exampleAudio: toRelativeAudio(word.exampleAudio, book.id, book.audioFormat),
       })),
       parts: (unit.parts ?? []).map((part) => {
         const lines = (part.blocks ?? []).flatMap((block) => block.lines ?? []);
@@ -107,7 +131,7 @@ export function buildContent(book, data) {
             en: line.en,
             cn: line.cn ?? "",
             role: line.role ?? "",
-            audio: toRelativeAudio(line.audio),
+            audio: toRelativeAudio(line.audio, book.id, book.audioFormat),
             start: line.start ?? 0,
             end: line.end ?? 0,
           })),
@@ -117,12 +141,22 @@ export function buildContent(book, data) {
   };
 }
 
-/** phonemes.js -> phonemes.json（key 去 audio/ 前缀、.mp3 -> .m4a）。 */
-export function buildPhonemes(phonemes) {
+/**
+ * 音素表 -> phonemes.json。
+ *
+ * 7A 的 phonemes.js 用 "audio/u1/..." key，不过滤；
+ * phonemes-extra.js 含多本书的 "audio/books/<id>/..." key，按 bookId 过滤后
+ * 再映射成 App 相对路径，避免不同书的相对 key 互相覆盖。
+ */
+export function buildPhonemes(phonemes, bookId, audioFormat = "mp3") {
   const out = {};
+  const keys = Object.keys(phonemes);
+  const multiBook = keys.some((key) => key.startsWith("audio/books/"));
+  const prefix = bookId ? `audio/books/${bookId}/` : null;
   for (const [key, value] of Object.entries(phonemes)) {
     if (!Array.isArray(value)) throw new Error(`音素表 ${key} 的值不是数组`);
-    out[toRelativeAudio(key)] = value;
+    if (multiBook && prefix && !key.startsWith(prefix)) continue;
+    out[toRelativeAudio(key, bookId, audioFormat)] = value;
   }
   return out;
 }
@@ -137,8 +171,11 @@ export async function buildAudioManifest(bookId, audioDir) {
       const relPath = relative ? `${relative}/${entry.name}` : entry.name;
       const full = path.join(audioDir, relPath);
       if (entry.isDirectory()) {
+        // audio/books/ 是多年级音频的容器，由各书自己的 audioDir 单独处理。
+        // 顶层 audio 的 7A 清单必须排除它，否则会把其他书的音频算进 7A。
+        if (relative === "" && entry.name === "books") continue;
         await walk(relPath);
-      } else if (entry.isFile() && entry.name.toLowerCase().endsWith(".m4a")) {
+      } else if (entry.isFile() && /\.(m4a|mp3)$/i.test(entry.name)) {
         const bytes = await readFile(full);
         files.push({
           path: relPath.split(path.sep).join("/"),
@@ -248,7 +285,10 @@ export function validateBook(bookId, content, phonemes, audioManifest) {
 
 /** 书单里的一行。 */
 export function buildManifestBook(config, book, audioManifest) {
-  const audioBase = `${String(config.audioBase).replace(/\/+$/, "")}/books/${book.id}/audio/`;
+  const root = String(config.audioBase).replace(/\/+$/, "");
+  // 7A 的网页版音频在域名根，新书在 books/<id>/ 下（含 audio/ 与 words/ 两类）。
+  const audioBasePath = book.audioBasePath ?? `books/${book.id}/audio/`;
+  const audioBase = `${root}/${String(audioBasePath).replace(/^\/+/, "")}`;
   return {
     id: book.id,
     grade: book.grade ?? "",
@@ -259,6 +299,7 @@ export function buildManifestBook(config, book, audioManifest) {
     phonemesPath: `books/${book.id}/phonemes.json`,
     audioManifest: `books/${book.id}/audio-manifest.json`,
     audioBase,
+    audioVersion: book.audioVersion ?? null,
     contentVersion: book.contentVersion ?? 1,
     audioBytes: audioManifest.files.reduce((sum, file) => sum + file.size, 0),
     cover: book.cover ?? null,
@@ -283,11 +324,15 @@ async function main() {
     const sourceDir = resolveFromRoot(book.sourceDir ?? config.sourceDir);
     const audioDir = resolveFromRoot(book.audioDir ?? config.audioDir ?? "audio");
 
-    const data = evaluateWindowScript(
+    // 7A 的数据挂在 window.STUDENT_DATA；新书挂在 window.BOOK_DATA[bookId]。
+    const dataGlobal = book.source.dataGlobal ?? "STUDENT_DATA";
+    const dataRaw = evaluateWindowScript(
       await readFile(path.join(sourceDir, book.source.data), "utf8"),
-      "STUDENT_DATA",
+      dataGlobal,
       book.source.data
     );
+    const data = dataGlobal === "BOOK_DATA" ? dataRaw?.[book.id] : dataRaw;
+    if (!data) throw new Error(`${book.source.data} 里没有 BOOK_DATA['${book.id}']`);
     const phonemes = evaluateWindowScript(
       await readFile(path.join(sourceDir, book.source.phonemes), "utf8"),
       "PHONEMES",
@@ -295,7 +340,7 @@ async function main() {
     );
 
     const content = buildContent(book, data);
-    const phonemesJson = buildPhonemes(phonemes);
+    const phonemesJson = buildPhonemes(phonemes, book.id, book.audioFormat);
     const audioManifest = await buildAudioManifest(book.id, audioDir);
     const report = validateBook(book.id, content, phonemesJson, audioManifest);
 

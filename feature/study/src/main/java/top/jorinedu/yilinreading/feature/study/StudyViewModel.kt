@@ -76,6 +76,7 @@ class StudyViewModel(
 
     private var book: Book? = null
     private var unit: BookUnit? = null
+    private var phonemes: Map<String, List<String>> = emptyMap()
     private var currentPart: Part? = null
     private var sequenceJob: Job? = null
     private var sequenceToken = 0
@@ -106,6 +107,8 @@ class StudyViewModel(
                 return@launch
             }
             book = loadedBook
+            // 逐句音素表按音频相对路径索引；与内容一起预加载，打开跟读面板时无需等待网络。
+            phonemes = contentRepository.phonemes(loadedBook)
             val content = contentRepository.content(loadedBook).getOrElse { error ->
                 _state.update { it.copy(loading = false, error = error.message ?: "课文加载失败") }
                 return@launch
@@ -335,7 +338,12 @@ class StudyViewModel(
         val part = currentPart ?: return
         val line = part.lines.getOrNull(index) ?: return
         cancelSequence(stopPlayer = true)
-        shadowing.open(lineText = line.en, originalUri = uriFor(line.audio), key = line.audio)
+        shadowing.open(
+            lineText = line.en,
+            originalUri = uriFor(line.audio),
+            key = line.audio,
+            phonemes = phonemes[line.audio].orEmpty(),
+        )
     }
 
     fun closeShadowing() = shadowing.close()

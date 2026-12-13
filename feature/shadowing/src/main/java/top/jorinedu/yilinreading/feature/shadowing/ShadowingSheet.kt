@@ -2,6 +2,7 @@ package top.jorinedu.yilinreading.feature.shadowing
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -11,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -21,9 +23,11 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -61,6 +65,7 @@ fun ShadowingSheet(
                 fontSize = 17.sp,
                 color = MaterialTheme.colorScheme.onSurface,
             )
+            PhonemeStrip(state.phonemes)
 
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedButton(
@@ -109,6 +114,69 @@ fun ShadowingSheet(
             }
 
             state.score?.let { ScoreResultView(it) }
+        }
+    }
+}
+
+/**
+ * 跟读面板的音素条，对齐网页版 `.sp-standard`：浅绿底容器、按词分组的半透明 chip、
+ * 词间 `·` 分隔。音素数组中的 "|" 只是词边界，不参与渲染。
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun PhonemeStrip(phonemes: List<String>) {
+    val groups = remember(phonemes) { PhonemeGroups.split(phonemes) }
+    val stripBackground = Color(0xFFC8E6D9)
+    if (groups.isEmpty()) {
+        Text(
+            text = "（本句暂无音素表）",
+            fontSize = 13.sp,
+            color = Color(0xFF676D70),
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(stripBackground, RoundedCornerShape(8.dp))
+                .padding(horizontal = 10.dp, vertical = 7.dp),
+        )
+        return
+    }
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(stripBackground, RoundedCornerShape(8.dp))
+            .padding(horizontal = 10.dp, vertical = 7.dp),
+    ) {
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(2.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp),
+        ) {
+            groups.forEachIndexed { index, group ->
+                if (index > 0) {
+                    Text(
+                        text = "·",
+                        fontSize = 12.sp,
+                        color = Color(0xFF6F8F84),
+                        modifier = Modifier.padding(horizontal = 2.dp),
+                    )
+                }
+                Row(
+                    modifier = Modifier
+                        .background(Color.White.copy(alpha = 0.55f), RoundedCornerShape(7.dp))
+                        .padding(horizontal = 6.dp, vertical = 1.dp),
+                    horizontalArrangement = Arrangement.spacedBy(1.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    group.forEach { phone ->
+                        Text(
+                            text = phone,
+                            fontFamily = FontFamily.Serif,
+                            fontSize = 16.sp,
+                            letterSpacing = 0.5.sp,
+                            color = Color(0xFF221F1B),
+                            modifier = Modifier.padding(horizontal = 1.dp),
+                        )
+                    }
+                }
+            }
         }
     }
 }
