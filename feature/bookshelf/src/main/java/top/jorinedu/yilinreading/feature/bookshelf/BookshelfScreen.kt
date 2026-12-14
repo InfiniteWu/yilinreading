@@ -1,20 +1,19 @@
 package top.jorinedu.yilinreading.feature.bookshelf
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.LinearProgressIndicator
@@ -23,10 +22,16 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -35,6 +40,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import top.jorinedu.yilinreading.core.data.DownloadState
 import top.jorinedu.yilinreading.core.data.ManifestState
+import top.jorinedu.yilinreading.core.designsystem.InfoCard
+import top.jorinedu.yilinreading.core.designsystem.YilinDimens
 import top.jorinedu.yilinreading.core.model.Book
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -59,20 +66,38 @@ fun BookshelfScreen(
 
     Scaffold(
         topBar = {
+            // 启动首屏：品牌渐变 + 极淡斜纹，文字统一用 onPrimary 保证对比度。
+            val headerBrush = brandHeaderBrush()
+            val stripeColor = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.06f)
+            val actionColors = ButtonDefaults.textButtonColors(
+                contentColor = MaterialTheme.colorScheme.onPrimary,
+            )
             TopAppBar(
-                title = { Text("选书") },
+                title = {
+                    Text(
+                        text = "选书",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onPrimary,
+                    )
+                },
                 actions = {
                     TextButton(
                         onClick = onAccount,
+                        colors = actionColors,
                         modifier = Modifier.semantics {
                             contentDescription = if (loggedIn) "退出登录" else "登录"
                         },
                     ) { Text(if (loggedIn) "退出" else "登录") }
                     TextButton(
                         onClick = onRefresh,
+                        colors = actionColors,
                         modifier = Modifier.semantics { contentDescription = "刷新书单" },
                     ) { Text("刷新") }
                 },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent),
+                modifier = Modifier
+                    .background(headerBrush)
+                    .drawBehind { drawBrandStripes(stripeColor) },
             )
         },
     ) { padding ->
@@ -100,9 +125,9 @@ fun BookshelfScreen(
                             .fillMaxWidth()
                             .background(
                                 if (offline) MaterialTheme.colorScheme.surfaceVariant
-                                else MaterialTheme.colorScheme.errorContainer
+                                else MaterialTheme.colorScheme.errorContainer,
                             )
-                            .padding(horizontal = 16.dp, vertical = 8.dp),
+                            .padding(horizontal = YilinDimens.PagePadding, vertical = 8.dp),
                     )
                 }
                 if (state.books.isEmpty()) {
@@ -112,9 +137,14 @@ fun BookshelfScreen(
                 } else {
                     LazyVerticalGrid(
                         columns = GridCells.Fixed(2),
-                        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp),
-                        verticalArrangement = Arrangement.spacedBy(12.dp),
+                        contentPadding = PaddingValues(
+                            start = YilinDimens.PagePadding,
+                            end = YilinDimens.PagePadding,
+                            top = YilinDimens.PagePadding,
+                            bottom = 8.dp,
+                        ),
+                        horizontalArrangement = Arrangement.spacedBy(YilinDimens.CardGap),
+                        verticalArrangement = Arrangement.spacedBy(YilinDimens.CardGap),
                         modifier = Modifier.weight(1f),
                     ) {
                         items(state.books, key = { it.id }) { book ->
@@ -134,49 +164,91 @@ fun BookshelfScreen(
 
 @Composable
 private fun BookCard(book: Book, downloadState: DownloadState, onClick: () -> Unit) {
-    Card(
-        modifier = Modifier.fillMaxWidth().clickable(onClick = onClick),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
-    ) {
-        Column(
-            modifier = Modifier.padding(14.dp),
-            verticalArrangement = Arrangement.spacedBy(4.dp),
-        ) {
+    InfoCard(onClick = onClick, borderColor = cardBorderColor(downloadState)) {
+        // 身份信息成组，状态推到卡片底部（亲近原则）。
+        Text(
+            text = book.title,
+            style = MaterialTheme.typography.titleMedium,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+        Text(
+            text = "${book.grade} 年级 · ${book.volume} 册",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        if (book.edition.isNotBlank()) {
             Text(
-                text = book.title,
-                style = MaterialTheme.typography.titleMedium,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis,
-            )
-            Text(
-                text = "${book.grade} 年级 · ${book.volume} 册",
-                style = MaterialTheme.typography.bodySmall,
+                text = book.edition,
+                style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            if (book.edition.isNotBlank()) {
-                Text(
-                    text = book.edition,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-            Text(
-                text = statusText(book, downloadState),
-                style = MaterialTheme.typography.labelSmall,
-                color = when (downloadState) {
-                    is DownloadState.Failed -> MaterialTheme.colorScheme.error
-                    DownloadState.Ready -> MaterialTheme.colorScheme.primary
-                    else -> MaterialTheme.colorScheme.primary
-                },
-            )
-            if (downloadState is DownloadState.Downloading && downloadState.total > 0) {
-                LinearProgressIndicator(
-                    progress = { downloadState.done.toFloat() / downloadState.total },
-                    modifier = Modifier.fillMaxWidth(),
-                )
-            }
         }
+        Spacer(Modifier.weight(1f))
+        Text(
+            text = statusText(book, downloadState),
+            style = MaterialTheme.typography.labelSmall,
+            color = statusColor(downloadState),
+        )
+        if (downloadState is DownloadState.Downloading && downloadState.total > 0) {
+            LinearProgressIndicator(
+                progress = { downloadState.done.toFloat() / downloadState.total },
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+    }
+}
+
+@Composable
+private fun statusColor(state: DownloadState): Color = when (state) {
+    is DownloadState.Failed -> MaterialTheme.colorScheme.error
+    DownloadState.Ready -> MaterialTheme.colorScheme.primary
+    DownloadState.Checking -> MaterialTheme.colorScheme.secondary
+    else -> MaterialTheme.colorScheme.onSurfaceVariant
+}
+
+/** 按下载状态给卡片描边：绿=可进入、灰=需下载、橙=进行中、红=失败。 */
+@Composable
+private fun cardBorderColor(state: DownloadState): Color = when (state) {
+    DownloadState.Ready -> MaterialTheme.colorScheme.primary
+    DownloadState.Checking, is DownloadState.Downloading -> MaterialTheme.colorScheme.secondary
+    is DownloadState.Failed -> MaterialTheme.colorScheme.error
+    DownloadState.Idle -> MaterialTheme.colorScheme.outline
+}
+
+/** 品牌渐变：以当前主题主色为基准向深/浅各偏移一点，深色主题自动适配。 */
+@Composable
+private fun brandHeaderBrush(): Brush {
+    val base = MaterialTheme.colorScheme.primary
+    return Brush.horizontalGradient(
+        listOf(
+            base.blend(Color.Black, 0.12f),
+            base,
+            base.blend(Color.White, 0.10f),
+        ),
+    )
+}
+
+private fun Color.blend(other: Color, ratio: Float): Color = Color(
+    red = red * (1f - ratio) + other.red * ratio,
+    green = green * (1f - ratio) + other.green * ratio,
+    blue = blue * (1f - ratio) + other.blue * ratio,
+    alpha = alpha,
+)
+
+/** 极淡斜纹，叠在品牌渐变之上，不影响文字对比度。 */
+private fun DrawScope.drawBrandStripes(color: Color) {
+    val step = 32.dp.toPx()
+    val strokeWidth = 10.dp.toPx()
+    var x = -size.height
+    while (x < size.width + size.height) {
+        drawLine(
+            color = color,
+            start = Offset(x, 0f),
+            end = Offset(x + size.height, size.height),
+            strokeWidth = strokeWidth,
+        )
+        x += step
     }
 }
 

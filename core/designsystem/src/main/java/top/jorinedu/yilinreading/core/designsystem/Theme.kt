@@ -1,12 +1,17 @@
 package top.jorinedu.yilinreading.core.designsystem
 
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 
 // 取网页版的墨绿主色与暖色强调色，保证 App 与网页观感一致。
 private val LightColors = lightColorScheme(
@@ -41,6 +46,38 @@ private val DarkColors = darkColorScheme(
     outline = Color(0xFF7C8A85),
 )
 
+/**
+ * 统一字号层级：在 Material3 默认样式上微调字号/字重，保留其行高与字距，
+ * 让页面里的文字有稳定的 Size/Weight 体系（CARP 的 Repetition）。
+ */
+private val YilinTypography = Typography().let { base ->
+    Typography(
+        titleLarge = base.titleLarge.copy(fontSize = 20.sp, fontWeight = FontWeight.SemiBold),
+        titleMedium = base.titleMedium.copy(fontSize = 16.sp, fontWeight = FontWeight.SemiBold),
+        bodyLarge = base.bodyLarge.copy(fontSize = 16.sp),
+        bodyMedium = base.bodyMedium.copy(fontSize = 14.sp),
+        bodySmall = base.bodySmall.copy(fontSize = 13.sp),
+        labelLarge = base.labelLarge.copy(fontSize = 14.sp, fontWeight = FontWeight.Medium),
+        labelMedium = base.labelMedium.copy(fontSize = 12.sp, fontWeight = FontWeight.Medium),
+        labelSmall = base.labelSmall.copy(fontSize = 11.sp),
+    )
+}
+
+/** 统一圆角：小控件 8dp / 卡片 12dp / 容器 16dp。 */
+private val YilinShapes = Shapes(
+    small = RoundedCornerShape(8.dp),
+    medium = RoundedCornerShape(12.dp),
+    large = RoundedCornerShape(16.dp),
+)
+
+/** 页面通用尺寸，统一边距与卡片规格。 */
+object YilinDimens {
+    val PagePadding = 16.dp
+    val CardHeight = 168.dp
+    val CardPadding = 14.dp
+    val CardGap = 12.dp
+}
+
 @Composable
 fun YilinTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
@@ -48,7 +85,8 @@ fun YilinTheme(
 ) {
     MaterialTheme(
         colorScheme = if (darkTheme) DarkColors else LightColors,
-        typography = Typography(),
+        typography = YilinTypography,
+        shapes = YilinShapes,
         content = content,
     )
 }

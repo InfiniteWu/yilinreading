@@ -31,6 +31,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import top.jorinedu.yilinreading.core.designsystem.YilinDimens
 import top.jorinedu.yilinreading.core.model.ScoreResult
 import top.jorinedu.yilinreading.core.model.ScoreWord
 
@@ -51,21 +52,33 @@ fun ShadowingSheet(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 20.dp)
+                .padding(horizontal = YilinDimens.PagePadding)
                 .padding(bottom = 28.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("跟读", style = MaterialTheme.typography.titleMedium)
                 Spacer(Modifier.weight(1f))
                 TextButton(onClick = onClose) { Text("收起") }
             }
-            Text(
-                text = state.lineText,
-                fontSize = 17.sp,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
-            PhonemeStrip(state.phonemes)
+            // 当前句的学习内容成组（亲近原则）：句子与音素条放在同一容器里。
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(
+                        MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
+                        RoundedCornerShape(12.dp),
+                    )
+                    .padding(12.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(
+                    text = state.lineText,
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                PhonemeStrip(state.phonemes)
+            }
 
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedButton(
@@ -97,7 +110,7 @@ fun ShadowingSheet(
                 Text(
                     text = message,
                     color = MaterialTheme.colorScheme.error,
-                    fontSize = 13.sp,
+                    style = MaterialTheme.typography.bodySmall,
                 )
             }
 

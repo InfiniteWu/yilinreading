@@ -2,32 +2,40 @@ package top.jorinedu.yilinreading.feature.study
 
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
@@ -45,7 +53,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.input.pointer.pointerInput
@@ -53,6 +65,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import top.jorinedu.yilinreading.core.designsystem.YilinDimens
 import top.jorinedu.yilinreading.core.model.Line
 import top.jorinedu.yilinreading.core.model.Part
 import top.jorinedu.yilinreading.core.model.Section
@@ -118,12 +131,12 @@ fun StudyScreen(
                             text = if (state.unitTitle.isBlank()) "课文" else state.unitTitle,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
-                            fontSize = 17.sp,
+                            style = MaterialTheme.typography.titleMedium,
                         )
                         if (state.unitTitleCn.isNotBlank()) {
                             Text(
                                 text = state.unitTitleCn,
-                                fontSize = 12.sp,
+                                style = MaterialTheme.typography.labelMedium,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
                         }
@@ -231,7 +244,10 @@ private fun SectionTabs(sections: List<Section>, selected: String, onSelect: (St
 private fun PartChips(parts: List<Part>, selectedId: String?, onSelect: (String) -> Unit) {
     if (parts.isEmpty()) return
     LazyRow(
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+        contentPadding = androidx.compose.foundation.layout.PaddingValues(
+            horizontal = YilinDimens.PagePadding,
+            vertical = 8.dp,
+        ),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         items(parts, key = { it.id }) { part ->
@@ -293,28 +309,38 @@ private fun LineRow(
     onShadowing: () -> Unit,
 ) {
     val english = maskEnglish(line.en, maskMode)
-    val englishColor = if (maskMode == 2) {
-        MaterialTheme.colorScheme.onSurfaceVariant
-    } else {
-        MaterialTheme.colorScheme.onSurface
+    val highlightBarColor = MaterialTheme.colorScheme.primary
+    val englishColor = when {
+        highlighted -> MaterialTheme.colorScheme.primary
+        maskMode == 2 -> MaterialTheme.colorScheme.onSurfaceVariant
+        else -> MaterialTheme.colorScheme.onSurface
     }
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .background(
-                if (highlighted) MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.45f)
+                if (highlighted) MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.75f)
                 else androidx.compose.ui.graphics.Color.Transparent,
             )
+            // 左侧主色竖条强化当前句（对比原则），不占用布局宽度。
+            .drawBehind {
+                if (highlighted) {
+                    drawRect(
+                        color = highlightBarColor,
+                        size = Size(width = 4.dp.toPx(), height = size.height),
+                    )
+                }
+            }
             .clickable(onClick = onClick)
-            .padding(horizontal = 16.dp, vertical = 10.dp),
+            .padding(horizontal = YilinDimens.PagePadding, vertical = 10.dp),
         verticalAlignment = Alignment.Top,
     ) {
         if (line.role.isNotBlank()) {
             Text(
                 text = line.role,
-                fontSize = 11.sp,
+                style = MaterialTheme.typography.labelMedium,
                 color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.width(56.dp).padding(top = 3.dp),
+                modifier = Modifier.width(56.dp).padding(top = 4.dp),
                 maxLines = 2,
             )
         }
@@ -329,7 +355,7 @@ private fun LineRow(
             Text(
                 text = lineText.annotated,
                 fontSize = englishFontSize(fontScale).sp,
-                fontWeight = FontWeight.SemiBold,
+                fontWeight = if (highlighted) FontWeight.Bold else FontWeight.SemiBold,
                 color = englishColor,
                 lineHeight = (englishFontSize(fontScale) + 7).sp,
                 onTextLayout = { layout = it },
@@ -350,7 +376,26 @@ private fun LineRow(
                 )
             }
         }
-        TextButton(onClick = onShadowing) { Text("跟读", fontSize = 12.sp) }
+        // 次操作：白底 + 主色描边，高亮行上也清晰可见；文字严格居中，48dp 触摸目标。
+        Box(
+            modifier = Modifier
+                .width(56.dp)
+                .defaultMinSize(minHeight = 48.dp)
+                .background(MaterialTheme.colorScheme.surface, RoundedCornerShape(8.dp))
+                .border(
+                    width = 1.dp,
+                    color = MaterialTheme.colorScheme.primary,
+                    shape = RoundedCornerShape(8.dp),
+                )
+                .clickable(onClick = onShadowing, role = Role.Button),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text(
+                text = "跟读",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.primary,
+            )
+        }
     }
 }
 
@@ -512,50 +557,114 @@ private fun PlayerBar(
         modifier = Modifier
             .fillMaxWidth()
             .background(MaterialTheme.colorScheme.surface)
-            .padding(horizontal = 12.dp, vertical = 4.dp),
+            .padding(horizontal = YilinDimens.PagePadding, vertical = 4.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            TextButton(
+            IconButton(
                 onClick = onPrev,
                 modifier = Modifier.semantics { contentDescription = "上一句" },
-            ) { Text("◀◀", fontSize = 16.sp) }
-            TextButton(
+            ) { DoubleTriangleIcon(forward = false) }
+            // 主操作用主色填充按钮，与上下句形成层级（对比原则）。
+            FilledIconButton(
                 onClick = onPlayPause,
                 modifier = Modifier.semantics {
                     contentDescription = if (state.isPlaying || state.sequenceActive) "暂停" else "播放"
                 },
             ) {
-                Text(
-                    text = if (state.isPlaying || state.sequenceActive) "❚❚" else "▶",
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold,
-                )
+                if (state.isPlaying || state.sequenceActive) {
+                    // 暂停用两根对称圆角条，避免字符字形偏心。
+                    Row(
+                        modifier = Modifier.size(24.dp),
+                        horizontalArrangement = Arrangement.Center,
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Box(
+                            Modifier
+                                .size(width = 4.dp, height = 16.dp)
+                                .background(
+                                    MaterialTheme.colorScheme.onPrimary,
+                                    RoundedCornerShape(2.dp),
+                                ),
+                        )
+                        Spacer(Modifier.width(4.dp))
+                        Box(
+                            Modifier
+                                .size(width = 4.dp, height = 16.dp)
+                                .background(
+                                    MaterialTheme.colorScheme.onPrimary,
+                                    RoundedCornerShape(2.dp),
+                                ),
+                        )
+                    }
+                } else {
+                    Icon(Icons.Filled.PlayArrow, contentDescription = null)
+                }
             }
-            TextButton(
+            IconButton(
                 onClick = onNext,
                 modifier = Modifier.semantics { contentDescription = "下一句" },
-            ) { Text("▶▶", fontSize = 16.sp) }
+            ) { DoubleTriangleIcon(forward = true) }
             Spacer(Modifier.weight(1f))
             TextButton(
                 onClick = onCycleLoop,
                 modifier = Modifier.semantics { contentDescription = "循环模式：$loopLabel，点按切换" },
-            ) { Text(loopLabel, fontSize = 12.sp) }
+            ) { Text(loopLabel, style = MaterialTheme.typography.labelMedium) }
         }
-        Slider(
-            value = dragValue ?: fraction,
-            onValueChange = { dragValue = it },
-            onValueChangeFinished = {
-                dragValue?.let(onSeek)
-                dragValue = null
-            },
-        )
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-            Text(formatTime(overallMs), fontSize = 11.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        // 时间与进度条同行成组（亲近原则）。
+        Row(verticalAlignment = Alignment.CenterVertically) {
             Text(
-                formatTime(state.partDurationMs),
-                fontSize = 11.sp,
+                formatTime(overallMs),
+                style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
+            Slider(
+                value = dragValue ?: fraction,
+                onValueChange = { dragValue = it },
+                onValueChangeFinished = {
+                    dragValue?.let(onSeek)
+                    dragValue = null
+                },
+                modifier = Modifier.weight(1f).padding(horizontal = 8.dp),
+            )
+            Text(
+                formatTime(state.partDurationMs),
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
+/**
+ * 原 ◀◀ / ▶▶ 的自绘版本：保留双三角外形，但按光学中心布局，
+ * 避免文字字符 advance box 造成的视觉偏移。
+ */
+@Composable
+private fun DoubleTriangleIcon(forward: Boolean) {
+    val tint = LocalContentColor.current
+    Canvas(modifier = Modifier.size(24.dp)) {
+        val triHeight = size.height * 0.6f
+        val triWidth = triHeight * 0.8f
+        val top = (size.height - triHeight) / 2
+        val gap = 2.dp.toPx()
+        val totalWidth = triWidth * 2 + gap
+        // 三角重心在底边约 1/3 处，整体右移 1dp 做光学居中。
+        val startX = (size.width - totalWidth) / 2 + 1.dp.toPx()
+        for (i in 0..1) {
+            val x = startX + i * (triWidth + gap)
+            val path = Path().apply {
+                if (forward) {
+                    moveTo(x, top)
+                    lineTo(x + triWidth, top + triHeight / 2)
+                    lineTo(x, top + triHeight)
+                } else {
+                    moveTo(x + triWidth, top)
+                    lineTo(x, top + triHeight / 2)
+                    lineTo(x + triWidth, top + triHeight)
+                }
+                close()
+            }
+            drawPath(path, color = tint)
         }
     }
 }
