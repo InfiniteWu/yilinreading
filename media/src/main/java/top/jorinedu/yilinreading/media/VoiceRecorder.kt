@@ -10,12 +10,12 @@ import java.io.File
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import kotlin.math.abs
 
 /** 录音指标：峰值、有效语音时长、总时长。与网页版静音检测口径一致。 */
@@ -30,7 +30,9 @@ data class RecordingMetrics(
 const val PEAK_THRESHOLD = 0.02f
 const val VOICED_MIN_MS = 350L
 const val SAMPLE_RATE = 16_000
-private const val MAX_SECONDS = 60
+
+/** 总录音时长上限（含静音停顿），与网页端/评分链路的 60 秒口径一致。 */
+private const val MAX_RECORD_SECONDS = 60
 private const val TARGET_PEAK = 0.85f   // 归一化目标：约 -1.4 dBFS
 private const val MAX_GAIN = 10f
 
@@ -45,22 +47,28 @@ class VoiceRecorder(
     private val context: Context,
     private val scope: CoroutineScope,
 ) {
-    private var audioRecord: AudioRecord? = null
-    private var recordJob: Job? = null
-    private val pcm = ByteArrayOutputStream()
-    private var peak = 0f
-    private var voicedSamples = 0L
-    private var startedAt = 0L
-    private var outputDir: File? = null
-    private var outputBaseName: String? = null
+    /** 一次录音会话的独立状态，避免停止收尾与下一次录音相互干扰。 */
+    private class Session(
+        val record: AudioRecord,
+        val pcm: ByteArrayOutputStream,
+        val startedAt: Long,
+        val outputDir: File?,
+        val outputBaseName: String?,
+    ) {
+        var job: Job? = null
+        var peak = 0f
+        var voicedSamples = 0L
+    }
+
+    private var session: Session? = null
 
     private val _amplitude = MutableStateFlow(0f)
     val amplitude: StateFlow<Float> = _amplitude.asStateFlow()
 
-    val isRecording: Boolean get() = audioRecord != null
+    val isRecording: Boolean get() = session != null
 
     fun start(output: File): Boolean {
-        stopInternal()
+        cancel()
         output.parentFile?.mkdirs()
         val minBuffer = AudioRecord.getMinBufferSize(
             SAMPLE_RATE,
@@ -82,17 +90,19 @@ class VoiceRecorder(
             }
         }.getOrNull() ?: return false
 
-        audioRecord = record
-        pcm.reset()
-        peak = 0f
-        voicedSamples = 0L
-        startedAt = SystemClock.elapsedRealtime()
-        outputDir = output.parentFile
-        outputBaseName = output.nameWithoutExtension
+        val current = Session(
+            record = record,
+            pcm = ByteArrayOutputStream(),
+            startedAt = SystemClock.elapsedRealtime(),
+            outputDir = output.parentFile,
+            outputBaseName = output.nameWithoutExtension,
+        )
+        session = current
         _amplitude.value = 0f
 
-        recordJob = scope.launch(Dispatchers.IO) {
+        current.job = scope.launch(Dispatchers.IO) {
             val buffer = ShortArray(320) // 20 ms
+            var totalSamples = 0L
             while (isActive) {
                 val read = runCatching { record.read(buffer, 0, buffer.size) }.getOrDefault(0)
                 if (read <= 0) continue
@@ -102,89 +112,89 @@ class VoiceRecorder(
                     if (value > chunkPeak) chunkPeak = value
                 }
                 val amplitude = chunkPeak / 32767f
-                if (amplitude > peak) peak = amplitude
-                if (amplitude >= PEAK_THRESHOLD) voicedSamples += read
-                synchronized(pcm) {
-                    for (i in 0 until read) {
-                        val sample = buffer[i].toInt()
-                        pcm.write(sample and 0xFF)
-                        pcm.write((sample shr 8) and 0xFF)
-                    }
+                if (amplitude > current.peak) current.peak = amplitude
+                if (amplitude >= PEAK_THRESHOLD) current.voicedSamples += read
+                for (i in 0 until read) {
+                    val sample = buffer[i].toInt()
+                    current.pcm.write(sample and 0xFF)
+                    current.pcm.write((sample shr 8) and 0xFF)
                 }
                 _amplitude.value = amplitude
-                if (voicedSamples > MAX_SECONDS * SAMPLE_RATE.toLong()) break
+                totalSamples += read
+                // 按总采集时长截止（含停顿），不再以有效语音时长作为唯一上限。
+                if (totalSamples >= MAX_RECORD_SECONDS * SAMPLE_RATE.toLong()) break
             }
         }
         return true
     }
 
-    /** 停止录音：应用增益、写 WAV，返回指标；失败返回 null。 */
-    fun stop(): RecordingMetrics? {
-        val record = audioRecord ?: return null
-        recordJob?.cancel()
-        recordJob = null
-        runCatching { record.stop() }
-        runCatching { record.release() }
-        audioRecord = null
+    /** 停止录音：等待采集协程退出后，在 IO 线程完成增益、写 WAV 并返回指标；失败返回 null。 */
+    suspend fun stop(): RecordingMetrics? {
+        val current = session ?: return null
+        session = null
+        current.job?.cancel()
+        runCatching { current.record.stop() }
+        current.job?.join()
+        runCatching { current.record.release() }
         _amplitude.value = 0f
 
-        val duration = SystemClock.elapsedRealtime() - startedAt
-        val raw = synchronized(pcm) { pcm.toByteArray() }
-        pcm.reset()
+        val duration = SystemClock.elapsedRealtime() - current.startedAt
+        val raw = current.pcm.toByteArray()
         if (raw.size < 1000) return null
 
-        val dir = outputDir ?: return null
-        val base = outputBaseName ?: return null
-        val sampleCount = raw.size / 2
-        val samples = ShortArray(sampleCount)
-        for (i in 0 until sampleCount) {
-            samples[i] = ((raw[i * 2].toInt() and 0xFF) or (raw[i * 2 + 1].toInt() shl 8)).toShort()
-        }
+        val dir = current.outputDir ?: return null
+        val base = current.outputBaseName ?: return null
+        val peak = current.peak
+        val voicedMs = current.voicedSamples * 1000 / SAMPLE_RATE
 
-        // 归一化增益：只放大不衰减，上限 MAX_GAIN 防止把底噪抬爆。
-        var maxAbs = 0
-        for (sample in samples) {
-            val value = abs(sample.toInt())
-            if (value > maxAbs) maxAbs = value
-        }
-        val gain = if (maxAbs > 0) {
-            ((TARGET_PEAK * 32767f) / maxAbs).coerceIn(1f, MAX_GAIN)
-        } else {
-            1f
-        }
-        for (i in samples.indices) {
-            val amplified = (samples[i] * gain).toInt().coerceIn(-32768, 32767)
-            samples[i] = amplified.toShort()
-        }
+        withContext(Dispatchers.IO) {
+            val sampleCount = raw.size / 2
+            val samples = ShortArray(sampleCount)
+            for (i in 0 until sampleCount) {
+                samples[i] = ((raw[i * 2].toInt() and 0xFF) or (raw[i * 2 + 1].toInt() shl 8)).toShort()
+            }
 
-        val pcmBytes = ByteArray(sampleCount * 2)
-        for (i in samples.indices) {
-            pcmBytes[i * 2] = (samples[i].toInt() and 0xFF).toByte()
-            pcmBytes[i * 2 + 1] = ((samples[i].toInt() shr 8) and 0xFF).toByte()
-        }
+            // 归一化增益：只放大不衰减，上限 MAX_GAIN 防止把底噪抬爆。
+            var maxAbs = 0
+            for (sample in samples) {
+                val value = abs(sample.toInt())
+                if (value > maxAbs) maxAbs = value
+            }
+            val gain = if (maxAbs > 0) {
+                ((TARGET_PEAK * 32767f) / maxAbs).coerceIn(1f, MAX_GAIN)
+            } else {
+                1f
+            }
+            for (i in samples.indices) {
+                val amplified = (samples[i] * gain).toInt().coerceIn(-32768, 32767)
+                samples[i] = amplified.toShort()
+            }
 
-        runCatching {
-            File(dir, "$base.raw").writeBytes(pcmBytes)
-            File(dir, "$base.wav").writeBytes(wavFile(pcmBytes))
+            val pcmBytes = ByteArray(sampleCount * 2)
+            for (i in samples.indices) {
+                pcmBytes[i * 2] = (samples[i].toInt() and 0xFF).toByte()
+                pcmBytes[i * 2 + 1] = ((samples[i].toInt() shr 8) and 0xFF).toByte()
+            }
+
+            runCatching {
+                File(dir, "$base.raw").writeBytes(pcmBytes)
+                File(dir, "$base.wav").writeBytes(wavFile(pcmBytes))
+            }
         }
 
         return RecordingMetrics(
             peak = peak,
-            voicedMs = voicedSamples * 1000 / SAMPLE_RATE,
+            voicedMs = voicedMs,
             durationMs = duration,
         )
     }
 
     fun cancel() {
-        stopInternal()
-    }
-
-    private fun stopInternal() {
-        recordJob?.cancel()
-        recordJob = null
-        runCatching { audioRecord?.stop() }
-        runCatching { audioRecord?.release() }
-        audioRecord = null
+        val current = session ?: return
+        session = null
+        current.job?.cancel()
+        runCatching { current.record.stop() }
+        runCatching { current.record.release() }
         _amplitude.value = 0f
     }
 

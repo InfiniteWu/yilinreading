@@ -81,7 +81,7 @@ class ManifestRepository(
     }.getOrNull()
 }
 
-/** 课文内容缓存：首次进入某本书时从 R2 下载，之后读本地。 */
+/** 课文内容缓存：首次进入某本书时从 R2 下载，之后读本地；按 contentVersion 失效。 */
 class BookContentRepository(
     private val context: Context,
     private val api: ContentApi,
@@ -90,10 +90,26 @@ class BookContentRepository(
     private val contentMemory = mutableMapOf<String, BookContent>()
     private val phonemeMemory = mutableMapOf<String, Map<String, List<String>>>()
 
+    private fun versionKey(book: Book): String = "${book.id}:${book.contentVersion}"
+
+    private fun versionedFile(book: Book, name: String): File =
+        File(bookDir(book.id), "${name}_v${book.contentVersion}.json")
+
+    /** 旧版本 App 的缓存文件没有版本后缀；首次读取时迁移为当前版本文件，离线可直接复用。 */
+    private fun resolveCacheFile(book: Book, name: String): File {
+        val target = versionedFile(book, name)
+        if (!target.exists()) {
+            val legacy = File(bookDir(book.id), "$name.json")
+            if (legacy.exists()) runCatching { legacy.renameTo(target) }
+        }
+        return target
+    }
+
     suspend fun content(book: Book): Result<BookContent> = withContext(dispatchers.io) {
-        contentMemory[book.id]?.let { return@withContext Result.success(it) }
+        val key = versionKey(book)
+        contentMemory[key]?.let { return@withContext Result.success(it) }
         runCatching {
-            val file = File(bookDir(book.id), "content.json")
+            val file = resolveCacheFile(book, "content")
             val text = if (file.exists()) {
                 file.readText()
             } else {
@@ -102,14 +118,15 @@ class BookContentRepository(
                     file.writeText(body)
                 }
             }
-            AppJson.decodeFromString<BookContent>(text).also { contentMemory[book.id] = it }
+            AppJson.decodeFromString<BookContent>(text).also { contentMemory[key] = it }
         }
     }
 
     suspend fun phonemes(book: Book): Map<String, List<String>> = withContext(dispatchers.io) {
-        phonemeMemory[book.id]?.let { return@withContext it }
+        val key = versionKey(book)
+        phonemeMemory[key]?.let { return@withContext it }
         val value = runCatching {
-            val file = File(bookDir(book.id), "phonemes.json")
+            val file = resolveCacheFile(book, "phonemes")
             val text = if (file.exists()) {
                 file.readText()
             } else {
@@ -120,7 +137,7 @@ class BookContentRepository(
             }
             AppJson.decodeFromString<Map<String, List<String>>>(text)
         }.getOrElse { emptyMap() }
-        phonemeMemory[book.id] = value
+        phonemeMemory[key] = value
         value
     }
 

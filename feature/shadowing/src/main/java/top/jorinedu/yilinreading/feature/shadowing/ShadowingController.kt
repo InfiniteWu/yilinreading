@@ -41,7 +41,8 @@ data class ShadowingUiState(
 /**
  * 跟读面板的状态机：录音 → 静音检测 → 回放/对比 → 评分。
  *
- * 录音格式 Ogg/Opus 16 kHz 单声道（14 秒以内），与网页版一致，Worker 无需改编码分支。
+ * 录音：AudioRecord 16 kHz 单声道 PCM，停止时做峰值归一化，输出 WAV/RAW；
+ * 总录音时长上限 60 秒（与网页端/评分口径一致）。
  */
 class ShadowingController(
     private val context: Context,
@@ -60,6 +61,9 @@ class ShadowingController(
     private var amplitudeJob: Job? = null
     private var playJob: Job? = null
     private var scoreJob: Job? = null
+
+    /** 每次开始/取消录音递增，用于丢弃已被新会话取代的异步收尾结果。 */
+    private var recordingGeneration = 0
 
     fun open(lineText: String, originalUri: Uri, key: String, phonemes: List<String> = emptyList()) {
         stopEverything()
@@ -118,7 +122,7 @@ class ShadowingController(
                 _state.update {
                     it.copy(
                         scoring = false,
-                        error = "评分需要登录：登录功能在下一版接入；现在可以先练习录音与回放",
+                        error = "评分需要登录：请先登录后再使用 AI 智能分析",
                     )
                 }
                 return@launch
@@ -144,6 +148,7 @@ class ShadowingController(
 
     private fun startRecording() {
         val key = recordKey ?: return
+        recordingGeneration += 1
         playJob?.cancel()
         player.stop()
         val file = recordFileFor(key)
@@ -171,27 +176,33 @@ class ShadowingController(
     private fun stopRecording() {
         amplitudeJob?.cancel()
         amplitudeJob = null
-        val metrics = recorder.stop()
         _state.update { it.copy(isRecording = false, amplitude = 0f, playing = ShadowingPlayback.None) }
-        if (metrics == null) {
-            _state.update { it.copy(error = "录音失败，请重试") }
-            return
-        }
-        val key = recordKey ?: return
-        val file = recordFileFor(key)
-        if (!metrics.hasVoice) {
-            file.delete()
-            _state.update {
-                it.copy(
-                    hasRecording = false,
-                    silent = true,
-                    error = "没有检测到有效人声（需要读满 0.35 秒），请重新录音",
-                )
+        val key = recordKey
+        val generation = recordingGeneration
+        // 停止收尾包含等待采集协程退出与 IO 后处理，放到协程里执行，避免阻塞主线程。
+        scope.launch {
+            val metrics = recorder.stop()
+            if (generation != recordingGeneration) return@launch
+            if (metrics == null) {
+                _state.update { it.copy(error = "录音失败，请重试") }
+                return@launch
             }
-            return
+            if (key == null) return@launch
+            val file = recordFileFor(key)
+            if (!metrics.hasVoice) {
+                file.delete()
+                _state.update {
+                    it.copy(
+                        hasRecording = false,
+                        silent = true,
+                        error = "没有检测到有效人声（需要读满 0.35 秒），请重新录音",
+                    )
+                }
+                return@launch
+            }
+            recordFile = file.takeIf { it.exists() }
+            _state.update { it.copy(hasRecording = recordFile != null, silent = false, error = null) }
         }
-        recordFile = file.takeIf { it.exists() }
-        _state.update { it.copy(hasRecording = recordFile != null, silent = false, error = null) }
     }
 
     private fun play(uri: Uri?, target: ShadowingPlayback) {
@@ -200,7 +211,7 @@ class ShadowingController(
         _state.update { it.copy(playing = target, error = null) }
         playJob = scope.launch {
             try {
-                withTimeoutOrNull(60_000) { player.playAndWait(uri) }
+                withTimeoutOrNull(60_000) { runCatching { player.playAndWait(uri) } }
             } finally {
                 _state.update { it.copy(playing = ShadowingPlayback.None) }
             }
@@ -208,6 +219,7 @@ class ShadowingController(
     }
 
     private fun stopEverything() {
+        recordingGeneration += 1
         amplitudeJob?.cancel()
         amplitudeJob = null
         if (_state.value.isRecording) recorder.cancel()

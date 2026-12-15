@@ -110,7 +110,7 @@ class BookAudioManager(
     suspend fun download(book: Book): Boolean = withContext(dispatchers.io) {
         update(book.id, DownloadState.Checking)
         runCatching {
-            val manifest = fetchManifest(book)
+            val (manifest, manifestFromCache) = fetchManifest(book)
             // 音频格式/体积变化（如转码 m4a -> 复用网页版 mp3）时清掉旧文件，
             // 避免新旧两份音频同时占用空间。marker 不存在时不清理，以保留断点续传进度。
             val marker = markerFile(book.id)
@@ -128,7 +128,7 @@ class BookAudioManager(
             val semaphore = Semaphore(DOWNLOAD_CONCURRENCY)
             manifest.files.map { file ->
                 async {
-                    semaphore.withPermit { ensureFile(book, file) }
+                    semaphore.withPermit { ensureFile(book, file, verifyExisting = !manifestFromCache) }
                     val finished = done.incrementAndGet()
                     val finishedBytes = bytes.addAndGet(file.size)
                     update(
@@ -162,26 +162,44 @@ class BookAudioManager(
         update(bookId, DownloadState.Idle)
     }
 
-    private suspend fun fetchManifest(book: Book): AudioManifest {
-        val file = File(appContext.filesDir, "books/${book.id}/audio-manifest.json")
-        val text = if (file.exists()) {
-            file.readText()
-        } else {
-            val root = book.audioBase.substringBefore("/books/")
-            api.getText("$root/${book.audioManifest}").also {
-                file.parentFile?.mkdirs()
-                file.writeText(it)
-            }
+    /** 清单缓存与 contentVersion、audioBytes 绑定：书单更新后自动重新拉取清单。 */
+    private fun manifestFile(book: Book): File = File(
+        appContext.filesDir,
+        "books/${book.id}/audio-manifest-v${book.contentVersion}-${book.audioBytes}.json",
+    )
+
+    /** 返回（清单, 是否来自本地缓存）。 */
+    private suspend fun fetchManifest(book: Book): Pair<AudioManifest, Boolean> {
+        val file = manifestFile(book)
+        if (file.exists()) {
+            val cached = runCatching {
+                AppJson.decodeFromString<AudioManifest>(file.readText())
+            }.getOrNull()
+            if (cached != null) return cached to true
         }
-        return AppJson.decodeFromString<AudioManifest>(text)
+        val root = book.audioBase.substringBefore("/books/")
+        val text = api.getText("$root/${book.audioManifest}")
+        val manifest = AppJson.decodeFromString<AudioManifest>(text)
+        file.parentFile?.mkdirs()
+        file.writeText(text)
+        return manifest to false
     }
 
     private fun sha256(data: ByteArray): String =
         MessageDigest.getInstance("SHA-256").digest(data).joinToString("") { "%02x".format(it) }
 
-    private suspend fun ensureFile(book: Book, file: top.jorinedu.yilinreading.core.model.AudioFile) {
+    private suspend fun ensureFile(
+        book: Book,
+        file: top.jorinedu.yilinreading.core.model.AudioFile,
+        verifyExisting: Boolean,
+    ) {
         val target = localFile(book.id, file.path)
-        if (target.exists() && target.length() == file.size) return
+        if (target.exists() && target.length() == file.size) {
+            // 平时按大小快速跳过；清单刚从网络刷新时复核一次 SHA-256，防止大小相同但内容损坏/过旧。
+            if (!verifyExisting) return
+            val existing = runCatching { target.readBytes() }.getOrNull()
+            if (existing != null && sha256(existing).equals(file.sha256, ignoreCase = true)) return
+        }
         // 新书复用网页版 mp3：网页版 URL 带 ?v=16k，App 也要带，
         // 否则会命中边缘缓存里的旧（未压缩）对象，导致 sha256/大小校验失败。
         val version = book.audioVersion?.takeIf { it.isNotBlank() }?.let { "?v=$it" } ?: ""

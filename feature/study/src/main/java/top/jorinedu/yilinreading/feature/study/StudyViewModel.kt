@@ -3,6 +3,7 @@ package top.jorinedu.yilinreading.feature.study
 import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -237,26 +238,36 @@ class StudyViewModel(
 
         _state.update { it.copy(sequenceActive = true) }
         sequenceJob = viewModelScope.launch {
-            var index = start.coerceIn(0, part.lines.lastIndex)
-            while (isActive && token == sequenceToken) {
-                _state.update { it.copy(currentLine = index) }
-                audioPlayer.playAndWait(uris[index])
-                if (singleShot || !isActive || token != sequenceToken) break
+            try {
+                var index = start.coerceIn(0, part.lines.lastIndex)
+                while (isActive && token == sequenceToken) {
+                    _state.update { it.copy(currentLine = index) }
+                    try {
+                        audioPlayer.playAndWait(uris[index])
+                    } catch (e: CancellationException) {
+                        throw e
+                    } catch (_: Exception) {
+                        // 单句播放失败（文件损坏/缺失等）：结束本轮连播并复位状态。
+                        break
+                    }
+                    if (singleShot || !isActive || token != sequenceToken) break
 
-                delay(INTER_SENTENCE_GAP_MS)
-                if (!isActive || token != sequenceToken) break
+                    delay(INTER_SENTENCE_GAP_MS)
+                    if (!isActive || token != sequenceToken) break
 
-                when (loopMode) {
-                    2 -> Unit // 单句循环：index 不变
-                    1 -> index = (index + 1) % part.lines.size
-                    else -> {
-                        index += 1
-                        if (index > part.lines.lastIndex) break
+                    when (loopMode) {
+                        2 -> Unit // 单句循环：index 不变
+                        1 -> index = (index + 1) % part.lines.size
+                        else -> {
+                            index += 1
+                            if (index > part.lines.lastIndex) break
+                        }
                     }
                 }
-            }
-            if (token == sequenceToken) {
-                _state.update { it.copy(sequenceActive = false) }
+            } finally {
+                if (token == sequenceToken) {
+                    _state.update { it.copy(sequenceActive = false) }
+                }
             }
         }
     }
@@ -329,9 +340,12 @@ class StudyViewModel(
     }
 
     fun stopWordLoop() {
+        val wasActive = _state.value.wordLoopMode != WordLoopMode.None
         wordJob?.cancel()
         wordJob = null
         _state.update { it.copy(wordLoopMode = WordLoopMode.None, wordPlayIndex = null) }
+        // 停止生词循环时同步停止正在播放的生词音频。
+        if (wasActive) audioPlayer.stop()
     }
 
     fun openShadowing(index: Int) {
