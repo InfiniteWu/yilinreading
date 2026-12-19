@@ -95,15 +95,11 @@ class BookContentRepository(
     private fun versionedFile(book: Book, name: String): File =
         File(bookDir(book.id), "${name}_v${book.contentVersion}.json")
 
-    /** 旧版本 App 的缓存文件没有版本后缀；首次读取时迁移为当前版本文件，离线可直接复用。 */
-    private fun resolveCacheFile(book: Book, name: String): File {
-        val target = versionedFile(book, name)
-        if (!target.exists()) {
-            val legacy = File(bookDir(book.id), "$name.json")
-            if (legacy.exists()) runCatching { legacy.renameTo(target) }
-        }
-        return target
-    }
+    /**
+     * 缓存文件名带内容版本号。旧版本 App 的无后缀文件无法判断对应哪个版本，
+     * 不复用（避免版本升级后把旧内容当成新版本），直接按新版本重新下载。
+     */
+    private fun resolveCacheFile(book: Book, name: String): File = versionedFile(book, name)
 
     suspend fun content(book: Book): Result<BookContent> = withContext(dispatchers.io) {
         val key = versionKey(book)

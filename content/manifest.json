@@ -27,8 +27,8 @@
       "audioManifest": "books/7b/audio-manifest.json",
       "audioBase": "https://reading-audio.jorinedu.top/books/7b/",
       "audioVersion": "16k",
-      "contentVersion": 1,
-      "audioBytes": 1548912,
+      "contentVersion": 2,
+      "audioBytes": 12389287,
       "cover": null
     },
     {
@@ -42,8 +42,8 @@
       "audioManifest": "books/8a/audio-manifest.json",
       "audioBase": "https://reading-audio.jorinedu.top/books/8a/",
       "audioVersion": "16k",
-      "contentVersion": 1,
-      "audioBytes": 2102928,
+      "contentVersion": 2,
+      "audioBytes": 16982744,
       "cover": null
     },
     {
@@ -57,8 +57,8 @@
       "audioManifest": "books/8b/audio-manifest.json",
       "audioBase": "https://reading-audio.jorinedu.top/books/8b/",
       "audioVersion": "16k",
-      "contentVersion": 1,
-      "audioBytes": 2223264,
+      "contentVersion": 2,
+      "audioBytes": 15672540,
       "cover": null
     },
     {
@@ -72,8 +72,8 @@
       "audioManifest": "books/9a/audio-manifest.json",
       "audioBase": "https://reading-audio.jorinedu.top/books/9a/",
       "audioVersion": "16k",
-      "contentVersion": 1,
-      "audioBytes": 2186544,
+      "contentVersion": 2,
+      "audioBytes": 14782731,
       "cover": null
     }
   ]
