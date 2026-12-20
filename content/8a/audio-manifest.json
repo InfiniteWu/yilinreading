@@ -218,11 +218,6 @@
       "sha256": "1c62cc2560f1fce5a5c08cc7c140e589dc230bcb4fcbf3a957a10f20023baf4c"
     },
     {
-      "path": "audio/u1/u1-int-b2/15.mp3",
-      "size": 9222,
-      "sha256": "7bcea2b159291514301a7f6902869edb64a3ad100cd0dc5f61f087f7f57728d6"
-    },
-    {
       "path": "audio/u1/u1-int-c/01.mp3",
       "size": 21174,
       "sha256": "c0cd4129171b23fd9dc8a39114b8ff6daf2b55b50eabd49b1848a9e80b8a1455"
@@ -291,11 +286,6 @@
       "path": "audio/u1/u1-int-d2/05.mp3",
       "size": 13734,
       "sha256": "e82a7bac7b623ed55243b6ec2b6bbb68d4cdab946e0f4a0e3dc6732f07b3422a"
-    },
-    {
-      "path": "audio/u1/u1-int-d2/06.mp3",
-      "size": 8502,
-      "sha256": "2790e81f9ce6f2b814cb637d7757a4f91fe4d8906a37042f04007979845f957d"
     },
     {
       "path": "audio/u1/u1-int-d2/07.mp3",
@@ -543,34 +533,19 @@
       "sha256": "55622e9dfaa9a3b067a4d6121b24d62d94cf3b167bb74fc19419a18c7220413c"
     },
     {
-      "path": "audio/u2/u2-int-a/07.mp3",
-      "size": 12860,
-      "sha256": "b4a063d001603aa2b314605bd0ae7e1ca9c52d890a30af55560cf57a26a92fd3"
-    },
-    {
       "path": "audio/u2/u2-int-a/08.mp3",
-      "size": 6236,
-      "sha256": "d9098b261b61434ac83725ab786610187827ad495bed5d194e375a0532cc8c30"
-    },
-    {
-      "path": "audio/u2/u2-int-a/09.mp3",
-      "size": 10604,
-      "sha256": "c5a93bd0ef3bb52240d1625ffd9276c84427abf57ea3d28e5ccb44159e71f47d"
+      "size": 18236,
+      "sha256": "fe535be06a86ab530f70f19ab8e0fbc4fd4ca5724f518f8c6a3792174c0f6646"
     },
     {
       "path": "audio/u2/u2-int-a/10.mp3",
-      "size": 9020,
-      "sha256": "b6745fea6bfb4e62a0bb9f6fd1818fac426a83ccf1fed6c07226af4e5d3ad357"
-    },
-    {
-      "path": "audio/u2/u2-int-a/11.mp3",
-      "size": 10652,
-      "sha256": "e5b1b9737f19df484545c0c2c4a8caee5c12eb8505bb5b8d3c2dd2383ec9ba81"
+      "size": 18908,
+      "sha256": "264527aa9099f2164a09cf0cbebe7f7968f9aab13113ee83c1858d98a623e65b"
     },
     {
       "path": "audio/u2/u2-int-a/12.mp3",
-      "size": 6524,
-      "sha256": "36984f9d326cc4204df85b585f0e7a9545f44888edff5dc8e7d2387eb0e25421"
+      "size": 15452,
+      "sha256": "bc3168bb12a8a240924816ac8af4dbbb5dd9f121b97b35a1b6ab20593faa8667"
     },
     {
       "path": "audio/u2/u2-int-b1/01.mp3",
@@ -984,21 +959,16 @@
     },
     {
       "path": "audio/u2/u2-welcome-b/08.mp3",
-      "size": 13820,
-      "sha256": "9eaa5649a3afc00a2da88719cc1128cf1d8e405a1597857197c6754e42775370"
+      "size": 17372,
+      "sha256": "bd64c2523f91df85cf03e351399fd4f67b4bdbaace9fa68117bbff127f8854e4"
     },
     {
       "path": "audio/u2/u2-welcome-b/09.mp3",
-      "size": 5132,
-      "sha256": "dd62e11825d1c1a1db7f9c8a0aca554588596dc969e01dcdc961568101b73b04"
-    },
-    {
-      "path": "audio/u2/u2-welcome-b/10.mp3",
       "size": 8588,
       "sha256": "4138e9e64524e8f90757707627d93f988e04adb33e21fb4ac60cc20df209b9bf"
     },
     {
-      "path": "audio/u2/u2-welcome-b/11.mp3",
+      "path": "audio/u2/u2-welcome-b/10.mp3",
       "size": 4652,
       "sha256": "af0373d8c40d9710669792939a5928f5276b0686af99851b37240aba9b504bf9"
     },
@@ -1253,14 +1223,9 @@
       "sha256": "768f5dbb5be36cd09b46f4dd07db261d4dfa5182706891619cf26dd9ca275db0"
     },
     {
-      "path": "audio/u3/u3-int-c/07.mp3",
-      "size": 10940,
-      "sha256": "14d54d677305ec9ef0d678e0a462c822abe0d085e5fe4f7926337ce51a7ec0dd"
-    },
-    {
       "path": "audio/u3/u3-int-c/08.mp3",
-      "size": 10412,
-      "sha256": "00f3047f27d5a6f6c474318007586e6745415a5f4edd411db0990851cd735c5b"
+      "size": 21260,
+      "sha256": "78769d3cafa9b20222499b8e33e50565a7e3eaa6b56ac62d4184038f1f13785f"
     },
     {
       "path": "audio/u3/u3-int-c/09.mp3",
@@ -1328,14 +1293,9 @@
       "sha256": "d636acb9a3d21c83a7923acee432bf4af1028be826aff4e21767a6215c65efbf"
     },
     {
-      "path": "audio/u3/u3-int-d2/08.mp3",
-      "size": 10940,
-      "sha256": "66faaf5c89b0e33c2f6202bf170689b080903f1b9955265f7036700691b53033"
-    },
-    {
       "path": "audio/u3/u3-int-d2/09.mp3",
-      "size": 9500,
-      "sha256": "35217be8664be02974387ed66e72a6baf7b804fbfced51154a8ee04bb0e5e05f"
+      "size": 19820,
+      "sha256": "436e4d353517ed07756571b5cabbe34e81ae92692bdd1bd84c8bb5a72a0553e5"
     },
     {
       "path": "audio/u3/u3-int-d2/10.mp3",
@@ -1348,14 +1308,9 @@
       "sha256": "eba9b546a31e284065ebbffb9046c97548c8b6b7b20ebabe713041f72fe77a92"
     },
     {
-      "path": "audio/u3/u3-reading/01.mp3",
-      "size": 15356,
-      "sha256": "39eea421376b9b88da98b5d80eb539ef2e5320b924fbffb8f2136be7acb5e7de"
-    },
-    {
       "path": "audio/u3/u3-reading/02.mp3",
-      "size": 8204,
-      "sha256": "f758d054526bb202719973af2fb00a1a6cd5a5cbf8d022bc8c98743ad147da19"
+      "size": 23420,
+      "sha256": "5446f18ceca77c7058e36daa311ca10de4f5ca1ba6ad69bab2c2603b9ea88b8d"
     },
     {
       "path": "audio/u3/u3-reading/03.mp3",
@@ -1413,14 +1368,9 @@
       "sha256": "f2bffd53f419be4ce019e050b6e7bed3f77a92cd2065949480db94efe72eeea4"
     },
     {
-      "path": "audio/u3/u3-reading/14.mp3",
-      "size": 8204,
-      "sha256": "8dd5ae7c28d0bdddab2e3a7b2eedf74bff9f2afa1250cc8aea48fbb579da1184"
-    },
-    {
       "path": "audio/u3/u3-reading/15.mp3",
-      "size": 8828,
-      "sha256": "0c50cc041820d9c8d63a59f195b2dddaa36edc6c6130593799d5aef67e532650"
+      "size": 16508,
+      "sha256": "2c4d85f809df0b392e25b3a75661d1a3460dfca26a8d3b7909f9bb7a7f6deabe"
     },
     {
       "path": "audio/u3/u3-reading/16.mp3",
@@ -1443,14 +1393,9 @@
       "sha256": "b25cc941d9120a8713f86797142004c340b3cc41bfd902fa8bc6e53e5c7256b7"
     },
     {
-      "path": "audio/u3/u3-reading/20.mp3",
-      "size": 4556,
-      "sha256": "d9ae081cab955994b47c8c31b4e96f14bc0ba12381fca6ea6eccd6067c1a8329"
-    },
-    {
       "path": "audio/u3/u3-reading/21.mp3",
-      "size": 5324,
-      "sha256": "0d721d7dbb468a9b54a7e238f955fe9eecd7d27893c30b2bbc84811dcab31fe5"
+      "size": 6332,
+      "sha256": "b0d4cb78031a9505f26cf8806feb82006e6a88def6802a80c764cd74cc95e179"
     },
     {
       "path": "audio/u3/u3-welcome-b/01.mp3",

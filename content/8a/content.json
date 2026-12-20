@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "bookId": "8a",
   "sections": [
     {
@@ -587,7 +587,7 @@
               "end": 56.748
             },
             {
-              "en": "They don't lie to you so you can trust them.",
+              "en": "They don't lie to you, so you can trust them.",
               "cn": "不会对你撒谎，所以你可以信任他们。",
               "role": "",
               "audio": "audio/u1/u1-welcome-b/06.mp3",
@@ -619,7 +619,7 @@
               "end": 73.65
             },
             {
-              "en": "I agree, and they can help you become a better person.",
+              "en": "I agree. And they can help you become a better person.",
               "cn": "我同意，而且他们能帮助你成为更好的人。",
               "role": "",
               "audio": "audio/u1/u1-welcome-b/10.mp3",
@@ -656,7 +656,7 @@
               "end": 26.101
             },
             {
-              "en": "Her hair is longer than mine and she usually wears it in a ponytail.",
+              "en": "Her hair is longer than mine, and she usually wears it in a ponytail.",
               "cn": "她的头发比我的长，她通常扎着马尾辫。",
               "role": "",
               "audio": "audio/u1/u1-reading/02.mp3",
@@ -664,7 +664,7 @@
               "end": 32.361
             },
             {
-              "en": "Kind and helpful, Betty is ready to help anyone, anytime.",
+              "en": "Kind and helpful, Betty is ready to help anyone any time.",
               "cn": "贝蒂善良又乐于助人，随时准备帮助任何人。",
               "role": "",
               "audio": "audio/u1/u1-reading/03.mp3",
@@ -672,7 +672,7 @@
               "end": 39.022
             },
             {
-              "en": "She always gives up her seat on the bus to someone in need and she often helps us with our homework.",
+              "en": "She always gives up her seat on the bus to someone in need, and she often helps us with our homework.",
               "cn": "她总是在公交车上把座位让给有需要的人，还经常帮我们做作业。",
               "role": "",
               "audio": "audio/u1/u1-reading/04.mp3",
@@ -728,7 +728,7 @@
               "end": 76.703
             },
             {
-              "en": "He is the tallest boy in our class, almost 1.8 meters tall.",
+              "en": "He is the tallest boy in our class—almost 1.8 metres tall.",
               "cn": "他是我们班最高的男生，差不多1.8米高。",
               "role": "",
               "audio": "audio/u1/u1-reading/11.mp3",
@@ -808,7 +808,7 @@
               "end": 115.905
             },
             {
-              "en": "Sometimes I want to give up on difficult tasks, but he always tells me, \"Keep trying. You can do it.\"",
+              "en": "Sometimes I want to give up on difficult tasks, but he always tells me, “Keep trying. You can do it!”",
               "cn": "有时我想放弃困难的任务，但他总是告诉我：“继续努力，你能做到。”",
               "role": "",
               "audio": "audio/u1/u1-reading/21.mp3",
@@ -877,7 +877,7 @@
               "end": 24.604
             },
             {
-              "en": "It was a sunny day and they were happy.",
+              "en": "It was a sunny day, and they were happy.",
               "cn": "那是个晴天，他们很开心。",
               "role": "",
               "audio": "audio/u1/u1-int-a/05.mp3",
@@ -925,7 +925,7 @@
               "end": 47.167
             },
             {
-              "en": "He thought, the bear will leave me alone if it thinks I'm dead.",
+              "en": "He thought, “The bear will leave me alone if it thinks I'm dead.”",
               "cn": "他想：如果熊以为我死了，就会放过我。",
               "role": "",
               "audio": "audio/u1/u1-int-a/11.mp3",
@@ -949,7 +949,7 @@
               "end": 64.169
             },
             {
-              "en": "It looked like the bear said something to you, he said.",
+              "en": "“It looked like the bear said something to you,” he said.",
               "cn": "他说：“看起来熊对你说了些什么。”",
               "role": "",
               "audio": "audio/u1/u1-int-a/14.mp3",
@@ -957,7 +957,7 @@
               "end": 68.35
             },
             {
-              "en": "Yes, answered the friend on the ground.",
+              "en": "“Yes,” answered the friend on the ground.",
               "cn": "“是的。”地上的朋友回答。",
               "role": "",
               "audio": "audio/u1/u1-int-a/15.mp3",
@@ -965,7 +965,7 @@
               "end": 71.291
             },
             {
-              "en": "It said a true friend should not leave you in times of danger.",
+              "en": "“It said a true friend should not leave you in times of danger.”",
               "cn": "“它说，真正的朋友不应该在危险时离开你。”",
               "role": "",
               "audio": "audio/u1/u1-int-a/16.mp3",
@@ -1213,14 +1213,6 @@
               "audio": "audio/u1/u1-int-b2/14.mp3",
               "start": 86.089,
               "end": 94.71
-            },
-            {
-              "en": "See you next time.",
-              "cn": "下次见。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/15.mp3",
-              "start": 94.73,
-              "end": 95.21
             }
           ]
         },
@@ -1268,7 +1260,7 @@
               "end": 36.166
             },
             {
-              "en": "But if you have lots of friends, you can play team games together, like football or basketball.",
+              "en": "But if you have lots of friends, you can play team games together like football or basketball.",
               "cn": "但如果你有很多朋友，你们可以一起玩团队游戏，比如足球或篮球。",
               "role": "",
               "audio": "audio/u1/u1-int-c/05.mp3",
@@ -1361,14 +1353,6 @@
               "end": 29.548
             },
             {
-              "en": "Eyes.",
-              "cn": "眼睛。",
-              "role": "",
-              "audio": "audio/u1/u1-int-d2/06.mp3",
-              "start": 29.568,
-              "end": 29.688
-            },
-            {
               "en": "They make her look pretty and kind.",
               "cn": "它们让她看起来漂亮又善良。",
               "role": "",
@@ -1385,7 +1369,7 @@
               "end": 36.81
             },
             {
-              "en": "Sometimes I cannot do well in our dance class and she is always kind to give me help.",
+              "en": "Sometimes I cannot do well in our dance class, and she is always kind to give me help.",
               "cn": "有时我在舞蹈课上做不好，她总是好心地帮助我。",
               "role": "",
               "audio": "audio/u1/u1-int-d2/09.mp3",
@@ -1401,7 +1385,7 @@
               "end": 49.254
             },
             {
-              "en": "I often tell her when something worries me and she always tries to help and keeps it secret.",
+              "en": "I often tell her when something worries me, and she always tries to help and keeps it secret.",
               "cn": "每当有事让我烦恼，我经常告诉她，她总是尽力帮忙，并替我保密。",
               "role": "",
               "audio": "audio/u1/u1-int-d2/11.mp3",
@@ -1425,7 +1409,7 @@
               "end": 65.338
             },
             {
-              "en": "Every time I feel down she will cheer me up.",
+              "en": "Every time I feel down, she will cheer me up.",
               "cn": "每次我情绪低落，她都会让我振作起来。",
               "role": "",
               "audio": "audio/u1/u1-int-d2/14.mp3",
@@ -1433,7 +1417,7 @@
               "end": 70.26
             },
             {
-              "en": "I think Joan is great and I hope we will be best friends forever.",
+              "en": "I think Joan is great, and I hope we will be best friends forever!",
               "cn": "我觉得琼很棒，我希望我们永远是最好的朋友。",
               "role": "",
               "audio": "audio/u1/u1-int-d2/15.mp3",
@@ -2005,34 +1989,26 @@
               "end": 51.926
             },
             {
-              "en": "People in the Philippines and Guatemala build this kind of school with young people.",
-              "cn": "菲律宾和危地马拉的人和年轻人一起建造这种学校。",
+              "en": "People in the Philippines and Guatemala build this kind of school with used plastic bottles.",
+              "cn": "菲律宾和危地马拉的人们用废旧塑料瓶建造这种学校。",
               "role": "",
               "audio": "audio/u2/u2-welcome-b/08.mp3",
               "start": 52.866,
-              "end": 58.867
-            },
-            {
-              "en": "They use plastic bottles.",
-              "cn": "他们用塑料瓶。",
-              "role": "",
-              "audio": "audio/u2/u2-welcome-b/09.mp3",
-              "start": 58.987,
               "end": 60.627
             },
             {
               "en": "This is very cheap and good for the environment.",
               "cn": "这很便宜，而且对环境有益。",
               "role": "",
-              "audio": "audio/u2/u2-welcome-b/10.mp3",
+              "audio": "audio/u2/u2-welcome-b/09.mp3",
               "start": 61.387,
               "end": 64.768
             },
             {
-              "en": "That's really cool.",
+              "en": "That's really cool!",
               "cn": "真酷。",
               "role": "",
-              "audio": "audio/u2/u2-welcome-b/11.mp3",
+              "audio": "audio/u2/u2-welcome-b/10.mp3",
               "start": 65.408,
               "end": 66.828
             }
@@ -2106,7 +2082,7 @@
               "end": 54.825
             },
             {
-              "en": "The arts are as important as languages, maths and science at our school.",
+              "en": "The arts are as important as languages, Maths and Science at our school.",
               "cn": "艺术在我们学校和语言、数学、科学一样重要。",
               "role": "",
               "audio": "audio/u2/u2-reading/08.mp3",
@@ -2130,7 +2106,7 @@
               "end": 74.066
             },
             {
-              "en": "Time flies when we are enjoying school.",
+              "en": "Time flies when we are enjoying school!",
               "cn": "享受学校时光，时间过得真快。",
               "role": "",
               "audio": "audio/u2/u2-reading/11.mp3",
@@ -2154,7 +2130,7 @@
               "end": 95.35
             },
             {
-              "en": "Luckily, our school offers different safety programs.",
+              "en": "Luckily, our school offers different safety programmes.",
               "cn": "幸运的是，我们学校提供不同的安全项目。",
               "role": "",
               "audio": "audio/u2/u2-reading/14.mp3",
@@ -2162,7 +2138,7 @@
               "end": 100.028
             },
             {
-              "en": "These programs teach us how to survive in the face of danger.",
+              "en": "These programmes teach us how to survive in the face of danger.",
               "cn": "这些项目教我们在危险面前如何生存。",
               "role": "",
               "audio": "audio/u2/u2-reading/15.mp3",
@@ -2202,7 +2178,7 @@
               "end": 128.111
             },
             {
-              "en": "Every day at school, we clean classrooms, toilets, and other school areas carefully by ourselves.",
+              "en": "Every day at school, we clean classrooms, toilets and other school areas carefully by ourselves.",
               "cn": "每天在学校，我们认真自己打扫教室、厕所和其他学校区域。",
               "role": "",
               "audio": "audio/u2/u2-reading/20.mp3",
@@ -2279,51 +2255,27 @@
               "end": 62.094
             },
             {
-              "en": "So, they spend more time with their classmates and get to know each other better.",
-              "cn": "所以他们和同学相处时间更多，彼此更了解。",
-              "role": "",
-              "audio": "audio/u2/u2-int-a/07.mp3",
-              "start": 62.994,
-              "end": 68.495
-            },
-            {
-              "en": "But we get to know more students.",
-              "cn": "但我们认识了更多学生。",
+              "en": "So, they spend more time with their classmates and get to know each other better, but we get to know more students.",
+              "cn": "所以他们和同学相处时间更多，彼此更了解，但我们认识了更多学生。",
               "role": "",
               "audio": "audio/u2/u2-int-a/08.mp3",
-              "start": 68.995,
+              "start": 62.994,
               "end": 71.196
             },
             {
-              "en": "Students here have students' books for most of their subjects.",
-              "cn": "这里的学生大多数科目都有学生用书。",
-              "role": "",
-              "audio": "audio/u2/u2-int-a/09.mp3",
-              "start": 72.576,
-              "end": 76.957
-            },
-            {
-              "en": "But we only have textbooks for a few subjects.",
-              "cn": "但我们只有少数科目有课本。",
+              "en": "Students here have students' books for most of their subjects, but we only have textbooks for a few subjects.",
+              "cn": "这里的学生大多数科目都有学生用书，但我们只有少数科目有课本。",
               "role": "",
               "audio": "audio/u2/u2-int-a/10.mp3",
-              "start": 77.517,
+              "start": 72.576,
               "end": 81.118
             },
             {
-              "en": "We often need to borrow books from the library or search online.",
-              "cn": "我们经常需要从图书馆借书或在网上搜索。",
-              "role": "",
-              "audio": "audio/u2/u2-int-a/11.mp3",
-              "start": 82.058,
-              "end": 86.459
-            },
-            {
-              "en": "We also need to finish our homework.",
-              "cn": "我们还需要完成作业。",
+              "en": "We often need to borrow books from the library or search online to finish our homework.",
+              "cn": "我们经常需要从图书馆借书或在网上搜索来完成作业。",
               "role": "",
               "audio": "audio/u2/u2-int-a/12.mp3",
-              "start": 86.519,
+              "start": 82.058,
               "end": 88.86
             }
           ]
@@ -2662,7 +2614,7 @@
               "end": 32.091
             },
             {
-              "en": "I'm a member of the tennis club.",
+              "en": "I'm a member of the Tennis Club.",
               "cn": "我是网球社成员。",
               "role": "",
               "audio": "audio/u2/u2-int-c/04.mp3",
@@ -2747,7 +2699,7 @@
               "end": 17.546
             },
             {
-              "en": "I would like to suggest that our school should provide more ping-pong tables.",
+              "en": "First, I would like to suggest that our school should provide more ping-pong tables.",
               "cn": "首先，我想建议学校提供更多乒乓球桌。",
               "role": "",
               "audio": "audio/u2/u2-int-d2/02.mp3",
@@ -2803,7 +2755,7 @@
               "end": 54.798
             },
             {
-              "en": "Yours sincerely, Wang Xinyu.",
+              "en": "Yours sincerely, Wang Xinyue",
               "cn": "谨启，王欣悦。",
               "role": "",
               "audio": "audio/u2/u2-int-d2/09.mp3",
@@ -3492,19 +3444,11 @@
           "duration": 119.664,
           "lines": [
             {
-              "en": "A writer, scientist, inventor, and one of the founding fathers of the United States.",
-              "cn": "作家、科学家、发明家，也是美国开国元勋之一。",
-              "role": "",
-              "audio": "audio/u3/u3-reading/01.mp3",
-              "start": 16.93,
-              "end": 23.69
-            },
-            {
-              "en": "Benjamin Franklin was a man of many talents.",
-              "cn": "本杰明·富兰克林是一位多才多艺的人。",
+              "en": "A writer, scientist, inventor and one of the Founding Fathers of the United States, Benjamin Franklin was a man of many talents.",
+              "cn": "作家、科学家、发明家，也是美国开国元勋之一。本杰明·富兰克林是一位多才多艺的人。",
               "role": "",
               "audio": "audio/u3/u3-reading/02.mp3",
-              "start": 24.55,
+              "start": 16.93,
               "end": 27.73
             },
             {
@@ -3596,19 +3540,11 @@
               "end": 83.217
             },
             {
-              "en": "What's more, Franklin had a great love for science.",
-              "cn": "更重要的是，富兰克林非常热爱科学。",
-              "role": "",
-              "audio": "audio/u3/u3-reading/14.mp3",
-              "start": 84.177,
-              "end": 87.357
-            },
-            {
-              "en": "So his countless inventions came as no surprise.",
-              "cn": "所以他无数的发明并不奇怪。",
+              "en": "What's more, Franklin had a great love for science, so his countless inventions came as no surprise.",
+              "cn": "更重要的是，富兰克林非常热爱科学，所以他无数的发明并不奇怪。",
               "role": "",
               "audio": "audio/u3/u3-reading/15.mp3",
-              "start": 88.017,
+              "start": 84.177,
               "end": 91.518
             },
             {
@@ -3620,7 +3556,7 @@
               "end": 98.76
             },
             {
-              "en": "Franklin did not make money from any of his inventions, but let people use them for free.",
+              "en": "Franklin did not make money from any of his inventions but let people use them for free.",
               "cn": "富兰克林没有从任何发明中赚钱，而是让人们免费使用。",
               "role": "",
               "audio": "audio/u3/u3-reading/17.mp3",
@@ -3644,19 +3580,11 @@
               "end": 116.503
             },
             {
-              "en": "This is the story of Franklin.",
-              "cn": "这就是富兰克林的故事。",
-              "role": "",
-              "audio": "audio/u3/u3-reading/20.mp3",
-              "start": 116.523,
-              "end": 117.883
-            },
-            {
               "en": "This is his greatest gift to the world.",
               "cn": "这是他给世界最好的礼物。",
               "role": "",
               "audio": "audio/u3/u3-reading/21.mp3",
-              "start": 117.923,
+              "start": 117.425,
               "end": 119.664
             }
           ]
@@ -3673,7 +3601,7 @@
           "duration": 88.364,
           "lines": [
             {
-              "en": "Kitty is doing some research on the famous language master, Jiao Yuan Ren.",
+              "en": "Kitty is doing some research on the famous language master, Zhao Yuanren.",
               "cn": "基蒂正在研究著名语言大师赵元任。",
               "role": "",
               "audio": "audio/u3/u3-int-a/01.mp3",
@@ -3697,7 +3625,7 @@
               "end": 18.805
             },
             {
-              "en": "Jiao Yuan Ren could speak over 30 Chinese dialects and some foreign languages. Like English, French and German.",
+              "en": "Zhao Yuanren could speak over 30 Chinese dialects and some foreign languages like English, French and German.",
               "cn": "赵元任能说30多种汉语方言和一些外语，比如英语、法语和德语。",
               "role": "",
               "audio": "audio/u3/u3-int-a/04.mp3",
@@ -3721,7 +3649,7 @@
               "end": 43.172
             },
             {
-              "en": "Jiao thought it was important to spend a lot of time reading, speaking and listening to the language.",
+              "en": "Zhao thought it was important to spend a lot of time reading, speaking and listening to the language.",
               "cn": "赵认为花大量时间读、说、听这种语言很重要。",
               "role": "",
               "audio": "audio/u3/u3-int-a/07.mp3",
@@ -3745,7 +3673,7 @@
               "end": 61.917
             },
             {
-              "en": "Also, Jiao always carried a pen and paper with him, to write down useful sentences.",
+              "en": "Also, Zhao always carried a pen and paper with him to write down useful sentences.",
               "cn": "此外，赵总是随身带着纸笔，写下有用的句子。",
               "role": "",
               "audio": "audio/u3/u3-int-a/10.mp3",
@@ -3753,7 +3681,7 @@
               "end": 69.319
             },
             {
-              "en": "Jiao believed that it was better to focus on learning sentences than single words.",
+              "en": "Zhao believed that it was better to focus on learning sentences than single words.",
               "cn": "赵认为学习句子比学单个单词更好。",
               "role": "",
               "audio": "audio/u3/u3-int-a/11.mp3",
@@ -4112,19 +4040,11 @@
               "end": 41.952
             },
             {
-              "en": "But remember, you don't have to understand every word.",
-              "cn": "但记住，你不必听懂每个词。",
-              "role": "",
-              "audio": "audio/u3/u3-int-c/07.mp3",
-              "start": 42.812,
-              "end": 47.353
-            },
-            {
-              "en": "Try to focus on the main idea of a talk or speech.",
-              "cn": "试着关注谈话或演讲的主旨。",
+              "en": "But remember, you don't have to understand every word: try to focus on the main idea of a talk or speech.",
+              "cn": "但记住，你不必听懂每个词：试着关注谈话或演讲的主旨。",
               "role": "",
               "audio": "audio/u3/u3-int-c/08.mp3",
-              "start": 48.254,
+              "start": 42.812,
               "end": 52.535
             },
             {
@@ -4144,7 +4064,7 @@
               "end": 56.676
             },
             {
-              "en": "What else about reading English aloud every morning?",
+              "en": "How about reading English aloud every morning?",
               "cn": "每天早上朗读英语怎么样？",
               "role": "",
               "audio": "audio/u3/u3-int-c/11.mp3",
@@ -4168,7 +4088,7 @@
               "end": 67.959
             },
             {
-              "en": "Thank you, Millie.",
+              "en": "Thank you, Millie!",
               "cn": "谢谢你，米莉。",
               "role": "",
               "audio": "audio/u3/u3-int-c/14.mp3",
@@ -4237,7 +4157,7 @@
               "end": 47.073
             },
             {
-              "en": "What's more, I practiced speaking English with my classmates at school.",
+              "en": "What's more, I practised speaking English with my classmates at school.",
               "cn": "此外，我在学校和同学练习说英语。",
               "role": "",
               "audio": "audio/u3/u3-int-d2/07.mp3",
@@ -4245,19 +4165,11 @@
               "end": 53.995
             },
             {
-              "en": "Several months later, my English became much better.",
-              "cn": "几个月后，我的英语好多了。",
-              "role": "",
-              "audio": "audio/u3/u3-int-d2/08.mp3",
-              "start": 55.155,
-              "end": 59.696
-            },
-            {
-              "en": "And I was not afraid of speaking English anymore.",
-              "cn": "我不再害怕说英语了。",
+              "en": "Several months later, my English became much better, and I was not afraid of speaking English any more.",
+              "cn": "几个月后，我的英语好多了，也不再害怕说英语了。",
               "role": "",
               "audio": "audio/u3/u3-int-d2/09.mp3",
-              "start": 60.316,
+              "start": 55.155,
               "end": 64.137
             },
             {
@@ -4776,7 +4688,7 @@
           "duration": 61.456,
           "lines": [
             {
-              "en": "Just make it.",
+              "en": "Just make it!",
               "cn": "动手做出来。",
               "role": "",
               "audio": "audio/u4/u4-welcome-b/01.mp3",
@@ -4784,7 +4696,7 @@
               "end": 3.481
             },
             {
-              "en": "Millie and Susie are talking about making paper roses.",
+              "en": "Millie and Suzy are talking about making paper roses.",
               "cn": "米莉和苏西在谈论做纸玫瑰。",
               "role": "",
               "audio": "audio/u4/u4-welcome-b/02.mp3",
@@ -4792,7 +4704,7 @@
               "end": 11.303
             },
             {
-              "en": "What are you going to do, Susie?",
+              "en": "What are you going to do, Suzy?",
               "cn": "苏西，你打算做什么？",
               "role": "",
               "audio": "audio/u4/u4-welcome-b/03.mp3",
@@ -4848,7 +4760,7 @@
               "end": 43.731
             },
             {
-              "en": "You can fold the paper like this and I'll cut out the flower shapes.",
+              "en": "You can fold the paper like this, and I'll cut out the flower shapes.",
               "cn": "你可以这样折纸，我来剪出花朵形状。",
               "role": "",
               "audio": "audio/u4/u4-welcome-b/10.mp3",
@@ -4864,7 +4776,7 @@
               "end": 54.694
             },
             {
-              "en": "Great.",
+              "en": "Great!",
               "cn": "太好了。",
               "role": "",
               "audio": "audio/u4/u4-welcome-b/12.mp3",
@@ -4909,7 +4821,7 @@
               "end": 3.741
             },
             {
-              "en": "Susie's cousin Andrew is crazy about DIY.",
+              "en": "Suzy's cousin Andrew is crazy about DIY.",
               "cn": "苏西的表哥安德鲁对DIY很着迷。",
               "role": "",
               "audio": "audio/u4/u4-reading/03.mp3",
@@ -4917,7 +4829,7 @@
               "end": 10.281
             },
             {
-              "en": "Susie wrote an article about him.",
+              "en": "Suzy wrote an article about him.",
               "cn": "苏西写了一篇关于他的文章。",
               "role": "",
               "audio": "audio/u4/u4-reading/04.mp3",
@@ -4957,7 +4869,7 @@
               "end": 29.864
             },
             {
-              "en": "However, he is not a born handyman.",
+              "en": "However, he is not a born handyman!",
               "cn": "不过，他并不是天生的能工巧匠。",
               "role": "",
               "audio": "audio/u4/u4-reading/09.mp3",
@@ -5013,7 +4925,7 @@
               "end": 70.13
             },
             {
-              "en": "One day, he found my room in a mess with books all over my bed.",
+              "en": "One day, he found my room in a mess, with books all over my bed.",
               "cn": "有一天，他发现我的房间乱糟糟的，书上满是我的床。",
               "role": "",
               "audio": "audio/u4/u4-reading/16.mp3",
@@ -5021,7 +4933,7 @@
               "end": 76.091
             },
             {
-              "en": "You'd better have a shelf for them, he said.",
+              "en": "“You'd better have a shelf for them,” he said.",
               "cn": "他说：“你最好给它们做个书架。”",
               "role": "",
               "audio": "audio/u4/u4-reading/17.mp3",
@@ -5037,7 +4949,7 @@
               "end": 83.211
             },
             {
-              "en": "Now my room looks great and it is easy for me to find my books.",
+              "en": "Now my room looks great, and it is easy for me to find my books!",
               "cn": "现在我的房间看起来很棒，我也很容易找到书。",
               "role": "",
               "audio": "audio/u4/u4-reading/19.mp3",
@@ -5061,7 +4973,7 @@
               "end": 95.753
             },
             {
-              "en": "It looked so cool.",
+              "en": "It looked so cool!",
               "cn": "它看起来很酷。",
               "role": "",
               "audio": "audio/u4/u4-reading/22.mp3",
@@ -5069,7 +4981,7 @@
               "end": 97.814
             },
             {
-              "en": "I was surprised to know that he made it himself.",
+              "en": "I was surprised to know that he made it himself!",
               "cn": "得知那是他自己做的，我很惊讶。",
               "role": "",
               "audio": "audio/u4/u4-reading/23.mp3",
@@ -5077,7 +4989,7 @@
               "end": 101.654
             },
             {
-              "en": "My cousin enjoys DIY and now no DIY job seems impossible to him.",
+              "en": "My cousin enjoys DIY, and now no DIY job seems impossible to him.",
               "cn": "我的表哥享受DIY，现在没有什么DIY工作对他来说是不可能的。",
               "role": "",
               "audio": "audio/u4/u4-reading/24.mp3",
@@ -5106,7 +5018,7 @@
           "duration": 70.184,
           "lines": [
             {
-              "en": "Homemade fun.",
+              "en": "Home-made fun.",
               "cn": "自制乐趣。",
               "role": "",
               "audio": "audio/u4/u4-int-a/01.mp3",
@@ -5122,7 +5034,7 @@
               "end": 12.564
             },
             {
-              "en": "Do you have a tie-dyed t-shirt?",
+              "en": "Do you have a tie-dyed T-shirt?",
               "cn": "你有扎染T恤吗？",
               "role": "",
               "audio": "audio/u4/u4-int-a/03.mp3",
@@ -5130,7 +5042,7 @@
               "end": 22.147
             },
             {
-              "en": "Tie-dyeing is an old art with a history of over 1,500 years and it became most popular in the Tang Dynasty.",
+              "en": "Tie-dyeing is an old art with a history of over 1,500 years, and it became most popular in the Tang Dynasty.",
               "cn": "扎染是一门古老的艺术，有1500多年的历史，在唐代最为流行。",
               "role": "",
               "audio": "audio/u4/u4-int-a/04.mp3",
@@ -5162,7 +5074,7 @@
               "end": 46.075
             },
             {
-              "en": "The tied part stays the same color as before, but the rest has a different color.",
+              "en": "The tied part stays the same colour as before, but the rest has a different colour.",
               "cn": "扎住的部分保持原来的颜色，其余部分则变成不同颜色。",
               "role": "",
               "audio": "audio/u4/u4-int-a/08.mp3",
@@ -5170,7 +5082,7 @@
               "end": 52.318
             },
             {
-              "en": "Today in some parts of Yunnan province, for example, local people still use traditional tie-dyeing methods, to make different products like scarves and bags.",
+              "en": "Today, in some parts of Yunnan Province, for example, local people still use traditional tie-dyeing methods to make different products like scarves and bags.",
               "cn": "例如今天在云南省的一些地方，当地人仍用传统扎染方法制作围巾、包等各种产品。",
               "role": "",
               "audio": "audio/u4/u4-int-a/09.mp3",
@@ -5178,7 +5090,7 @@
               "end": 64.522
             },
             {
-              "en": "Tie-dyeing is not only a form of art, but also a lifestyle.",
+              "en": "Tie-dyeing is not only a form of art but also a lifestyle.",
               "cn": "扎染不仅是一种艺术形式，也是一种生活方式。",
               "role": "",
               "audio": "audio/u4/u4-int-a/10.mp3",
@@ -5529,7 +5441,7 @@
               "end": 29.728
             },
             {
-              "en": "I agree.",
+              "en": "I agree!",
               "cn": "我同意。",
               "role": "",
               "audio": "audio/u4/u4-int-c/07.mp3",
@@ -5606,7 +5518,7 @@
               "end": 7.042
             },
             {
-              "en": "Tuesday, the 2nd of November.",
+              "en": "Tuesday, 2 November",
               "cn": "11月2日，星期二。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/02.mp3",
@@ -5614,7 +5526,7 @@
               "end": 11.483
             },
             {
-              "en": "Cloudy.",
+              "en": "Cloudy",
               "cn": "多云。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/03.mp3",
@@ -5686,7 +5598,7 @@
               "end": 64.755
             },
             {
-              "en": "She loved it.",
+              "en": "She loved it!",
               "cn": "她非常喜欢。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/12.mp3",
@@ -6360,7 +6272,7 @@
               "end": 11.952
             },
             {
-              "en": "We named her Xiwang because it means \"hope\".",
+              "en": "We named her Xiwang because it means “hope”.",
               "cn": "我们给她取名“希望”，因为它意味着“希望”。",
               "role": "",
               "audio": "audio/u5/u5-reading/04.mp3",
@@ -9001,7 +8913,7 @@
               "end": 40.272
             },
             {
-              "en": "This goes on and on, so the ocean is just like the \"heart\" of the earth.",
+              "en": "This goes on and on, so the ocean is just like the “heart” of the earth.",
               "cn": "这个过程不断循环，所以海洋就像地球的“心脏”。",
               "role": "",
               "audio": "audio/u7/u7-reading/09.mp3",
@@ -9049,7 +8961,7 @@
               "end": 72.096
             },
             {
-              "en": "This way, they act like the \"kidneys\" of the earth.",
+              "en": "This way, they act like the “kidneys” of the earth.",
               "cn": "这样，它们就像地球的“肾脏”。",
               "role": "",
               "audio": "audio/u7/u7-reading/15.mp3",
@@ -9081,7 +8993,7 @@
               "end": 91.728
             },
             {
-              "en": "Therefore, people often call forests the \"lungs\" of the earth.",
+              "en": "Therefore, people often call forests the “lungs” of the earth.",
               "cn": "因此，人们常把森林称为地球的“肺”。",
               "role": "",
               "audio": "audio/u7/u7-reading/19.mp3",
@@ -10286,7 +10198,7 @@
               "end": 17.112
             },
             {
-              "en": "Yes, many cars hit each other.",
+              "en": "Yes. Many cars hit each other.",
               "cn": "是的，许多汽车相撞了。",
               "role": "",
               "audio": "audio/u8/u8-welcome-b/05.mp3",
@@ -10294,7 +10206,7 @@
               "end": 20.856
             },
             {
-              "en": "It was one of the largest traffic accidents in the town's history.",
+              "en": "It was one of the largest traffic accidents in the town's history!",
               "cn": "这是该镇历史上最大的交通事故之一。",
               "role": "",
               "audio": "audio/u8/u8-welcome-b/06.mp3",
@@ -10310,7 +10222,7 @@
               "end": 28.248
             },
             {
-              "en": "Yes, twelve people died and over forty were hurt in the accident.",
+              "en": "Yes. Twelve people died, and over 40 were hurt in the accident.",
               "cn": "是的，事故中有12人死亡，40多人受伤。",
               "role": "",
               "audio": "audio/u8/u8-welcome-b/08.mp3",
@@ -10467,7 +10379,7 @@
               "end": 56.784
             },
             {
-              "en": "\"I'm trapped,\" I said to myself.",
+              "en": "“I'm trapped,” I said to myself.",
               "cn": "“我被困住了，”我对自己说。",
               "role": "",
               "audio": "audio/u8/u8-reading/17.mp3",
@@ -10515,7 +10427,7 @@
               "end": 85.704
             },
             {
-              "en": "\"Help! Please help! I'm here!\"",
+              "en": "“Help! Please help! I’m here!”",
               "cn": "“救命！请救救我！我在这里！”",
               "role": "",
               "audio": "audio/u8/u8-reading/23.mp3",
@@ -10656,7 +10568,7 @@
               "end": 58.512
             },
             {
-              "en": "The dangers of bush fires are real.",
+              "en": "“The dangers of bush fires are real.",
               "cn": "丛林大火的危险是真实存在的。",
               "role": "",
               "audio": "audio/u8/u8-int-a/12.mp3",
@@ -10664,7 +10576,7 @@
               "end": 61.44
             },
             {
-              "en": "Everyone nearby should stay at home, said an officer.",
+              "en": "Everyone nearby should stay at home,” said an officer.",
               "cn": "一名官员说，附近的每个人都应该待在家里。",
               "role": "",
               "audio": "audio/u8/u8-int-a/13.mp3",

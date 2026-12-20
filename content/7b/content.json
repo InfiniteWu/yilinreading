@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "bookId": "7b",
   "sections": [
     {
@@ -564,7 +564,7 @@
               "end": 27.503
             },
             {
-              "en": "I live in a townhouse in the west of London.",
+              "en": "I live in a town house in the west of London.",
               "cn": "我住在伦敦西部的一栋联排别墅里。",
               "role": "",
               "audio": "audio/u1/u1-welcome-b/02.mp3",
@@ -689,7 +689,7 @@
               "end": 18.961
             },
             {
-              "en": "My name is Li Mengjian.",
+              "en": "My name is Li Mengtian.",
               "cn": "我叫李梦健。",
               "role": "",
               "audio": "audio/u1/u1-reading/04.mp3",
@@ -705,7 +705,7 @@
               "end": 26.462
             },
             {
-              "en": "Our flat is on the 22nd floor.",
+              "en": "Our flat is on the twenty-second floor.",
               "cn": "我们的公寓在22楼。",
               "role": "",
               "audio": "audio/u1/u1-reading/06.mp3",
@@ -737,7 +737,7 @@
               "end": 47.423
             },
             {
-              "en": "Hello, I'm Neil.",
+              "en": "Hello! I'm Neil.",
               "cn": "你好，我是尼尔。",
               "role": "",
               "audio": "audio/u1/u1-reading/10.mp3",
@@ -990,7 +990,7 @@
               "end": 72.151
             },
             {
-              "en": "Hi, I'm Hulan.",
+              "en": "Hi, I'm Hu Lan.",
               "cn": "你好，我是胡兰。",
               "role": "",
               "audio": "audio/u1/u1-int-b/14.mp3",
@@ -1160,7 +1160,7 @@
           "duration": 66.596,
           "lines": [
             {
-              "en": "My dream home is a house with two floors away from the city centre.",
+              "en": "My dream home is a house with two floors, away from the city centre.",
               "cn": "我的梦想家园是一栋远离市中心的两层房子。",
               "role": "",
               "audio": "audio/u1/u1-int-d2/01.mp3",
@@ -1184,7 +1184,7 @@
               "end": 26.526
             },
             {
-              "en": "On the first floor there is a balcony.",
+              "en": "On the first floor, there is a balcony.",
               "cn": "一楼有一个阳台。",
               "role": "",
               "audio": "audio/u1/u1-int-d2/04.mp3",
@@ -1224,7 +1224,7 @@
               "end": 56.953
             },
             {
-              "en": "Sometimes, I help Mum and Dad with some cleaning.",
+              "en": "Sometimes I help Mum and Dad with some cleaning.",
               "cn": "有时我会帮爸爸妈妈打扫卫生。",
               "role": "",
               "audio": "audio/u1/u1-int-d2/09.mp3",
@@ -3157,7 +3157,7 @@
               "end": 27.16
             },
             {
-              "en": "Next to the Palace Museum is Tiananmen Square.",
+              "en": "Next to the Palace Museum is Tian’anmen Square.",
               "cn": "故宫旁边是天安门广场。",
               "role": "",
               "audio": "audio/u3/u3-reading/06.mp3",
@@ -3237,7 +3237,7 @@
               "end": 77.7
             },
             {
-              "en": "At night, remember to enjoy Beijing Opera at one of the local theatres.",
+              "en": "At night, remember to enjoy Beijing opera at one of the local theatres.",
               "cn": "夜晚记得去当地剧院欣赏京剧。",
               "role": "",
               "audio": "audio/u3/u3-reading/16.mp3",
@@ -3439,7 +3439,7 @@
               "end": 4.34
             },
             {
-              "en": "I recommend the Brighton I-360 Tower.",
+              "en": "I recommend the Brighton i360 tower.",
               "cn": "我推荐布莱顿i360塔。",
               "role": "",
               "audio": "audio/u3/u3-int-c/02.mp3",
@@ -4238,7 +4238,7 @@
           "duration": 103.24,
           "lines": [
             {
-              "en": "Paper cutting, an art full of life.",
+              "en": "Paper-cutting—an art full of life.",
               "cn": "剪纸——一门充满生命力的艺术。",
               "role": "",
               "audio": "audio/u4/u4-reading/01.mp3",
@@ -4262,7 +4262,7 @@
               "end": 11.44
             },
             {
-              "en": "I love paper cutting, she says.",
+              "en": "I love paper-cutting, she says.",
               "cn": "她说：“我爱剪纸。”",
               "role": "",
               "audio": "audio/u4/u4-reading/04.mp3",
@@ -4286,7 +4286,7 @@
               "end": 27
             },
             {
-              "en": "After years of practice, Zhao Yue is now a great master of paper cutting.",
+              "en": "After years of practice, Zhao Yue is now a great master of paper-cutting.",
               "cn": "经过多年练习，赵月现在是一位出色的剪纸大师。",
               "role": "",
               "audio": "audio/u4/u4-reading/07.mp3",
@@ -4310,7 +4310,7 @@
               "end": 47.34
             },
             {
-              "en": "Paper cuts are not just beautiful, we use them to express our wishes.",
+              "en": "Paper-cuts are not just beautiful. We use them to express our wishes.",
               "cn": "剪纸不仅漂亮，我们还用它表达愿望。",
               "role": "",
               "audio": "audio/u4/u4-reading/10.mp3",
@@ -4318,7 +4318,7 @@
               "end": 55.44
             },
             {
-              "en": "At the spring festival, we put them up on windows and doors for good luck, says Zhao Yue.",
+              "en": "At the Spring Festival, we put them up on windows and doors for good luck, says Zhao Yue.",
               "cn": "赵月说：“春节时，我们把它贴在门窗上以求好运。”",
               "role": "",
               "audio": "audio/u4/u4-reading/11.mp3",
@@ -4350,7 +4350,7 @@
               "end": 80.8
             },
             {
-              "en": "This is called Zhu Bao Ping An.",
+              "en": "This is called zhubaoping’an.",
               "cn": "这叫‘竹报平安’。",
               "role": "",
               "audio": "audio/u4/u4-reading/15.mp3",
@@ -4358,7 +4358,7 @@
               "end": 84.94
             },
             {
-              "en": "It means, I wish you a safe and healthy life.",
+              "en": "It means ‘I wish you a safe and healthy life’.",
               "cn": "意思是‘祝你平安健康’。",
               "role": "",
               "audio": "audio/u4/u4-reading/16.mp3",
@@ -4621,7 +4621,7 @@
               "end": 2.27
             },
             {
-              "en": "The Huizhou ink stick is among the best of its kind.",
+              "en": "The Huizhou inkstick is among the best of its kind.",
               "cn": "徽墨是同类中的佼佼者。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/02.mp3",
@@ -4637,7 +4637,7 @@
               "end": 17.63
             },
             {
-              "en": "The Huizhou ink stick has a history of over 1,000 years and was very popular with ancient Chinese writers and painters.",
+              "en": "The Huizhou inkstick has a history of over 1,000 years and was very popular with ancient Chinese writers and painters.",
               "cn": "徽墨有一千多年的历史，深受古代文人画家喜爱。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/04.mp3",
@@ -4645,7 +4645,7 @@
               "end": 30.43
             },
             {
-              "en": "The Huizhou ink stick uses pine wood as its main material.",
+              "en": "The Huizhou inkstick uses pine wood as its main material.",
               "cn": "徽墨以松木为主要原料。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/05.mp3",
@@ -4661,7 +4661,7 @@
               "end": 41.03
             },
             {
-              "en": "Usually, the making of such an ink stick takes over a year.",
+              "en": "Usually the making of such an inkstick takes over a year.",
               "cn": "通常制作这样的墨需要一年多。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/07.mp3",
@@ -4669,7 +4669,7 @@
               "end": 47.61
             },
             {
-              "en": "The Huizhou ink stick is beautiful, and some people say the ink stick itself is a work of art.",
+              "en": "The Huizhou inkstick is beautiful, and some people say the inkstick itself is a work of art.",
               "cn": "徽墨很美，有人说墨本身就是一件艺术品。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/08.mp3",
@@ -4677,7 +4677,7 @@
               "end": 58.37
             },
             {
-              "en": "The Huizhou ink stick is famous for its great quality and design.",
+              "en": "The Huizhou inkstick is famous for its great quality and design.",
               "cn": "徽墨以优良的品质和设计闻名。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/09.mp3",
@@ -4685,7 +4685,7 @@
               "end": 65.33
             },
             {
-              "en": "As a fine example of traditional Chinese folk art, the Huizhou ink stick is an important part of Chinese culture.",
+              "en": "As a fine example of traditional Chinese folk art, the Huizhou inkstick is an important part of Chinese culture.",
               "cn": "作为中国民间艺术的优秀代表，徽墨是中国文化的重要组成部分。",
               "role": "",
               "audio": "audio/u4/u4-int-d2/10.mp3",
@@ -5253,7 +5253,7 @@
               "end": 8.38
             },
             {
-              "en": "Interesting.",
+              "en": "That's interesting!",
               "cn": "真有趣。",
               "role": "",
               "audio": "audio/u5/u5-welcome-b/03.mp3",
@@ -5325,7 +5325,7 @@
               "end": 37.24
             },
             {
-              "en": "I'll have to call you Strong Simon then.",
+              "en": "Ha! I'll have to call you Strong Simon then.",
               "cn": "那我得叫你“大力西蒙”了。",
               "role": "",
               "audio": "audio/u5/u5-welcome-b/12.mp3",
@@ -5580,7 +5580,7 @@
               "end": 12.69
             },
             {
-              "en": "I agree, and I think people can also learn from animals.",
+              "en": "I agree. And I think people can also learn from animals.",
               "cn": "我同意，我认为人们也能向动物学习。",
               "role": "",
               "audio": "audio/u5/u5-int-c/04.mp3",
@@ -5588,7 +5588,7 @@
               "end": 19.59
             },
             {
-              "en": "For example, ants are hardworking and they often work as a team.",
+              "en": "For example, ants are hard-working, and they often work as a team.",
               "cn": "例如，蚂蚁很勤劳，经常团队合作。",
               "role": "",
               "audio": "audio/u5/u5-int-c/05.mp3",
@@ -5649,7 +5649,7 @@
           "duration": 77.39,
           "lines": [
             {
-              "en": "Teddy, my amazing animal friend.",
+              "en": "Teddy: my amazing animal friend.",
               "cn": "泰迪：我神奇的动物朋友。",
               "role": "",
               "audio": "audio/u5/u5-int-d2/01.mp3",
@@ -6283,7 +6283,7 @@
               "end": 23.98
             },
             {
-              "en": "Yes, it rises in the mountains of Qinghai province and runs all the way to the East China Sea.",
+              "en": "Yes, it rises in the mountains of Qinghai Province and runs all the way to the East China Sea.",
               "cn": "是的，它发源于青海省的山脉，一路流向东海。",
               "role": "",
               "audio": "audio/u6/u6-welcome-b/06.mp3",
@@ -6464,7 +6464,7 @@
               "end": 95.89
             },
             {
-              "en": "I wear different colors in different seasons, usually green in summer and golden brown in autumn.",
+              "en": "I wear different colours in different seasons, usually green in summer and golden brown in autumn.",
               "cn": "不同季节我穿上不同的颜色，夏天通常是绿色，秋天是金棕色。",
               "role": "",
               "audio": "audio/u6/u6-reading/21.mp3",
@@ -6743,7 +6743,7 @@
           "duration": 73.09,
           "lines": [
             {
-              "en": "Mount Huangshan is in the south of Anhui province in East China.",
+              "en": "Mount Huangshan is in the south of Anhui Province in East China.",
               "cn": "黄山位于中国东部安徽省南部。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/01.mp3",
@@ -6751,7 +6751,7 @@
               "end": 11.17
             },
             {
-              "en": "It is only about 1,900 meters high, but it is one of the most amazing mountains in China.",
+              "en": "It is only about 1,900 metres high, but it is one of the most amazing mountains in China.",
               "cn": "它只有约1900米高，却是中国最令人惊叹的山之一。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/02.mp3",
@@ -6783,19 +6783,11 @@
               "end": 50.85
             },
             {
-              "en": "You can walk.",
-              "cn": "你可以步行。",
-              "role": "",
-              "audio": "audio/u6/u6-int-d2/06.mp3",
-              "start": 51.41,
-              "end": 52.65
-            },
-            {
               "en": "You can walk up paths and steps to the top or take a cable car.",
               "cn": "你可以沿着小路和台阶走到山顶，也可以乘缆车。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/07.mp3",
-              "start": 52.75,
+              "start": 51.41,
               "end": 57.29
             },
             {
@@ -7463,14 +7455,6 @@
               "audio": "audio/u7/u7-welcome-b/10.mp3",
               "start": 23.9,
               "end": 29.3
-            },
-            {
-              "en": "Thank you.",
-              "cn": "谢谢。",
-              "role": "",
-              "audio": "audio/u7/u7-welcome-b/11.mp3",
-              "start": 30,
-              "end": 30.12
             }
           ]
         },
@@ -7574,19 +7558,11 @@
               "end": 54.7
             },
             {
-              "en": "After lunch, we walked around and saw the village.",
-              "cn": "午饭后，我们四处走走，看了看村庄。",
-              "role": "",
-              "audio": "audio/u7/u7-reading/12.mp3",
-              "start": 55.12,
-              "end": 58.84
-            },
-            {
-              "en": "We saw all kinds of interesting flowers and plants.",
-              "cn": "我们看到了各种有趣的花草。",
+              "en": "After lunch, we walked around and saw all kinds of interesting flowers and plants.",
+              "cn": "午饭后，我们四处走走，看到了各种有趣的花草。",
               "role": "",
               "audio": "audio/u7/u7-reading/13.mp3",
-              "start": 58.86,
+              "start": 55.12,
               "end": 62.76
             },
             {
@@ -7864,7 +7840,7 @@
           "duration": 47.48,
           "lines": [
             {
-              "en": "What should we take with us when we go bird-watching, Mr. Wu?",
+              "en": "What should we take with us when we go birdwatching, Mr Wu?",
               "cn": "吴老师，我们去观鸟时应该带什么？",
               "role": "",
               "audio": "audio/u7/u7-int-c/01.mp3",
@@ -7912,7 +7888,7 @@
               "end": 23.94
             },
             {
-              "en": "People usually go bird-watching for hours.",
+              "en": "People usually go birdwatching for hours.",
               "cn": "人们通常观鸟好几个小时。",
               "role": "",
               "audio": "audio/u7/u7-int-c/07.mp3",
@@ -7960,7 +7936,7 @@
               "end": 40.36
             },
             {
-              "en": "Thanks, Mr. Wu.",
+              "en": "Thanks, Mr Wu.",
               "cn": "谢谢您，吴老师。",
               "role": "",
               "audio": "audio/u7/u7-int-c/13.mp3",
@@ -8745,7 +8721,7 @@
           "duration": 98.34,
           "lines": [
             {
-              "en": "Down the Rabbit Hole One sunny day, Alice and her sister sat by a river.",
+              "en": "Down the rabbit hole One sunny day, Alice and her sister sat by a river.",
               "cn": "爱丽丝和姐姐坐在河边。",
               "role": "",
               "audio": "audio/u8/u8-reading/01.mp3",
@@ -8769,7 +8745,7 @@
               "end": 18.38
             },
             {
-              "en": "Oh dear, I'll be late, said the rabbit.",
+              "en": "Oh dear! I'll be late!\" said the rabbit.",
               "cn": "兔子说：“哦天哪，我要迟到了！”",
               "role": "",
               "audio": "audio/u8/u8-reading/04.mp3",
@@ -8873,7 +8849,7 @@
               "end": 87.68
             },
             {
-              "en": "She could see alone, and she saw a lovely garden on the other side.",
+              "en": "She could see a lovely garden on the other side.",
               "cn": "她看到另一边有个可爱的花园。",
               "role": "",
               "audio": "audio/u8/u8-reading/17.mp3",
@@ -9035,7 +9011,7 @@
               "end": 7.54
             },
             {
-              "en": "I really like Quafu running after the sun.",
+              "en": "I really like Kuafu Running after the Sun.",
               "cn": "我很喜欢夸父追日。",
               "role": "",
               "audio": "audio/u8/u8-int-c/02.mp3",
@@ -9051,7 +9027,7 @@
               "end": 14.82
             },
             {
-              "en": "Quafu wants to catch the sun.",
+              "en": "Kuafu wants to catch the sun.",
               "cn": "夸父想抓住太阳。",
               "role": "",
               "audio": "audio/u8/u8-int-c/04.mp3",
@@ -9115,12 +9091,12 @@
               "end": 47.02
             },
             {
-              "en": "Yes, that story teaches us a good lesson for life.",
-              "cn": "是的，那个故事给我们的人生启示。",
+              "en": "Yes, that story teaches us a good lesson for life. Never give up on our goals.",
+              "cn": "是的，那个故事给我们的人生启示：永远不要放弃我们的目标。",
               "role": "",
               "audio": "audio/u8/u8-int-c/12.mp3",
               "start": 47.66,
-              "end": 52.38
+              "end": 55.02
             }
           ]
         },
@@ -9152,7 +9128,7 @@
               "end": 9.34
             },
             {
-              "en": "A note on the bottle said, Drink me.",
+              "en": "A note on the bottle said, DRINK ME.",
               "cn": "瓶子上写着：“喝我。”",
               "role": "",
               "audio": "audio/u8/u8-int-d2/03.mp3",
@@ -9256,7 +9232,7 @@
               "end": 69.74
             },
             {
-              "en": "A note on the box said, Eat me.",
+              "en": "A note on the box said, EAT ME.",
               "cn": "盒子上写着：“吃我。”",
               "role": "",
               "audio": "audio/u8/u8-int-d2/16.mp3",

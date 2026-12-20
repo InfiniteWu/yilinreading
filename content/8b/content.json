@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "bookId": "8b",
   "sections": [
     {
@@ -571,7 +571,7 @@
               "end": 40.368
             },
             {
-              "en": "When I was young, there were only a few buses and they were always crowded.",
+              "en": "When I was young, there were only a few buses, and they were always crowded.",
               "cn": "我小的时候，公交车很少，而且总是很拥挤。",
               "role": "",
               "audio": "audio/u1/u1-welcome-b/04.mp3",
@@ -624,7 +624,7 @@
               "end": 33.465
             },
             {
-              "en": "A pioneer in China's reform and opening up, Shenzhen has attracted people from across the world.",
+              "en": "A pioneer in China's reform and opening-up, Shenzhen has attracted people from across the world.",
               "cn": "作为中国改革开放的先锋，深圳吸引了来自世界各地的人们。",
               "role": "",
               "audio": "audio/u1/u1-reading/02.mp3",
@@ -640,7 +640,7 @@
               "end": 45.366
             },
             {
-              "en": "It has risen to become an important center for technology industries in the world and is home to many tech giants.",
+              "en": "It has risen to become an important centre for technology industries in the world and is home to many tech giants.",
               "cn": "它已崛起为世界重要的科技产业中心，也是许多科技巨头的所在地。",
               "role": "",
               "audio": "audio/u1/u1-reading/04.mp3",
@@ -648,7 +648,7 @@
               "end": 53.827
             },
             {
-              "en": "Today, it is leading the move from made in China to created in China.",
+              "en": "Today, it is leading the move from “Made in China” to “Created in China”.",
               "cn": "如今，它正引领着从“中国制造”走向“中国创造”。",
               "role": "",
               "audio": "audio/u1/u1-reading/05.mp3",
@@ -688,7 +688,7 @@
               "end": 94.413
             },
             {
-              "en": "The city has over 1,000 parks and more than 3,000 kilometers of greenways.",
+              "en": "The city has over 1,000 parks and more than 3,000 kilometres of greenways.",
               "cn": "这座城市有1000多个公园和3000多公里的绿道。",
               "role": "",
               "audio": "audio/u1/u1-reading/10.mp3",
@@ -789,7 +789,7 @@
               "end": 32.847
             },
             {
-              "en": "Life in Starlight Village is very comfortable and people are happy to live here.",
+              "en": "Life in Starlight Village is very comfortable, and people are happy to live here.",
               "cn": "星光村的生活非常舒适，人们在这里生活得很开心。",
               "role": "",
               "audio": "audio/u1/u1-int-a/05.mp3",
@@ -813,7 +813,7 @@
               "end": 50.811
             },
             {
-              "en": "Li Ling, a local villager, said, Thanks to the government's support, the roads in the village have improved a lot in recent years.",
+              "en": "Li Ling, a local villager, said, “Thanks to the government's support, the roads in the village have improved a lot in recent years.",
               "cn": "当地村民李玲说：“多亏了政府的支持，近年来村里的道路改善了很多。”",
               "role": "",
               "audio": "audio/u1/u1-int-a/08.mp3",
@@ -829,7 +829,7 @@
               "end": 64.515
             },
             {
-              "en": "Most families have built beautiful houses and we feel hopeful about the future.",
+              "en": "Most families have built beautiful houses, and we feel hopeful about the future.”",
               "cn": "大多数家庭都建起了漂亮的房子，我们对未来充满希望。",
               "role": "",
               "audio": "audio/u1/u1-int-a/10.mp3",
@@ -1172,7 +1172,7 @@
               "end": 21.284
             },
             {
-              "en": "That's great.",
+              "en": "That's great!",
               "cn": "太好了。",
               "role": "",
               "audio": "audio/u1/u1-int-c/02.mp3",
@@ -1212,7 +1212,7 @@
               "end": 40.427
             },
             {
-              "en": "So, how did it become a sports park?",
+              "en": "So when did it become a sports park?",
               "cn": "那它是怎么变成体育公园的？",
               "role": "",
               "audio": "audio/u1/u1-int-c/07.mp3",
@@ -1946,7 +1946,7 @@
               "end": 3.921
             },
             {
-              "en": "Yes. Kanas Lake looks beautiful.",
+              "en": "Yes. Kanas Lake looks beautiful!",
               "cn": "是的。喀纳斯湖看起来很美。",
               "role": "",
               "audio": "audio/u2/u2-welcome-b/02.mp3",
@@ -1962,7 +1962,7 @@
               "end": 14.683
             },
             {
-              "en": "It's really amazing.",
+              "en": "It's really amazing!",
               "cn": "真是太神奇了。",
               "role": "",
               "audio": "audio/u2/u2-welcome-b/04.mp3",
@@ -1978,7 +1978,7 @@
               "end": 18.284
             },
             {
-              "en": "With all the trees around, the lake looks like a painting.",
+              "en": "With all the trees around, the lake looks like a painting!",
               "cn": "周围都是树，湖看起来像一幅画。",
               "role": "",
               "audio": "audio/u2/u2-welcome-b/06.mp3",
@@ -2018,7 +2018,7 @@
               "end": 39.989
             },
             {
-              "en": "It's so exciting.",
+              "en": "It's so exciting!",
               "cn": "太刺激了！",
               "role": "",
               "audio": "audio/u2/u2-welcome-b/11.mp3",
@@ -2063,7 +2063,7 @@
               "end": 16.982
             },
             {
-              "en": "Around the old city center of Nanjing, there is a wall with a history of over 600 years.",
+              "en": "Around the old city centre of Nanjing, there is a wall with a history of over 600 years.",
               "cn": "在南京老城中心周围，有一座有600多年历史的城墙。",
               "role": "",
               "audio": "audio/u2/u2-reading/03.mp3",
@@ -2071,7 +2071,7 @@
               "end": 25.324
             },
             {
-              "en": "It is the best protected and longest city wall in the world.",
+              "en": "It is the best-protected and longest city wall in the world.",
               "cn": "它是世界上保存最完好、最长的城墙。",
               "role": "",
               "audio": "audio/u2/u2-reading/04.mp3",
@@ -2095,7 +2095,7 @@
               "end": 42.606
             },
             {
-              "en": "Nanjing is a famous center of knowledge and learning.",
+              "en": "Nanjing is a famous centre of knowledge and learning.",
               "cn": "南京是著名的知识与学习中心。",
               "role": "",
               "audio": "audio/u2/u2-reading/07.mp3",
@@ -2143,7 +2143,7 @@
               "end": 76.771
             },
             {
-              "en": "It is one of the birthplaces of Chinese culture and used to be the seat of power of 13 dynasties.",
+              "en": "It is one of the birthplaces of Chinese culture and used to be the seat of power of thirteen dynasties.",
               "cn": "它是中华文化的发源地之一，曾是十三个朝代的都城。",
               "role": "",
               "audio": "audio/u2/u2-reading/13.mp3",
@@ -2587,7 +2587,7 @@
               "end": 21.805
             },
             {
-              "en": "Yes. As the saying goes, \"East or west, Guilin's landscape is the best.\"",
+              "en": "Yes. As the saying goes, “East or west, Guilin's landscape is the best.”",
               "cn": "是的。俗话说，\"桂林山水甲天下。\"",
               "role": "",
               "audio": "audio/u2/u2-int-c/08.mp3",
@@ -2688,7 +2688,7 @@
               "end": 25.264
             },
             {
-              "en": "The buildings there have light grey roofs and white walls, so the gardens look like Chinese landscape paintings.",
+              "en": "The buildings there have light grey roofs and white walls so the gardens look like Chinese landscape paintings.",
               "cn": "那里的建筑有浅灰色屋顶和白墙，所以园林看起来像中国山水画。",
               "role": "",
               "audio": "audio/u2/u2-int-d2/04.mp3",
@@ -2728,7 +2728,7 @@
               "end": 57.629
             },
             {
-              "en": "The Classical Gardens of Suzhou are a model for other gardens all over China.",
+              "en": "The classical gardens of Suzhou are a model for other gardens all over China.",
               "cn": "苏州古典园林是中国其他园林的典范。",
               "role": "",
               "audio": "audio/u2/u2-int-d2/09.mp3",
@@ -3342,7 +3342,7 @@
           "duration": 43.756,
           "lines": [
             {
-              "en": "I visited the Pyramids of Giza yesterday.",
+              "en": "I visited the Pyramids of Giza yesterday!",
               "cn": "我昨天参观了吉萨金字塔。",
               "role": "",
               "audio": "audio/u3/u3-welcome-b/01.mp3",
@@ -3366,7 +3366,7 @@
               "end": 6.922
             },
             {
-              "en": "Online, of course.",
+              "en": "Online, of course!",
               "cn": "当然是在线上。",
               "role": "",
               "audio": "audio/u3/u3-welcome-b/04.mp3",
@@ -3398,7 +3398,7 @@
               "end": 22.948
             },
             {
-              "en": "Hmm.",
+              "en": "Hmm …",
               "cn": "嗯。",
               "role": "",
               "audio": "audio/u3/u3-welcome-b/08.mp3",
@@ -3459,7 +3459,7 @@
           "duration": 115.17,
           "lines": [
             {
-              "en": "Liverpool is an amazing city on the northwest coast of England.",
+              "en": "Liverpool is an amazing city on the north-west coast of England.",
               "cn": "利物浦是英格兰西北海岸一座令人惊叹的城市。",
               "role": "",
               "audio": "audio/u3/u3-reading/01.mp3",
@@ -3475,7 +3475,7 @@
               "end": 13.741
             },
             {
-              "en": "As the birthplace of the famous pop band The Beatles, the city has always had a special place in British music history.",
+              "en": "As the birthplace of the famous pop band, the Beatles, the city has always had a special place in British music history.",
               "cn": "作为著名流行乐队披头士的发源地，这座城市在英国音乐史上始终占有特殊地位。",
               "role": "",
               "audio": "audio/u3/u3-reading/03.mp3",
@@ -3499,7 +3499,7 @@
               "end": 30.243
             },
             {
-              "en": "A trip to Anfield Stadium will be a visit to remember whether you are a football fan or not.",
+              "en": "A trip to Anfield Stadium will be a visit to remember, whether you are a football fan or not.",
               "cn": "无论你是不是足球迷，安菲尔德球场之旅都会令人难忘。",
               "role": "",
               "audio": "audio/u3/u3-reading/06.mp3",
@@ -3531,7 +3531,7 @@
               "end": 51.944
             },
             {
-              "en": "So make some time to visit a few of them, and take in a slice of Liverpool's culture.",
+              "en": "So make some time to visit a few of them and take in a slice of Liverpool's culture.",
               "cn": "所以抽出时间去参观几处，感受利物浦的文化吧。",
               "role": "",
               "audio": "audio/u3/u3-reading/10.mp3",
@@ -3539,7 +3539,7 @@
               "end": 58.525
             },
             {
-              "en": "Home to about 9 million citizens and hundreds of different languages, New York is truly the biggest city in the USA.",
+              "en": "Home to about nine million citizens and hundreds of different languages, New York is truly the biggest city in the USA.",
               "cn": "纽约约有900万市民和数百种不同语言，是美国最大的城市。",
               "role": "",
               "audio": "audio/u3/u3-reading/11.mp3",
@@ -3547,7 +3547,7 @@
               "end": 71.446
             },
             {
-              "en": "From famous buildings and bridges, to museums and theatres, to malls and restaurants, there is no doubt this city has a bit of everything.",
+              "en": "From famous buildings and bridges to museums and theatres to malls and restaurants, there is no doubt this city has a bit of everything.",
               "cn": "从著名建筑和桥梁到博物馆、剧院，再到商场和餐馆，这座城市无疑应有尽有。",
               "role": "",
               "audio": "audio/u3/u3-reading/12.mp3",
@@ -3579,7 +3579,7 @@
               "end": 93.92
             },
             {
-              "en": "It is fun counting down to midnight and watching a huge glass ball drop from the sky.",
+              "en": "It is fun counting down to midnight and watching a huge glass ball drop from the sky!",
               "cn": "倒数到午夜、观看巨大的玻璃球从天而降很有趣。",
               "role": "",
               "audio": "audio/u3/u3-reading/16.mp3",
@@ -3632,7 +3632,7 @@
               "end": 7.901
             },
             {
-              "en": "It shares the treasures of the Mogao Caves with people around the world through the Internet.",
+              "en": "It shares the treasures of the Mogao Caves with people around the world through the internet.",
               "cn": "它通过互联网与世界各地的人们分享莫高窟的宝藏。",
               "role": "",
               "audio": "audio/u3/u3-int-a/02.mp3",
@@ -3664,7 +3664,7 @@
               "end": 37.246
             },
             {
-              "en": "It provides lots of information about some caves, including high-quality 3D images and video tours.",
+              "en": "It provides lots of information about some caves, including high-quality three-D images and video tours.",
               "cn": "它提供大量关于一些洞窟的信息，包括高质量的3D图像和视频游览。",
               "role": "",
               "audio": "audio/u3/u3-int-a/06.mp3",
@@ -3858,19 +3858,11 @@
               "end": 6.743
             },
             {
-              "en": "The city has so much to see.",
-              "cn": "这座城市可看的东西太多了。",
-              "role": "",
-              "audio": "audio/u3/u3-int-c/03.mp3",
-              "start": 7.623,
-              "end": 10.124
-            },
-            {
-              "en": "Streets, squares, museums and so on.",
-              "cn": "街道、广场、博物馆等等。",
+              "en": "The city has so much to see—streets, squares, museums and so on.",
+              "cn": "这座城市可看的东西太多了——街道、广场、博物馆等等。",
               "role": "",
               "audio": "audio/u3/u3-int-c/04.mp3",
-              "start": 11.004,
+              "start": 7.623,
               "end": 16.106
             },
             {
@@ -3890,19 +3882,11 @@
               "end": 23.029
             },
             {
-              "en": "That's true.",
-              "cn": "确实。",
-              "role": "",
-              "audio": "audio/u3/u3-int-c/07.mp3",
-              "start": 24.109,
-              "end": 24.929
-            },
-            {
-              "en": "But it isn't the same if you aren't at the place in person.",
-              "cn": "但如果你不是亲自在那个地方，感觉是不一样的。",
+              "en": "That's true, but it isn't the same if you aren't at the place in person.",
+              "cn": "确实，但如果你不是亲自在那个地方，感觉是不一样的。",
               "role": "",
               "audio": "audio/u3/u3-int-c/08.mp3",
-              "start": 25.67,
+              "start": 24.109,
               "end": 30.552
             },
             {
@@ -3938,35 +3922,19 @@
               "end": 44.597
             },
             {
-              "en": "You're right.",
-              "cn": "你说得对。",
-              "role": "",
-              "audio": "audio/u3/u3-int-c/13.mp3",
-              "start": 45.737,
-              "end": 46.438
-            },
-            {
-              "en": "But why walk if you can travel and be comfortable in your chair?",
-              "cn": "但如果坐在椅子上就能舒服地旅行，何必走路呢？",
+              "en": "You're right, but why walk if you can travel and be comfortable in your chair?",
+              "cn": "你说得对，但如果坐在椅子上就能舒服地旅行，何必走路呢？",
               "role": "",
               "audio": "audio/u3/u3-int-c/14.mp3",
-              "start": 47.218,
+              "start": 45.737,
               "end": 52.4
             },
             {
-              "en": "I see your point.",
-              "cn": "我明白你的意思。",
-              "role": "",
-              "audio": "audio/u3/u3-int-c/15.mp3",
-              "start": 53.78,
-              "end": 55.101
-            },
-            {
-              "en": "Although I'd still prefer real travel.",
-              "cn": "不过我还是更喜欢真实的旅行。",
+              "en": "I see your point, although I'd still prefer real travel.",
+              "cn": "我明白你的意思，不过我还是更喜欢真实的旅行。",
               "role": "",
               "audio": "audio/u3/u3-int-c/16.mp3",
-              "start": 55.841,
+              "start": 53.78,
               "end": 59.062
             }
           ]
@@ -3983,7 +3951,7 @@
           "duration": 67.526,
           "lines": [
             {
-              "en": "I learnt about the Louvre Museum in my art lesson.",
+              "en": "I learnt about the Louvre Museum in my Art lesson.",
               "cn": "我在美术课上了解到了卢浮宫。",
               "role": "",
               "audio": "audio/u3/u3-int-d2/01.mp3",
@@ -4837,7 +4805,7 @@
               "end": 11.462
             },
             {
-              "en": "I walked for about half a mile, then I lay down on the grass and fell asleep.",
+              "en": "I walked for about half a mile. Then I lay down on the grass and fell asleep.",
               "cn": "我走了大约半英里，然后躺在草地上睡着了。",
               "role": "",
               "audio": "audio/u4/u4-reading/03.mp3",
@@ -4853,7 +4821,7 @@
               "end": 23.424
             },
             {
-              "en": "My arms, legs and hair were tied to the ground.",
+              "en": "My arms, legs and hair were tied to the ground!",
               "cn": "我的胳膊、腿和头发都被绑在地上。",
               "role": "",
               "audio": "audio/u4/u4-reading/05.mp3",
@@ -4885,7 +4853,7 @@
               "end": 40.007
             },
             {
-              "en": "He was just the same size as my middle finger.",
+              "en": "He was just the same size as my middle finger!",
               "cn": "他只有我的中指那么高。",
               "role": "",
               "audio": "audio/u4/u4-reading/09.mp3",
@@ -4917,7 +4885,7 @@
               "end": 52.11
             },
             {
-              "en": "There were around forty of them.",
+              "en": "There were around 40 of them.",
               "cn": "他们大约有四十个。",
               "role": "",
               "audio": "audio/u4/u4-reading/13.mp3",
@@ -4925,19 +4893,11 @@
               "end": 54.65
             },
             {
-              "en": "I shouted at them.",
-              "cn": "我对他们大喊。",
-              "role": "",
-              "audio": "audio/u4/u4-reading/14.mp3",
-              "start": 54.77,
-              "end": 56.53
-            },
-            {
-              "en": "The loud noise made some of them fall over.",
-              "cn": "巨大的喊声让其中一些人摔倒了。",
+              "en": "I shouted at them—the loud noise made some of them fall over.",
+              "cn": "我对他们大喊——巨大的喊声让其中一些人摔倒了。",
               "role": "",
               "audio": "audio/u4/u4-reading/15.mp3",
-              "start": 57.151,
+              "start": 54.77,
               "end": 59.671
             },
             {
@@ -4965,7 +4925,7 @@
               "end": 75.534
             },
             {
-              "en": "I tried to break free, but only managed to pull one hand out of the ropes.",
+              "en": "I tried to break free but only managed to pull one hand out of the ropes.",
               "cn": "我试图挣脱，但只成功抽出一只手。",
               "role": "",
               "audio": "audio/u4/u4-reading/19.mp3",
@@ -4997,7 +4957,7 @@
               "end": 93.998
             },
             {
-              "en": "I must run away from them, I thought, but I did not know how to get away.",
+              "en": "“I must run away from them,” I thought, but I did not know how to get away.",
               "cn": "我心想，我必须逃离他们，但不知道怎么脱身。",
               "role": "",
               "audio": "audio/u4/u4-reading/23.mp3",
@@ -5276,7 +5236,7 @@
               "end": 14.286
             },
             {
-              "en": "The writer has worked hard to write the book, and they may have difficulty getting the book published, because publishers cannot say for sure if the book will be successful or not.",
+              "en": "The writer has worked hard to write the book. And they may have difficulty getting the book published because publishers cannot say for sure if the book will be successful or not.",
               "cn": "作家辛苦写书，而且可能很难出版，因为出版商无法确定书是否会成功。",
               "role": "",
               "audio": "audio/u4/u4-int-b/03.mp3",
@@ -5308,7 +5268,7 @@
               "end": 40.037
             },
             {
-              "en": "This harms not only the writer, but the book industry as well.",
+              "en": "This harms not only the writer but the book industry as well.",
               "cn": "这不仅伤害作家，也伤害图书行业。",
               "role": "",
               "audio": "audio/u4/u4-int-b/07.mp3",
@@ -6020,7 +5980,7 @@
           "duration": 49.349,
           "lines": [
             {
-              "en": "I'm so excited to start school, Amy.",
+              "en": "I'm so excited to start school, Amy!",
               "cn": "开学了我好激动，艾米。",
               "role": "",
               "audio": "audio/u5/u5-welcome-b/01.mp3",
@@ -6036,7 +5996,7 @@
               "end": 6.561
             },
             {
-              "en": "You're a primary school student now.",
+              "en": "You're a primary school student now!",
               "cn": "你现在是小学生了！",
               "role": "",
               "audio": "audio/u5/u5-welcome-b/03.mp3",
@@ -6084,7 +6044,7 @@
               "end": 25.725
             },
             {
-              "en": "I can't wait to meet my new classmates.",
+              "en": "I can't wait to meet my new classmates!",
               "cn": "我迫不及待想见新同学了！",
               "role": "",
               "audio": "audio/u5/u5-welcome-b/09.mp3",
@@ -6185,7 +6145,7 @@
               "end": 10.622
             },
             {
-              "en": "In the UK, people use the word please all the time to be polite.",
+              "en": "In the UK, people use the word “please” all the time to be polite.",
               "cn": "在英国，人们一直用“please”来表示礼貌。",
               "role": "",
               "audio": "audio/u5/u5-reading/03.mp3",
@@ -6233,7 +6193,7 @@
               "end": 48.188
             },
             {
-              "en": "But when I praise my Chinese friends, instead of saying thank you, they often smile and reply nali, nali.",
+              "en": "But when I praise my Chinese friends, instead of saying “thank you”, they often smile and reply, “Nali, nali.”",
               "cn": "但当我表扬中国朋友时，他们不说“谢谢”，而是微笑着回答“哪里哪里”。",
               "role": "",
               "audio": "audio/u5/u5-reading/09.mp3",
@@ -6265,7 +6225,7 @@
               "end": 72.931
             },
             {
-              "en": "He was telling me to eat more, and kept putting food on my plate.",
+              "en": "He was telling me to eat more and kept putting food on my plate.",
               "cn": "他一直叫我多吃，还不断往我盘子里夹菜。",
               "role": "",
               "audio": "audio/u5/u5-reading/13.mp3",
@@ -6281,7 +6241,7 @@
               "end": 82.673
             },
             {
-              "en": "I ate so much, because I was too polite to refuse.",
+              "en": "I ate so much because I was too polite to refuse!",
               "cn": "我吃了很多，因为太礼貌而不愿拒绝。",
               "role": "",
               "audio": "audio/u5/u5-reading/15.mp3",
@@ -6297,7 +6257,7 @@
               "end": 93.335
             },
             {
-              "en": "They usually ask if everything is okay, or if you want another drink.",
+              "en": "They usually ask if everything is OK or if you want another drink.",
               "cn": "他们通常会问一切是否还好，或者你是否还想再来一杯。",
               "role": "",
               "audio": "audio/u5/u5-reading/17.mp3",
@@ -6313,7 +6273,7 @@
               "end": 103.556
             },
             {
-              "en": "But if you are in another country, my advice is, when in Rome, do as the Romans do.",
+              "en": "But if you are in another country, my advice is: when in Rome, do as the Romans do.",
               "cn": "但如果你在另一个国家，我的建议是：入乡随俗。",
               "role": "",
               "audio": "audio/u5/u5-reading/19.mp3",
@@ -6334,7 +6294,7 @@
           "duration": 35.897,
           "lines": [
             {
-              "en": "On a cold winter day, two students paid a visit to Master Cheng, a well-known teacher in the Song dynasty.",
+              "en": "On a cold winter day, two students paid a visit to Master Cheng, a well-known teacher in the Song Dynasty.",
               "cn": "一个寒冷的冬日，两名学生去拜访宋代著名老师程颐。",
               "role": "",
               "audio": "audio/u5/u5-int-a/01.mp3",
@@ -6685,7 +6645,7 @@
           "duration": 61.5,
           "lines": [
             {
-              "en": "Table manners are important in China, and I am going to share some helpful advice.",
+              "en": "Table manners are important in China and I am going to share some helpful advice.",
               "cn": "餐桌礼仪在中国很重要，我想分享一些有用的建议。",
               "role": "",
               "audio": "audio/u5/u5-int-d2/01.mp3",
@@ -6701,7 +6661,7 @@
               "end": 15.485
             },
             {
-              "en": "Then eat quietly and keep your mouth closed when you are eating.",
+              "en": "Then, eat quietly and keep your mouth closed when you are eating.",
               "cn": "然后安静地吃，吃东西时闭上嘴。",
               "role": "",
               "audio": "audio/u5/u5-int-d2/03.mp3",
@@ -6749,7 +6709,7 @@
               "end": 46.055
             },
             {
-              "en": "When you are about to leave, don't forget to say thank you.",
+              "en": "When you are about to leave, don't forget to say “thank you”.",
               "cn": "离开时，别忘了说谢谢。",
               "role": "",
               "audio": "audio/u5/u5-int-d2/09.mp3",
@@ -7317,7 +7277,7 @@
               "end": 20.842
             },
             {
-              "en": "It's fantastic to work as a volunteer, he says.",
+              "en": "“It's fantastic to work as a volunteer!” he says.",
               "cn": "他说：“做志愿者太棒了！”",
               "role": "",
               "audio": "audio/u6/u6-reading/03.mp3",
@@ -7357,7 +7317,7 @@
               "end": 51.386
             },
             {
-              "en": "They received the necessary training, so that they could provide help and protection for these amazing athletes.",
+              "en": "They received the necessary training so that they could provide help and protection for these amazing athletes.",
               "cn": "他们接受了必要的培训，以便为这些了不起的运动员提供帮助和保护。",
               "role": "",
               "audio": "audio/u6/u6-reading/08.mp3",
@@ -7373,7 +7333,7 @@
               "end": 63.267
             },
             {
-              "en": "His main job was to help athletes in wheelchairs get on and off the bus and remind them to put their seatbelts on.",
+              "en": "His main job was to help athletes in wheelchairs get on and off the bus and remind them to put their seat belts on.",
               "cn": "他的主要工作是帮助坐轮椅的运动员上下车，并提醒他们系好安全带。",
               "role": "",
               "audio": "audio/u6/u6-reading/10.mp3",
@@ -7381,7 +7341,7 @@
               "end": 71.288
             },
             {
-              "en": "I saw the athletes every day.",
+              "en": "“I saw the athletes every day.",
               "cn": "我每天都能看到运动员。",
               "role": "",
               "audio": "audio/u6/u6-reading/11.mp3",
@@ -7389,7 +7349,7 @@
               "end": 74.248
             },
             {
-              "en": "It seemed to them that the most important thing was not to win a medal, gold or silver, but to take part in the competition.",
+              "en": "It seemed to them that the most important thing was not to win a medal, gold or silver, but to take part in the competition.”",
               "cn": "在他们看来，最重要的不是赢得金牌或银牌，而是参与比赛。",
               "role": "",
               "audio": "audio/u6/u6-reading/12.mp3",
@@ -7421,7 +7381,7 @@
               "end": 106.252
             },
             {
-              "en": "It's great for me to do something for them.",
+              "en": "“It's great for me to do something for them.",
               "cn": "能为他们做点事，我真的很高兴。",
               "role": "",
               "audio": "audio/u6/u6-reading/16.mp3",
@@ -7429,7 +7389,7 @@
               "end": 109.412
             },
             {
-              "en": "Their courage to achieve their goals, their love for life and their spirit of never giving up have greatly influenced me,\" says Liu Ming.",
+              "en": "Their courage to achieve their goals, their love for life and their spirit of never giving up have greatly influenced me,” says Liu Ming.",
               "cn": "他们实现目标的勇气、对生活的热爱和永不放弃的精神深深影响了我，”刘明说。",
               "role": "",
               "audio": "audio/u6/u6-reading/17.mp3",
@@ -7450,7 +7410,7 @@
           "duration": 56.91,
           "lines": [
             {
-              "en": "The Chinese government offers many different volunteer programs around the country.",
+              "en": "The Chinese government offers many different volunteer programmes around the country.",
               "cn": "中国政府在全国提供许多不同的志愿者项目。",
               "role": "",
               "audio": "audio/u6/u6-int-a/01.mp3",
@@ -7458,7 +7418,7 @@
               "end": 5.281
             },
             {
-              "en": "The Go West program is one of them.",
+              "en": "The “Go West” Programme is one of them.",
               "cn": "“西部计划”就是其中之一。",
               "role": "",
               "audio": "audio/u6/u6-int-a/02.mp3",
@@ -7474,7 +7434,7 @@
               "end": 14.102
             },
             {
-              "en": "This program began in 2003 and has grown in popularity.",
+              "en": "This programme began in 2003 and has grown in popularity.",
               "cn": "这个项目始于2003年，越来越受欢迎。",
               "role": "",
               "audio": "audio/u6/u6-int-a/04.mp3",
@@ -7482,7 +7442,7 @@
               "end": 20.323
             },
             {
-              "en": "Every year, more and more students sign up for this program and volunteer for roles in education, health and other fields.",
+              "en": "Every year, more and more students sign up for this programme and volunteer for roles in education, health and other fields.",
               "cn": "每年，越来越多的学生报名参加这个项目，在教育、卫生等领域担任志愿者。",
               "role": "",
               "audio": "audio/u6/u6-int-a/05.mp3",
@@ -7498,7 +7458,7 @@
               "end": 35.826
             },
             {
-              "en": "Yang Yu, a student from a university in Nanjing, taught chemistry at a high school in a small town in Qinghai province.",
+              "en": "Yang Yu, a student from a university in Nanjing, taught Chemistry at a high school in a small town in Qinghai Province.",
               "cn": "杨宇是南京一所大学的学生，他在青海省一个小镇的高中教化学。",
               "role": "",
               "audio": "audio/u6/u6-int-a/07.mp3",
@@ -7514,7 +7474,7 @@
               "end": 49.408
             },
             {
-              "en": "He said, \"Programmes like this are very meaningful. I've recommended it to lots of other college students.\"",
+              "en": "He said, “Programmes like this are very meaningful. I've recommended it to lots of other college students.”",
               "cn": "他说：“这样的项目非常有意义。我已经把它推荐给了很多其他大学生。”",
               "role": "",
               "audio": "audio/u6/u6-int-a/09.mp3",
@@ -8014,7 +7974,7 @@
               "end": 1.14
             },
             {
-              "en": "Xiaowei, one of our Grade 9 students, needs our help!",
+              "en": "Xiao Wei, one of our Grade 9 students, needs our help!",
               "cn": "小伟，我们九年级的一名学生，需要我们的帮助！",
               "role": "",
               "audio": "audio/u6/u6-int-d2/02.mp3",
@@ -8022,7 +7982,7 @@
               "end": 6.381
             },
             {
-              "en": "Xiaowei is suffering from a serious blood disease and has been absent from school since last month.",
+              "en": "Xiao Wei is suffering from a serious blood disease and has been absent from school since last month.",
               "cn": "小伟患有严重的血液病，自上个月起就没来上学了。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/03.mp3",
@@ -8038,7 +7998,7 @@
               "end": 21.182
             },
             {
-              "en": "Xiaowei's parents are both factory workers.",
+              "en": "Xiao Wei's parents are both factory workers.",
               "cn": "小伟的父母都是工厂工人。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/05.mp3",
@@ -8054,7 +8014,7 @@
               "end": 28.843
             },
             {
-              "en": "Without this operation, Xiaowei's life would be at risk.",
+              "en": "Without this operation, Xiao Wei's life would be at risk.",
               "cn": "如果不做手术，小伟的生命会有危险。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/07.mp3",
@@ -8062,7 +8022,7 @@
               "end": 33.29
             },
             {
-              "en": "Let's come together to support Xiaowei.",
+              "en": "Let's come together to support Xiao Wei.",
               "cn": "让我们团结起来支持小伟。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/08.mp3",
@@ -8078,7 +8038,7 @@
               "end": 46.765
             },
             {
-              "en": "Join us to show Xiaowei that he is not alone.",
+              "en": "Join us to show Xiao Wei that he is not alone.",
               "cn": "加入我们，让小伟知道他并不孤单。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/10.mp3",
@@ -8086,7 +8046,7 @@
               "end": 51.205
             },
             {
-              "en": "If all of us give a helping hand, we can save Xiaowei.",
+              "en": "If all of us give a helping hand, we can save Xiao Wei.",
               "cn": "如果我们都伸出援手，就能救小伟。",
               "role": "",
               "audio": "audio/u6/u6-int-d2/11.mp3",
@@ -8642,7 +8602,7 @@
               "end": 12.3
             },
             {
-              "en": "There are about 6,000 medical volunteers in this organisation.",
+              "en": "There are about 6,000 medical volunteers in this organization.",
               "cn": "这个组织大约有6000名医疗志愿者。",
               "role": "",
               "audio": "audio/u7/u7-welcome-b/05.mp3",
@@ -8719,7 +8679,7 @@
           "duration": 126.32,
           "lines": [
             {
-              "en": "Dr. Ma, please tell us something about eye problems.",
+              "en": "Dr Ma, please tell us something about eye problems.",
               "cn": "马医生，请给我们讲讲眼部问题。",
               "role": "",
               "audio": "audio/u7/u7-reading/01.mp3",
@@ -8727,7 +8687,7 @@
               "end": 4.14
             },
             {
-              "en": "Okay.",
+              "en": "OK.",
               "cn": "好的。",
               "role": "",
               "audio": "audio/u7/u7-reading/02.mp3",
@@ -8735,7 +8695,7 @@
               "end": 5.8
             },
             {
-              "en": "Over 1 billion people around the world are suffering from different kinds of eye problems, and about 90% of these cases can be prevented or cured.",
+              "en": "Over one billion people around the world are suffering from different kinds of eye problems, and about 90 per cent of these cases can be prevented or cured.",
               "cn": "全球超过10亿人患有各种眼部问题，其中约90%的病例可以预防或治愈。",
               "role": "",
               "audio": "audio/u7/u7-reading/03.mp3",
@@ -8759,7 +8719,7 @@
               "end": 25.38
             },
             {
-              "en": "Orbis' Flying Eye Hospital project was started in 1982 with the aim of helping patients in poor areas.",
+              "en": "Orbis's Flying Eye Hospital Project was started in 1982 with the aim of helping patients in poor areas.",
               "cn": "奥比的飞行眼科医院项目始于1982年，目的是帮助贫困地区的患者。",
               "role": "",
               "audio": "audio/u7/u7-reading/06.mp3",
@@ -8863,7 +8823,7 @@
               "end": 88.7
             },
             {
-              "en": "You're doing a really important job.",
+              "en": "You're doing a really important job!",
               "cn": "你正在做一项非常重要的工作。",
               "role": "",
               "audio": "audio/u7/u7-reading/19.mp3",
@@ -8903,7 +8863,7 @@
               "end": 101.56
             },
             {
-              "en": "Modern medicine is developing quickly, and now, most eye problems and diseases can be treated and cured.",
+              "en": "Modern medicine is developing quickly and now most eye problems and diseases can be treated and cured.",
               "cn": "现代医学发展很快，现在大多数眼部问题和疾病都能得到治疗和治愈。",
               "role": "",
               "audio": "audio/u7/u7-reading/24.mp3",
@@ -8935,20 +8895,12 @@
               "end": 122.56
             },
             {
-              "en": "Thank you very much for your time, Dr. Ma.",
+              "en": "Thank you very much for your time, Dr Ma.",
               "cn": "非常感谢你抽出时间，马医生。",
               "role": "",
               "audio": "audio/u7/u7-reading/28.mp3",
               "start": 122.98,
               "end": 125.6
-            },
-            {
-              "en": "Thank you.",
-              "cn": "谢谢。",
-              "role": "",
-              "audio": "audio/u7/u7-reading/29.mp3",
-              "start": 125.74,
-              "end": 126.32
             }
           ]
         },
@@ -9004,7 +8956,7 @@
               "end": 34.1
             },
             {
-              "en": "It provides clean water and food, education, and health care to children.",
+              "en": "It provides clean water and food, education and healthcare to children.",
               "cn": "它为儿童提供清洁的水和食物、教育和医疗保健。",
               "role": "",
               "audio": "audio/u7/u7-int-a/06.mp3",
@@ -9020,7 +8972,7 @@
               "end": 48.92
             },
             {
-              "en": "Besides, it works closely with governments to develop programs to help and protect children.",
+              "en": "Besides, it works closely with governments to develop programmes to help and protect children.",
               "cn": "此外，它与政府密切合作，制定项目帮助和保护儿童。",
               "role": "",
               "audio": "audio/u7/u7-int-a/08.mp3",
@@ -9267,7 +9219,7 @@
               "end": 32.9
             },
             {
-              "en": "It now aims to provide health care and education to children and women in need.",
+              "en": "It now aims to provide healthcare and education to children and women in need.",
               "cn": "现在它旨在为有需要的儿童和妇女提供医疗保健和教育。",
               "role": "",
               "audio": "audio/u7/u7-int-c/08.mp3",
@@ -9291,7 +9243,7 @@
               "end": 47.84
             },
             {
-              "en": "Yes, it has many special programs to support children and women at home and abroad.",
+              "en": "Yes. It has many special programmes to support children and women at home and abroad.",
               "cn": "是的，它有许多特别项目支持国内外儿童和妇女。",
               "role": "",
               "audio": "audio/u7/u7-int-c/11.mp3",
@@ -9344,19 +9296,11 @@
               "end": 8.57
             },
             {
-              "en": "Her family was very poor and had many children.",
-              "cn": "她家很穷，孩子也多。",
-              "role": "",
-              "audio": "audio/u7/u7-int-d2/03.mp3",
-              "start": 9.17,
-              "end": 12.03
-            },
-            {
-              "en": "So Alina did not go to school and she could not read or write.",
-              "cn": "所以阿丽娜没去上学，也不会读写。",
+              "en": "Her family was very poor and had many children, so Alina did not go to school, and she could not read or write.",
+              "cn": "她家很穷，孩子也多，所以阿丽娜没去上学，也不会读写。",
               "role": "",
               "audio": "audio/u7/u7-int-d2/04.mp3",
-              "start": 12.69,
+              "start": 9.17,
               "end": 16.85
             },
             {
@@ -9424,7 +9368,7 @@
               "end": 51.99
             },
             {
-              "en": "She hopes she can help other people someday.",
+              "en": "She hopes she can help other people some day.",
               "cn": "她希望有一天能帮助别人。",
               "role": "",
               "audio": "audio/u7/u7-int-d2/13.mp3",
@@ -10006,7 +9950,7 @@
               "end": 24.5
             },
             {
-              "en": "Some rivers don't look clean and clear.",
+              "en": "Some rivers don't look clean and clear!",
               "cn": "有些河流看起来不干净、不清澈。",
               "role": "",
               "audio": "audio/u8/u8-welcome-b/08.mp3",
@@ -10075,7 +10019,7 @@
               "end": 17.977
             },
             {
-              "en": "In fact, Switzerland has one of the highest levels of waste recycling in the world. It successfully recycles more than 50% of its total waste.",
+              "en": "In fact, Switzerland has one of the highest levels of waste recycling in the world—it successfully recycles more than 50% of its total waste.",
               "cn": "事实上，瑞士的废物回收率是世界上最高的之一——它成功回收了超过50%的总垃圾。",
               "role": "",
               "audio": "audio/u8/u8-reading/05.mp3",
@@ -10083,7 +10027,7 @@
               "end": 29.392
             },
             {
-              "en": "I learnt about an organisation for recycling clothes.",
+              "en": "I learnt about an organization for recycling clothes.",
               "cn": "我了解到一个回收衣物的组织。",
               "role": "",
               "audio": "audio/u8/u8-reading/06.mp3",
@@ -10107,7 +10051,7 @@
               "end": 46.477
             },
             {
-              "en": "My family and I often send our old clothes and shoes to this organisation.",
+              "en": "My family and I often send our old clothes and shoes to this organization.",
               "cn": "我和家人经常把旧衣服和鞋子寄给这个组织。",
               "role": "",
               "audio": "audio/u8/u8-reading/09.mp3",
@@ -10203,7 +10147,7 @@
               "end": 104.992
             },
             {
-              "en": "Remember that everyone can do something to make a difference.",
+              "en": "Remember that everyone can do something to make a difference!",
               "cn": "记住，每个人都能有所作为。",
               "role": "",
               "audio": "audio/u8/u8-reading/21.mp3",
@@ -10514,7 +10458,7 @@
               "end": 35.87
             },
             {
-              "en": "All these ways make a difference to the environment.",
+              "en": "Well, all these ways make a difference to the environment.",
               "cn": "所有这些方式都对环境有影响。",
               "role": "",
               "audio": "audio/u8/u8-int-c/10.mp3",
@@ -10567,7 +10511,7 @@
               "end": 16.3
             },
             {
-              "en": "Reduce, reuse, recycle.",
+              "en": "reduce, reuse, recycle.",
               "cn": "减少、再利用、回收。",
               "role": "",
               "audio": "audio/u8/u8-int-d2/04.mp3",
@@ -10623,19 +10567,11 @@
               "end": 56.66
             },
             {
-              "en": "For example, We can donate old things.",
-              "cn": "例如，我们可以捐赠旧物。",
-              "role": "",
-              "audio": "audio/u8/u8-int-d2/11.mp3",
-              "start": 57.1,
-              "end": 61.02
-            },
-            {
-              "en": "We can donate old clothes or books to charities, and shop at second-hand stores.",
-              "cn": "我们可以把旧衣服或书捐给慈善机构，并在二手商店购物。",
+              "en": "For example, we can donate old clothes or books to charities and shop at second-hand stores.",
+              "cn": "例如，我们可以把旧衣服或书捐给慈善机构，并在二手商店购物。",
               "role": "",
               "audio": "audio/u8/u8-int-d2/12.mp3",
-              "start": 61.04,
+              "start": 57.1,
               "end": 66.14
             },
             {

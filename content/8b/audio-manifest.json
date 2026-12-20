@@ -1128,14 +1128,9 @@
       "sha256": "63de5222862e809a26f1ff151086b93b729ae5321f57b439a5262a3e21c5274e"
     },
     {
-      "path": "audio/u3/u3-int-c/03.mp3",
-      "size": 6860,
-      "sha256": "b2161ce4639a7a96accfe3efbc373dd1fc0616b5ce67330cc0f1bc5fe62843e1"
-    },
-    {
       "path": "audio/u3/u3-int-c/04.mp3",
-      "size": 12044,
-      "sha256": "ff89c819343ae27df21d1871837d53203bb25d198116a70305cab98a8393bbda"
+      "size": 18812,
+      "sha256": "5a5e9100b6d751cf4507c9abfa615f329b071e9998cdb8988efee5c021eec578"
     },
     {
       "path": "audio/u3/u3-int-c/05.mp3",
@@ -1148,14 +1143,9 @@
       "sha256": "41bd07d4d8a7c89df7db0449b798f50fe4e5fec2c0dd38305124c0db98fdf5d1"
     },
     {
-      "path": "audio/u3/u3-int-c/07.mp3",
-      "size": 3452,
-      "sha256": "9c980670d53d5d90c30003bd701be06bf0ba054e98fceb0a6c0f41601c5bb5c0"
-    },
-    {
       "path": "audio/u3/u3-int-c/08.mp3",
-      "size": 11612,
-      "sha256": "5a648c56101388738aef4407b9e16f047ed94f91cc71f7525689a42aafd22a4c"
+      "size": 14828,
+      "sha256": "9b2ac2203067f8045a83c27264857f12bee60224c980ec9fcb7463309e7779d2"
     },
     {
       "path": "audio/u3/u3-int-c/09.mp3",
@@ -1178,24 +1168,14 @@
       "sha256": "ecb8ffbc5edf5310f3a77d71386f8a6d81212a53b2abd50c5f1df5b03b09a118"
     },
     {
-      "path": "audio/u3/u3-int-c/13.mp3",
-      "size": 3260,
-      "sha256": "529088b78d132f1149402c5491efb4816938c7c743f1aac5dbdca83e37a98e47"
-    },
-    {
       "path": "audio/u3/u3-int-c/14.mp3",
-      "size": 12188,
-      "sha256": "8488e512d0d4d7f89afd91f17dfd46ceef273f551d9933af3e41fc22e46eeb20"
-    },
-    {
-      "path": "audio/u3/u3-int-c/15.mp3",
-      "size": 4460,
-      "sha256": "55fe3bc829320864297fd107e9998de62c993455d810279927e304586fa868d4"
+      "size": 15212,
+      "sha256": "ae11b789dcf7dcf2f0e14b7cda2c6d7d1b33fe40a37442ae53f6e8e8207979cb"
     },
     {
       "path": "audio/u3/u3-int-c/16.mp3",
-      "size": 8300,
-      "sha256": "0409741d60589549decd6ced91f38397a472472a50f2088991d84163e2add066"
+      "size": 12524,
+      "sha256": "0ca9dcdad9386bcacf875d819b216d5e88aa046aafbec50ae38a5ba7f2e49851"
     },
     {
       "path": "audio/u3/u3-int-d2/01.mp3",
@@ -1798,14 +1778,9 @@
       "sha256": "0c44c86d3e14e12d52062968cf7d666068b2bb2515901f2b91aeb9fbf3f0134d"
     },
     {
-      "path": "audio/u4/u4-reading/14.mp3",
-      "size": 5372,
-      "sha256": "3e5becebf7ebaa0ec79f578aafcef58b94e30c4f56ec4e9aff48869e009dcb02"
-    },
-    {
       "path": "audio/u4/u4-reading/15.mp3",
-      "size": 6860,
-      "sha256": "e1504f88fc1630eb7267c1dab3f6c911c92068c8fefa655f5f8673838edf73d7"
+      "size": 11996,
+      "sha256": "aa0eff1232c816d1dd041fe2c578654aa5b7e0a4ee1d58d753bbd9a6f0e28aa3"
     },
     {
       "path": "audio/u4/u4-reading/16.mp3",
@@ -3129,8 +3104,8 @@
     },
     {
       "path": "audio/u7/u7-int-d2/04.mp3",
-      "size": 10172,
-      "sha256": "1f0474956e5ce65258626254204901ef1945bb812c775b85a4324113d03a3e47"
+      "size": 17180,
+      "sha256": "0fac1587d420a3e25221ddfb698c348b2949aff20f6823d34f81365fdc8bc53d"
     },
     {
       "path": "audio/u7/u7-int-d2/05.mp3",
@@ -3316,11 +3291,6 @@
       "path": "audio/u7/u7-reading/28.mp3",
       "size": 7052,
       "sha256": "9f10b144ba173d2ae71f59de932ea1fec4650b3a0f3c234d34720ff100ec5614"
-    },
-    {
-      "path": "audio/u7/u7-reading/29.mp3",
-      "size": 1820,
-      "sha256": "1870c41ebf75cfab4f638f58c512a51bb8186e79f5b609969522fad2baa78b13"
     },
     {
       "path": "audio/u7/u7-welcome-a/01.mp3",
@@ -3673,14 +3643,9 @@
       "sha256": "8b5e82c02c3970818da235eac655947108a74e2458e6bc935b8e8d00cba7b678"
     },
     {
-      "path": "audio/u8/u8-int-d2/11.mp3",
-      "size": 9692,
-      "sha256": "0b4cb75402b17cd5bb61cc4aab7deebcacdd65e2303025e496c98d46462af689"
-    },
-    {
       "path": "audio/u8/u8-int-d2/12.mp3",
-      "size": 12044,
-      "sha256": "b2e17d5fccd22607cb4b762f95a5938f46b55fa4ff5a544446af5e2ff901c790"
+      "size": 19916,
+      "sha256": "da11e359465930fc46b7404c716684d42a1b35af6bbe81d491467710ef8d9cf8"
     },
     {
       "path": "audio/u8/u8-int-d2/13.mp3",

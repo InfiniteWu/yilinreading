@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "bookId": "9a",
   "sections": [
     {
@@ -514,7 +514,7 @@
               "end": 53.206
             },
             {
-              "en": "My art teacher says I often have exciting ideas.",
+              "en": "My Art teacher says I often have exciting ideas.",
               "cn": "我的美术老师说我经常有令人兴奋的想法。",
               "role": "",
               "audio": "audio/u1/u1-welcome-b/07.mp3",
@@ -575,7 +575,7 @@
           "duration": 166.159,
           "lines": [
             {
-              "en": "Wu Wei, artist.",
+              "en": "Wu Wei, artist",
               "cn": "吴伟，艺术家。",
               "role": "",
               "audio": "audio/u1/u1-reading/01.mp3",
@@ -583,7 +583,7 @@
               "end": 24.383
             },
             {
-              "en": "He's a born artist.",
+              "en": "\"He's a born artist.",
               "cn": "他天生就是个艺术家。",
               "role": "",
               "audio": "audio/u1/u1-reading/02.mp3",
@@ -591,7 +591,7 @@
               "end": 26.583
             },
             {
-              "en": "He's quiet, but his work shouts.",
+              "en": "He's quiet, but his work shouts.\"",
               "cn": "他很安静，但他的作品却能“大声说话”。",
               "role": "",
               "audio": "audio/u1/u1-reading/03.mp3",
@@ -623,7 +623,7 @@
               "end": 46.925
             },
             {
-              "en": "I've always enjoyed using my imagination to make great art, he said.",
+              "en": "\"I've always enjoyed using my imagination to make great art,\" he said.",
               "cn": "他说：“我一直喜欢用想象力创作伟大的艺术。”",
               "role": "",
               "audio": "audio/u1/u1-reading/07.mp3",
@@ -631,7 +631,7 @@
               "end": 53.266
             },
             {
-              "en": "I want to keep sharing new, interesting work with people.",
+              "en": "\"I want to keep sharing new, interesting work with people.\"",
               "cn": "“我想继续与人们分享新的、有趣的作品。”",
               "role": "",
               "audio": "audio/u1/u1-reading/08.mp3",
@@ -639,7 +639,7 @@
               "end": 57.586
             },
             {
-              "en": "Su Ming, sales manager.",
+              "en": "Su Ming, sales manager",
               "cn": "苏明，销售经理。",
               "role": "",
               "audio": "audio/u1/u1-reading/09.mp3",
@@ -655,7 +655,7 @@
               "end": 70.688
             },
             {
-              "en": "I'm active and energetic and I love working with people but in my last job I had to work with numbers most of the time.",
+              "en": "\"I'm active and energetic, and I love working with people. But in my last job, I had to work with numbers most of the time.\"",
               "cn": "“我活泼、精力充沛，喜欢和人打交道，但在上一份工作中，我大部分时间都在和数字打交道。”",
               "role": "",
               "audio": "audio/u1/u1-reading/11.mp3",
@@ -663,7 +663,7 @@
               "end": 80.329
             },
             {
-              "en": "Su Ming is is now the sales manager of the company.",
+              "en": "Su Ming is now the sales manager of the company.",
               "cn": "苏明现在是这家公司的销售经理。",
               "role": "",
               "audio": "audio/u1/u1-reading/12.mp3",
@@ -671,7 +671,7 @@
               "end": 84.729
             },
             {
-              "en": "I'm happy that I changed my job.",
+              "en": "\"I'm happy that I changed my job.",
               "cn": "“我很高兴自己换了工作。”",
               "role": "",
               "audio": "audio/u1/u1-reading/13.mp3",
@@ -679,7 +679,7 @@
               "end": 87.69
             },
             {
-              "en": "This one suits me better, she added.",
+              "en": "This one suits me better,\" she added.",
               "cn": "她补充说：“这份工作更适合我。”",
               "role": "",
               "audio": "audio/u1/u1-reading/14.mp3",
@@ -687,7 +687,7 @@
               "end": 90.67
             },
             {
-              "en": "Liu Hao, engineer.",
+              "en": "Liu Hao, engineer",
               "cn": "刘浩，工程师。",
               "role": "",
               "audio": "audio/u1/u1-reading/15.mp3",
@@ -711,7 +711,7 @@
               "end": 112.553
             },
             {
-              "en": "To us, a miss is as good as a mile.",
+              "en": "\"To us, a miss is as good as a mile.",
               "cn": "“对我们来说，差之毫厘，谬以千里。”",
               "role": "",
               "audio": "audio/u1/u1-reading/18.mp3",
@@ -719,7 +719,7 @@
               "end": 116.153
             },
             {
-              "en": "Any mistake may cost lives, said Mr Liu.",
+              "en": "Any mistake may cost lives,\" said Mr Liu.",
               "cn": "刘先生说：“任何错误都可能付出生命的代价。”",
               "role": "",
               "audio": "audio/u1/u1-reading/19.mp3",
@@ -727,7 +727,7 @@
               "end": 120.113
             },
             {
-              "en": "One of his team members mentioned he always works to high standards, but he's modest and easy to work with.",
+              "en": "One of his team members mentioned, \"He always works to high standards, but he's modest and easy to work with.\"",
               "cn": "他的一位团队成员提到，他总是按高标准工作，但他很谦虚，容易相处。",
               "role": "",
               "audio": "audio/u1/u1-reading/20.mp3",
@@ -735,7 +735,7 @@
               "end": 129.514
             },
             {
-              "en": "Fang Yuan, doctor.",
+              "en": "Fang Yuan, doctor",
               "cn": "方媛，医生。",
               "role": "",
               "audio": "audio/u1/u1-reading/21.mp3",
@@ -759,7 +759,7 @@
               "end": 142.756
             },
             {
-              "en": "I wanted to be a doctor when I was very young.",
+              "en": "\"I wanted to be a doctor when I was very young.",
               "cn": "“我很小的时候就想当医生。”",
               "role": "",
               "audio": "audio/u1/u1-reading/24.mp3",
@@ -767,7 +767,7 @@
               "end": 146.716
             },
             {
-              "en": "I think nothing is more meaningful than helping the sick and saving lives, she explained.",
+              "en": "I think nothing is more meaningful than helping the sick and saving lives,\" she explained.",
               "cn": "她解释说：“我认为没有什么比帮助病人、拯救生命更有意义。”",
               "role": "",
               "audio": "audio/u1/u1-reading/25.mp3",
@@ -783,7 +783,7 @@
               "end": 163.338
             },
             {
-              "en": "But Miss Fang thinks it is worth it.",
+              "en": "But Ms Fang thinks it is worth it.",
               "cn": "但方医生认为这很值得。",
               "role": "",
               "audio": "audio/u1/u1-reading/27.mp3",
@@ -914,296 +914,6 @@
               "audio": "audio/u1/u1-int-a/14.mp3",
               "start": 85.377,
               "end": 91.678
-            }
-          ]
-        },
-        {
-          "id": "u1-int-b1",
-          "section": "integration",
-          "key": "B1",
-          "title": "Personality and jobs",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 92.334,
-          "lines": [
-            {
-              "en": "Good afternoon, ladies and gentlemen.",
-              "cn": "女士们、先生们，下午好。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/01.mp3",
-              "start": 14.262,
-              "end": 16.623
-            },
-            {
-              "en": "I'm here today to talk about the relationship between personality and job success.",
-              "cn": "我今天在这里谈谈性格与职业成功之间的关系。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/02.mp3",
-              "start": 17.483,
-              "end": 23.504
-            },
-            {
-              "en": "According to studies, some personalities are more likely to lead to success at work than others.",
-              "cn": "研究表明，某些性格比其他性格更有可能带来工作上的成功。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/03.mp3",
-              "start": 24.444,
-              "end": 30.905
-            },
-            {
-              "en": "People with great job success are usually hardworking, careful and confident.",
-              "cn": "工作非常成功的人通常勤奋、细心且自信。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/04.mp3",
-              "start": 31.725,
-              "end": 37.546
-            },
-            {
-              "en": "But those aren't the only qualities that help you do well at work.",
-              "cn": "但这些并不是帮助你在工作中表现出色的唯一品质。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/05.mp3",
-              "start": 38.306,
-              "end": 42.387
-            },
-            {
-              "en": "When people look on the bright side of situations, they're also more likely to be successful.",
-              "cn": "当人们看到事物积极的一面时，他们也更有可能成功。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/06.mp3",
-              "start": 43.567,
-              "end": 49.608
-            },
-            {
-              "en": "This quality helps people work through challenges.",
-              "cn": "这种品质帮助人们克服挑战。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/07.mp3",
-              "start": 50.528,
-              "end": 53.548
-            },
-            {
-              "en": "On the other hand, if people focus too much on the negative side, they're less likely to be successful in their jobs.",
-              "cn": "另一方面，如果人们过于关注消极的一面，他们在工作中就不太可能成功。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/08.mp3",
-              "start": 54.708,
-              "end": 62.79
-            },
-            {
-              "en": "Moreover, when people get angry, afraid or worried easily, they often have problems at work.",
-              "cn": "此外，当人们容易生气、害怕或担忧时，他们常常在工作中遇到问题。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/09.mp3",
-              "start": 63.71,
-              "end": 70.951
-            },
-            {
-              "en": "This often makes them less happy with their jobs and less successful.",
-              "cn": "这往往使他们对工作不那么满意，也不那么成功。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/10.mp3",
-              "start": 71.851,
-              "end": 76.572
-            },
-            {
-              "en": "But there's good news.",
-              "cn": "但有个好消息。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/11.mp3",
-              "start": 77.652,
-              "end": 78.692
-            },
-            {
-              "en": "We can change our personalities to some degree.",
-              "cn": "我们可以在一定程度上改变自己的性格。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/12.mp3",
-              "start": 79.272,
-              "end": 82.293
-            },
-            {
-              "en": "So if we want to do well in our jobs, we should try to improve prove ourselves, to make up for some of the weaknesses in our personalities.",
-              "cn": "因此，如果我们想在工作中表现出色，就应该努力提升自己，弥补性格中的一些弱点。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b1/13.mp3",
-              "start": 83.113,
-              "end": 92.334
-            }
-          ]
-        },
-        {
-          "id": "u1-int-b2",
-          "section": "integration",
-          "key": "B2",
-          "title": "Personality and jobs",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 88.609,
-          "lines": [
-            {
-              "en": "Hey, Judy.",
-              "cn": "嘿，朱迪。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/01.mp3",
-              "start": 15.222,
-              "end": 15.862
-            },
-            {
-              "en": "Do you think your personality influences your life?",
-              "cn": "你觉得你的性格影响你的生活吗？",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/02.mp3",
-              "start": 16.782,
-              "end": 20.382
-            },
-            {
-              "en": "Of course.",
-              "cn": "当然。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/03.mp3",
-              "start": 21.262,
-              "end": 21.882
-            },
-            {
-              "en": "How exactly?",
-              "cn": "具体是怎么影响的？",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/04.mp3",
-              "start": 22.642,
-              "end": 23.722
-            },
-            {
-              "en": "Well, I'm quite confident, right?",
-              "cn": "嗯，我挺自信的，对吧？",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/05.mp3",
-              "start": 24.483,
-              "end": 26.983
-            },
-            {
-              "en": "So when I come across a difficult problem, either in my studies or daily life, I believe I'll be able to solve it.",
-              "cn": "所以当我遇到难题时，无论是学习上还是生活中，我相信我都能解决。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/06.mp3",
-              "start": 27.763,
-              "end": 36.164
-            },
-            {
-              "en": "I know that if I focus and work hard, I can usually find a way out.",
-              "cn": "我知道只要我专注努力，通常都能找到出路。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/07.mp3",
-              "start": 37.204,
-              "end": 42.264
-            },
-            {
-              "en": "No wonder you're not worried about any problem.",
-              "cn": "难怪你什么都不担心。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/08.mp3",
-              "start": 43.365,
-              "end": 46.785
-            },
-            {
-              "en": "That's right.",
-              "cn": "没错。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/09.mp3",
-              "start": 47.765,
-              "end": 48.545
-            },
-            {
-              "en": "I actually look forward to getting through challenges instead of worrying about them.",
-              "cn": "我其实期待克服挑战，而不是为它们担忧。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/10.mp3",
-              "start": 49.225,
-              "end": 54.466
-            },
-            {
-              "en": "It sounds like your personality has a big influence on your life.",
-              "cn": "听起来你的性格对你的生活影响很大。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/11.mp3",
-              "start": 55.706,
-              "end": 60.726
-            },
-            {
-              "en": "It does.",
-              "cn": "确实如此。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/12.mp3",
-              "start": 61.786,
-              "end": 62.367
-            },
-            {
-              "en": "And so does yours.",
-              "cn": "你的也是。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/13.mp3",
-              "start": 63.067,
-              "end": 64.267
-            },
-            {
-              "en": "Really?",
-              "cn": "真的吗？",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/14.mp3",
-              "start": 65.307,
-              "end": 65.687
-            },
-            {
-              "en": "How?",
-              "cn": "怎么影响？",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/15.mp3",
-              "start": 66.567,
-              "end": 66.867
-            },
-            {
-              "en": "You're a great team player, Simon.",
-              "cn": "西蒙，你是个很好的团队合作者。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/16.mp3",
-              "start": 67.847,
-              "end": 70.387
-            },
-            {
-              "en": "That not only makes you a good football player, but also means that you know how to work well with others.",
-              "cn": "这不仅让你成为优秀的足球运动员，也意味着你知道如何与他人良好合作。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/17.mp3",
-              "start": 71.087,
-              "end": 77.988
-            },
-            {
-              "en": "This is useful in many different areas of your life.",
-              "cn": "这在生活的许多不同领域都很有用。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/18.mp3",
-              "start": 78.728,
-              "end": 82.269
-            },
-            {
-              "en": "That's true.",
-              "cn": "没错。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/19.mp3",
-              "start": 82.989,
-              "end": 83.789
-            },
-            {
-              "en": "Our personalities really influence our lives a lot.",
-              "cn": "我们的性格确实对我们的生活影响很大。",
-              "role": "",
-              "audio": "audio/u1/u1-int-b2/20.mp3",
-              "start": 84.749,
-              "end": 88.609
             }
           ]
         },
@@ -1901,7 +1611,7 @@
               "end": 3.605
             },
             {
-              "en": "Is everything OK, Millie?",
+              "en": "Is everything okay, Millie?",
               "cn": "米莉，一切都好吗？",
               "role": "",
               "audio": "audio/u2/u2-welcome-b/02.mp3",
@@ -1989,7 +1699,7 @@
               "end": 42.35
             },
             {
-              "en": "Thanks, Mum.",
+              "en": "Thanks, Mom.",
               "cn": "谢谢，妈妈。",
               "role": "",
               "audio": "audio/u2/u2-welcome-b/13.mp3",
@@ -2357,288 +2067,6 @@
               "audio": "audio/u2/u2-int-a/14.mp3",
               "start": 57.526,
               "end": 63.377
-            }
-          ]
-        },
-        {
-          "id": "u2-int-b1",
-          "section": "integration",
-          "key": "B1",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 77.963,
-          "lines": [
-            {
-              "en": "Ms Wang, can I talk to you about one of my problems?",
-              "cn": "王老师，我能和您谈谈我的一个烦恼吗？",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/01.mp3",
-              "start": 14.5,
-              "end": 18.62
-            },
-            {
-              "en": "Sure, Daniel.",
-              "cn": "当然可以，丹尼尔。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/02.mp3",
-              "start": 19.706,
-              "end": 20.486
-            },
-            {
-              "en": "What's troubling you?",
-              "cn": "什么事困扰着你？",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/03.mp3",
-              "start": 20.946,
-              "end": 21.887
-            },
-            {
-              "en": "Many boys in our class are much taller than me, and some are still growing.",
-              "cn": "我们班很多男生都比我高得多，有些人还在长个儿。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/04.mp3",
-              "start": 22.607,
-              "end": 29.149
-            },
-            {
-              "en": "I'm the shortest boy in our class.",
-              "cn": "我是我们班最矮的男生。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/05.mp3",
-              "start": 30.129,
-              "end": 32.67
-            },
-            {
-              "en": "I'm not sure if I can grow taller.",
-              "cn": "我不确定我还能不能长高。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/06.mp3",
-              "start": 33.55,
-              "end": 36.071
-            },
-            {
-              "en": "You know, it's normal for teenagers to grow quickly at this stage.",
-              "cn": "你知道，青少年在这个阶段长得快是很正常的。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/07.mp3",
-              "start": 37.071,
-              "end": 41.512
-            },
-            {
-              "en": "However, everyone is different.",
-              "cn": "不过，每个人都不一样。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/08.mp3",
-              "start": 42.213,
-              "end": 44.613
-            },
-            {
-              "en": "Some teenagers start to grow later than others.",
-              "cn": "有些青少年比别人开始长个儿晚。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/09.mp3",
-              "start": 45.394,
-              "end": 48.435
-            },
-            {
-              "en": "Is there anything I can do to help me grow faster?",
-              "cn": "我能做些什么帮助自己长得更快吗？",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/10.mp3",
-              "start": 49.755,
-              "end": 53.756
-            },
-            {
-              "en": "The most important thing is to stay healthy.",
-              "cn": "最重要的是保持健康。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/11.mp3",
-              "start": 54.937,
-              "end": 58.237
-            },
-            {
-              "en": "The world is full of people of all shapes and sizes.",
-              "cn": "世界上充满了各种体型和身高的人。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/12.mp3",
-              "start": 59.038,
-              "end": 62.759
-            },
-            {
-              "en": "Just remember to keep a healthy diet and exercise often.",
-              "cn": "只要记住保持健康饮食并经常锻炼。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/13.mp3",
-              "start": 63.659,
-              "end": 68.16
-            },
-            {
-              "en": "That way, you will grow well.",
-              "cn": "那样，你就会长得很好。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/14.mp3",
-              "start": 69.041,
-              "end": 71.061
-            },
-            {
-              "en": "Thanks, Ms Wang.",
-              "cn": "谢谢您，王老师。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/15.mp3",
-              "start": 71.62,
-              "end": 72.84
-            },
-            {
-              "en": "Remember that the best thing is not to worry about it too much.",
-              "cn": "记住，最好的办法是不要太担心。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b1/16.mp3",
-              "start": 73.882,
-              "end": 77.963
-            }
-          ]
-        },
-        {
-          "id": "u2-int-b2",
-          "section": "integration",
-          "key": "B2",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 69.708,
-          "lines": [
-            {
-              "en": "Ms Wang, do you have a minute?",
-              "cn": "王老师，您有空吗？",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/01.mp3",
-              "start": 12.54,
-              "end": 15.18
-            },
-            {
-              "en": "I need some advice.",
-              "cn": "我需要一些建议。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/02.mp3",
-              "start": 16.142,
-              "end": 17.302
-            },
-            {
-              "en": "Sure, Nora.",
-              "cn": "当然，诺拉。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/03.mp3",
-              "start": 18.442,
-              "end": 19.202
-            },
-            {
-              "en": "I'm having trouble with one of my friends.",
-              "cn": "我和我的一个朋友有些麻烦。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/04.mp3",
-              "start": 20.622,
-              "end": 22.943
-            },
-            {
-              "en": "What sort of trouble?",
-              "cn": "什么样的麻烦？",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/05.mp3",
-              "start": 24.143,
-              "end": 25.223
-            },
-            {
-              "en": "Well, she wants me to do things I don't like.",
-              "cn": "嗯，她想让我做我不喜欢的事。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/06.mp3",
-              "start": 26.563,
-              "end": 30.123
-            },
-            {
-              "en": "When I say no, she gets mad at me.",
-              "cn": "当我说不的时候，她就生我的气。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/07.mp3",
-              "start": 31.283,
-              "end": 34.004
-            },
-            {
-              "en": "I don't know what to do.",
-              "cn": "我不知道该怎么办。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/08.mp3",
-              "start": 35.124,
-              "end": 36.544
-            },
-            {
-              "en": "Have you tried talking to your friend about your feelings?",
-              "cn": "你有没有试着和朋友谈谈你的感受？",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/09.mp3",
-              "start": 37.924,
-              "end": 41.425
-            },
-            {
-              "en": "Yes, but she doesn't seem interested.",
-              "cn": "试过，但她似乎不感兴趣。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/10.mp3",
-              "start": 42.645,
-              "end": 45.345
-            },
-            {
-              "en": "In fact, when I talk to her about this matter, she often says unkind things to me.",
-              "cn": "事实上，当我和她谈这件事时，她经常对我说不友善的话。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/11.mp3",
-              "start": 46.125,
-              "end": 52.106
-            },
-            {
-              "en": "That doesn't sound good, Nora.",
-              "cn": "这听起来不好，诺拉。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/12.mp3",
-              "start": 53.566,
-              "end": 55.566
-            },
-            {
-              "en": "Your friend shouldn't say unkind things to you, or make you feel bad.",
-              "cn": "你的朋友不应该对你说不友善的话，也不应该让你感觉不好。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/13.mp3",
-              "start": 56.386,
-              "end": 60.947
-            },
-            {
-              "en": "Maybe you should spend more time with some other friends.",
-              "cn": "也许你应该多和其他一些朋友待在一起。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/14.mp3",
-              "start": 61.847,
-              "end": 64.707
-            },
-            {
-              "en": "Maybe you're right, Ms Wang.",
-              "cn": "也许您说得对，王老师。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/15.mp3",
-              "start": 65.32,
-              "end": 67.1
-            },
-            {
-              "en": "Thanks for your advice.",
-              "cn": "谢谢您的建议。",
-              "role": "",
-              "audio": "audio/u2/u2-int-b2/16.mp3",
-              "start": 68.328,
-              "end": 69.708
             }
           ]
         },
@@ -3322,7 +2750,7 @@
           "duration": 34.904,
           "lines": [
             {
-              "en": "My dream, it started very small.",
+              "en": "My dream, it started very small,",
               "cn": "我的梦想，它开始时很小。",
               "role": "",
               "audio": "audio/u3/u3-welcome-a/01.mp3",
@@ -3354,7 +2782,7 @@
               "end": 11.678
             },
             {
-              "en": "My dream, it seemed so far away.",
+              "en": "My dream, it seemed so far away,",
               "cn": "我的梦想，它似乎如此遥远，",
               "role": "",
               "audio": "audio/u3/u3-welcome-a/05.mp3",
@@ -3463,7 +2891,7 @@
               "end": 12.879
             },
             {
-              "en": "Yes, it'll take a lot of hard work and I'll also need experience in working with children.",
+              "en": "Yes. It'll take a lot of hard work, and I'll also need experience in working with children.",
               "cn": "会的，这需要很多努力，我还需要和孩子相处的经验。",
               "role": "",
               "audio": "audio/u3/u3-welcome-b/05.mp3",
@@ -3572,7 +3000,7 @@
               "end": 23.589
             },
             {
-              "en": "He went to Oxford at seventeen, and then to Cambridge for further studies.",
+              "en": "He went to Oxford at 17, and then to Cambridge for further studies.",
               "cn": "他17岁进入牛津大学，然后去剑桥大学深造。",
               "role": "",
               "audio": "audio/u3/u3-reading/05.mp3",
@@ -3815,240 +3243,6 @@
               "audio": "audio/u3/u3-int-a/11.mp3",
               "start": 52.401,
               "end": 61.962
-            }
-          ]
-        },
-        {
-          "id": "u3-int-b1",
-          "section": "integration",
-          "key": "B1",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 68.572,
-          "lines": [
-            {
-              "en": "Do you know the story of Derek Redmond, a famous British runner?",
-              "cn": "你知道英国著名短跑运动员德里克·雷德蒙德的故事吗？",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/01.mp3",
-              "start": 13.862,
-              "end": 18.163
-            },
-            {
-              "en": "At the 1992 Olympic Games, Redmond reached the semi-final in the 400-metre race.",
-              "cn": "在1992年奥运会上，雷德蒙德进入了400米赛跑的半决赛。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/02.mp3",
-              "start": 19.123,
-              "end": 26.004
-            },
-            {
-              "en": "It was a great achievement for him.",
-              "cn": "这对他来说是一项伟大的成就。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/03.mp3",
-              "start": 26.765,
-              "end": 28.445
-            },
-            {
-              "en": "He had serious leg problems and five operations before the Games, yet he didn't give up on his Olympic dream.",
-              "cn": "奥运会前他腿部有严重问题，做过五次手术，但他没有放弃奥运梦想。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/04.mp3",
-              "start": 29.385,
-              "end": 36.946
-            },
-            {
-              "en": "Sadly, during the race, Redmond seriously hurt his right leg and could hardly walk.",
-              "cn": "遗憾的是，比赛中雷德蒙德右腿严重受伤，几乎无法行走。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/05.mp3",
-              "start": 38.046,
-              "end": 43.847
-            },
-            {
-              "en": "However, he didn't want to give up.",
-              "cn": "然而，他不想放弃。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/06.mp3",
-              "start": 44.628,
-              "end": 46.668
-            },
-            {
-              "en": "He tried to stand up and carry on with the race.",
-              "cn": "他试着站起来继续比赛。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/07.mp3",
-              "start": 47.628,
-              "end": 50.289
-            },
-            {
-              "en": "His father hurried to help him.",
-              "cn": "他的父亲急忙上前帮他。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/08.mp3",
-              "start": 51.009,
-              "end": 52.549
-            },
-            {
-              "en": "Redmond finally made it to the finishing line.",
-              "cn": "雷德蒙德最终到达了终点线。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/09.mp3",
-              "start": 53.669,
-              "end": 56.45
-            },
-            {
-              "en": "The crowd celebrated with loud cheers as he arrived.",
-              "cn": "当他到达时，人群用响亮的欢呼庆祝。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/10.mp3",
-              "start": 57.63,
-              "end": 60.73
-            },
-            {
-              "en": "This story shows us that the Olympic Games are about more than winning.",
-              "cn": "这个故事告诉我们，奥运会不仅仅是关于获胜。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/11.mp3",
-              "start": 62.031,
-              "end": 66.351
-            },
-            {
-              "en": "They are about never giving up.",
-              "cn": "它们关乎永不放弃。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b1/12.mp3",
-              "start": 66.851,
-              "end": 68.572
-            }
-          ]
-        },
-        {
-          "id": "u3-int-b2",
-          "section": "integration",
-          "key": "B2",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 66.471,
-          "lines": [
-            {
-              "en": "I think never giving up is the most important quality for success.",
-              "cn": "我认为永不放弃是成功最重要的品质。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/01.mp3",
-              "start": 12.162,
-              "end": 17.043
-            },
-            {
-              "en": "I agree with that.",
-              "cn": "我同意。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/02.mp3",
-              "start": 17.963,
-              "end": 18.883
-            },
-            {
-              "en": "The story of Derek Redmond encourages me a lot.",
-              "cn": "德里克·雷德蒙德的故事给了我很大鼓舞。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/03.mp3",
-              "start": 19.683,
-              "end": 23.144
-            },
-            {
-              "en": "Sometimes when situations seem too difficult, I feel like giving up.",
-              "cn": "有时当情况看起来太困难时，我想放弃。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/04.mp3",
-              "start": 24.004,
-              "end": 28.965
-            },
-            {
-              "en": "But then I think of Redmond.",
-              "cn": "但然后我会想到雷德蒙德。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/05.mp3",
-              "start": 29.765,
-              "end": 31.065
-            },
-            {
-              "en": "If he can keep going in such a tough situation, so can I.",
-              "cn": "如果他能在如此艰难的情况下坚持下去，我也能。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/06.mp3",
-              "start": 31.825,
-              "end": 35.546
-            },
-            {
-              "en": "That's just how I feel when I think of my aunt.",
-              "cn": "当我想到我姑姑时，我也有同样的感觉。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/07.mp3",
-              "start": 36.346,
-              "end": 39.747
-            },
-            {
-              "en": "She always wanted to be a great artist, but she faced lots of challenges at the start of her career.",
-              "cn": "她一直想成为一名伟大的艺术家，但在事业初期她面临很多挑战。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/08.mp3",
-              "start": 40.567,
-              "end": 47.608
-            },
-            {
-              "en": "Some people told her that she didn't have enough talent to succeed.",
-              "cn": "有些人告诉她，她没有足够的天赋去成功。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/09.mp3",
-              "start": 48.488,
-              "end": 52.729
-            },
-            {
-              "en": "Oh no, that's not nice to hear.",
-              "cn": "哦不，听到这话真不好受。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/10.mp3",
-              "start": 53.269,
-              "end": 55.769
-            },
-            {
-              "en": "Exactly.",
-              "cn": "确实。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/11.mp3",
-              "start": 56.45,
-              "end": 57.23
-            },
-            {
-              "en": "But she never gave up.",
-              "cn": "但她从未放弃。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/12.mp3",
-              "start": 57.79,
-              "end": 59.21
-            },
-            {
-              "en": "And now she's a successful artist.",
-              "cn": "现在她是一位成功的艺术家。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/13.mp3",
-              "start": 59.67,
-              "end": 62.211
-            },
-            {
-              "en": "Many people in Sunshine Town love her works.",
-              "cn": "阳光镇的许多人喜爱她的作品。",
-              "role": "",
-              "audio": "audio/u3/u3-int-b2/14.mp3",
-              "start": 63.031,
-              "end": 66.471
             }
           ]
         },
@@ -5066,240 +4260,6 @@
           ]
         },
         {
-          "id": "u4-int-b1",
-          "section": "integration",
-          "key": "B1",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 77.11,
-          "lines": [
-            {
-              "en": "Fan Jinshi was born in Beijing and grew up in Shanghai, but she has spent most of her life working in Dunhuang.",
-              "cn": "樊锦诗出生于北京，在上海长大，但她一生中大部分时间都在敦煌工作。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/01.mp3",
-              "start": 10.87,
-              "end": 20.37
-            },
-            {
-              "en": "Her efforts to protect and share the beauty of the Dunhuang caves won her the title of the daughter of Dunhuang.",
-              "cn": "她为保护和分享敦煌石窟之美所做的努力，为她赢得了“敦煌的女儿”的称号。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/02.mp3",
-              "start": 21.17,
-              "end": 28.09
-            },
-            {
-              "en": "Fan first went to Dunhuang in 1962 on a trip with her university classmates.",
-              "cn": "樊锦诗1962年第一次去敦煌，是和大学同学一起去旅行。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/03.mp3",
-              "start": 28.09,
-              "end": 34.93
-            },
-            {
-              "en": "Life in the desert was difficult.",
-              "cn": "沙漠里的生活很艰苦。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/04.mp3",
-              "start": 35.79,
-              "end": 38.05
-            },
-            {
-              "en": "Fan lived in a small mud house with no electricity or running water, but she fell in love with the beauty of the caves.",
-              "cn": "樊锦诗住在一间没有电和自来水的小土房里，但她爱上了石窟的美。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/05.mp3",
-              "start": 38.53,
-              "end": 47.03
-            },
-            {
-              "en": "Fan also felt it was her duty to protect the caves and meet the needs of her country, so she went to work in Dunhuang as soon as she graduated in 1963.",
-              "cn": "樊锦诗还觉得保护石窟、满足国家需要是她的责任，所以1963年一毕业她就去敦煌工作了。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/06.mp3",
-              "start": 47.57,
-              "end": 59.63
-            },
-            {
-              "en": "Over many years, Fan's hard work has brought many great changes to Dunhuang.",
-              "cn": "多年来，樊锦诗的努力给敦煌带来了许多巨大变化。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/07.mp3",
-              "start": 60.91,
-              "end": 66.95
-            },
-            {
-              "en": "I have done all I could for Dunhuang, she once said.",
-              "cn": "“我为敦煌尽了我所能做的一切，”她曾说。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/08.mp3",
-              "start": 67.53,
-              "end": 71.45
-            },
-            {
-              "en": "Even now in her old age, Fan is still working hard for the good of Dunhuang.",
-              "cn": "即使现在年事已高，樊锦诗仍在为敦煌的福祉努力工作。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b1/09.mp3",
-              "start": 71.79,
-              "end": 77.11
-            }
-          ]
-        },
-        {
-          "id": "u4-int-b2",
-          "section": "integration",
-          "key": "B2",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 86.38,
-          "lines": [
-            {
-              "en": "I was reading about Fan Jinshi and the Dunhuang Caves last night.",
-              "cn": "我昨晚在读关于樊锦诗和敦煌石窟的内容。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/01.mp3",
-              "start": 12.87,
-              "end": 18.18
-            },
-            {
-              "en": "Do you know about her, Daniel?",
-              "cn": "丹尼尔，你了解她吗？",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/02.mp3",
-              "start": 18.85,
-              "end": 20.68
-            },
-            {
-              "en": "Oh, yes.",
-              "cn": "哦，了解。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/03.mp3",
-              "start": 20.92,
-              "end": 21.92
-            },
-            {
-              "en": "Fan is a truly great person.",
-              "cn": "樊锦诗真是一位伟大的人。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/04.mp3",
-              "start": 22.26,
-              "end": 24.94
-            },
-            {
-              "en": "She spent her whole life protecting such an important national treasure.",
-              "cn": "她一生都在保护如此重要的国宝。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/05.mp3",
-              "start": 25.12,
-              "end": 30.8
-            },
-            {
-              "en": "Her story is inspiring.",
-              "cn": "她的故事很鼓舞人心。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/06.mp3",
-              "start": 31.74,
-              "end": 33.4
-            },
-            {
-              "en": "I agree.",
-              "cn": "我同意。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/07.mp3",
-              "start": 34.72,
-              "end": 35.46
-            },
-            {
-              "en": "I think that's the best way to live a meaningful life.",
-              "cn": "我认为那是过有意义生活的最好方式。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/08.mp3",
-              "start": 35.64,
-              "end": 40.12
-            },
-            {
-              "en": "To work for something bigger, like Fan's efforts to protect our country's culture.",
-              "cn": "为更伟大的事情工作，比如樊锦诗为保护我们国家文化所做的努力。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/09.mp3",
-              "start": 40.36,
-              "end": 46.86
-            },
-            {
-              "en": "Maybe, but it's also important to make a difference in some way, like giving your love and help to others as often as possible.",
-              "cn": "也许吧，但以某种方式带来改变也很重要，比如尽可能经常地把爱和帮助给别人。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/10.mp3",
-              "start": 47.42,
-              "end": 57.42
-            },
-            {
-              "en": "What do you mean?",
-              "cn": "你是什么意思？",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/11.mp3",
-              "start": 57.9,
-              "end": 59
-            },
-            {
-              "en": "Think about Lei Feng.",
-              "cn": "想想雷锋。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/12.mp3",
-              "start": 59.42,
-              "end": 61.46
-            },
-            {
-              "en": "He was an ordinary person, but he was kind and helped people all his life.",
-              "cn": "他是一个普通人，但他很善良，一生都在帮助别人。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/13.mp3",
-              "start": 61.74,
-              "end": 67.88
-            },
-            {
-              "en": "He didn't affect our nation directly like Fan did, but he also lived a meaningful life.",
-              "cn": "他没有像樊锦诗那样直接影响我们的国家，但他也过着有意义的生活。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/14.mp3",
-              "start": 68.76,
-              "end": 76.14
-            },
-            {
-              "en": "You're right.",
-              "cn": "你说得对。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/15.mp3",
-              "start": 77.92,
-              "end": 78.62
-            },
-            {
-              "en": "There may be more than one way to find meaning in our lives.",
-              "cn": "在我们的生活中，找到意义的方式可能不止一种。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/16.mp3",
-              "start": 78.86,
-              "end": 83.44
-            },
-            {
-              "en": "We can all make a difference in some way.",
-              "cn": "我们都能以某种方式带来改变。",
-              "role": "",
-              "audio": "audio/u4/u4-int-b2/17.mp3",
-              "start": 83.46,
-              "end": 86.38
-            }
-          ]
-        },
-        {
           "id": "u4-int-c",
           "section": "integration",
           "key": "C",
@@ -5929,7 +4889,7 @@
           "duration": 147.281,
           "lines": [
             {
-              "en": "Have you heard the song \"One Earth One Spring\"?",
+              "en": "Have you heard the song “One Earth One Spring”?",
               "cn": "你听过歌曲《One Earth One Spring》吗？",
               "role": "",
               "audio": "audio/u5/u5-reading/01.mp3",
@@ -6079,312 +5039,6 @@
               "audio": "audio/u5/u5-reading/19.mp3",
               "start": 130.406,
               "end": 147.281
-            }
-          ]
-        },
-        {
-          "id": "u5-int-a1",
-          "section": "integration",
-          "key": "A1",
-          "title": "Styles of music for everyone",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 97.871,
-          "lines": [
-            {
-              "en": "Hello, everybody.",
-              "cn": "大家好。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/01.mp3",
-              "start": 21.96,
-              "end": 22.91
-            },
-            {
-              "en": "There will be a music festival at our school on Saturday, the 5th of November.",
-              "cn": "我们学校将于11月5日星期六举办音乐节。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/02.mp3",
-              "start": 24.563,
-              "end": 31.143
-            },
-            {
-              "en": "The first concert is at 9 o'clock.",
-              "cn": "第一场音乐会九点开始。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/03.mp3",
-              "start": 33.084,
-              "end": 35.844
-            },
-            {
-              "en": "It's a traditional Chinese folk music concert, and it'll finish at 10:20.",
-              "cn": "这是一场中国传统民间音乐会，十点二十分结束。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/04.mp3",
-              "start": 36.85,
-              "end": 44.31
-            },
-            {
-              "en": "There's a 10-minute break, and then there's a country music concert.",
-              "cn": "中间有十分钟休息，然后是一场乡村音乐会。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/05.mp3",
-              "start": 46.205,
-              "end": 51.486
-            },
-            {
-              "en": "Country songs often tell a story, and some of these songs are also fun to listen to.",
-              "cn": "乡村歌曲常常讲述一个故事，其中一些歌曲听起来也很有趣。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/06.mp3",
-              "start": 53.386,
-              "end": 61.567
-            },
-            {
-              "en": "After lunch, you can enjoy a jazz concert.",
-              "cn": "午饭后，你可以欣赏一场爵士音乐会。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/07.mp3",
-              "start": 63.747,
-              "end": 67.228
-            },
-            {
-              "en": "This concert starts at 1 o'clock and finishes at 3 p.m.",
-              "cn": "这场音乐会下午一点开始，三点结束。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/08.mp3",
-              "start": 68.908,
-              "end": 74.128
-            },
-            {
-              "en": "Then, from 3:30 to 5:30, there's a rock concert.",
-              "cn": "然后，从三点半到五点半，有一场摇滚音乐会。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/09.mp3",
-              "start": 75.65,
-              "end": 81.21
-            },
-            {
-              "en": "Finally, you can end your day with a beautiful classical music concert.",
-              "cn": "最后，你可以用一场美妙的古典音乐会结束这一天。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/10.mp3",
-              "start": 83.249,
-              "end": 89.07
-            },
-            {
-              "en": "This begins at 7 and ends at 8.",
-              "cn": "这场七点开始，八点结束。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/11.mp3",
-              "start": 90.83,
-              "end": 93.75
-            },
-            {
-              "en": "Come and enjoy a day of music.",
-              "cn": "来享受音乐的一天吧。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a1/12.mp3",
-              "start": 95.071,
-              "end": 97.871
-            }
-          ]
-        },
-        {
-          "id": "u5-int-a2",
-          "section": "integration",
-          "key": "A2",
-          "title": "Styles of music for everyone",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 107.269,
-          "lines": [
-            {
-              "en": "Hey, Sandy, look at the poster.",
-              "cn": "嘿，桑迪，看这张海报。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/01.mp3",
-              "start": 14.961,
-              "end": 17.941
-            },
-            {
-              "en": "Yeah, there are different kinds of music at the festival.",
-              "cn": "是啊，音乐节上有不同种类的音乐。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/02.mp3",
-              "start": 18.922,
-              "end": 22.722
-            },
-            {
-              "en": "It's said that traditional Chinese folk music is thousands of years old, right?",
-              "cn": "据说中国传统民间音乐有几千年的历史，对吧？",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/03.mp3",
-              "start": 24.042,
-              "end": 30.403
-            },
-            {
-              "en": "Yes, people have played this type of music for centuries.",
-              "cn": "是的，人们演奏这种音乐已经有几百年了。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/04.mp3",
-              "start": 31.363,
-              "end": 35.723
-            },
-            {
-              "en": "It usually has strong local colour.",
-              "cn": "它通常有浓郁的地方色彩。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/05.mp3",
-              "start": 36.623,
-              "end": 39.383
-            },
-            {
-              "en": "What's country music?",
-              "cn": "什么是乡村音乐？",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/06.mp3",
-              "start": 40.683,
-              "end": 42.424
-            },
-            {
-              "en": "It's often about country life and cowboys and usually uses guitars.",
-              "cn": "它通常关于乡村生活和牛仔，通常使用吉他演奏。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/07.mp3",
-              "start": 43.724,
-              "end": 49.584
-            },
-            {
-              "en": "It comes from the southern parts of the USA.",
-              "cn": "它来自美国南部地区。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/08.mp3",
-              "start": 50.584,
-              "end": 53.985
-            },
-            {
-              "en": "I see.",
-              "cn": "我明白了。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/09.mp3",
-              "start": 55.005,
-              "end": 55.385
-            },
-            {
-              "en": "What about jazz?",
-              "cn": "那爵士乐呢？",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/10.mp3",
-              "start": 56.265,
-              "end": 57.385
-            },
-            {
-              "en": "Jazz was first created by African-American musicians.",
-              "cn": "爵士乐最初是由非裔美国音乐家创作的。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/11.mp3",
-              "start": 58.2,
-              "end": 62.98
-            },
-            {
-              "en": "There aren't too many rules in jazz.",
-              "cn": "爵士乐的规则不多。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/12.mp3",
-              "start": 64.485,
-              "end": 67.006
-            },
-            {
-              "en": "It always gives us something new because the musicians often make up parts of the music while playing.",
-              "cn": "它总是给我们带来新东西，因为音乐家经常在演奏时即兴创作部分音乐。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/13.mp3",
-              "start": 67.906,
-              "end": 75.426
-            },
-            {
-              "en": "Do you like rock music?",
-              "cn": "你喜欢摇滚乐吗？",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/14.mp3",
-              "start": 76.446,
-              "end": 78.347
-            },
-            {
-              "en": "There are a lot of drums in rock music.",
-              "cn": "摇滚乐里有很多鼓。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/15.mp3",
-              "start": 79.207,
-              "end": 82.227
-            },
-            {
-              "en": "Very exciting.",
-              "cn": "非常激动人心。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/16.mp3",
-              "start": 82.907,
-              "end": 84.307
-            },
-            {
-              "en": "Sometimes I find it too noisy.",
-              "cn": "有时我觉得它太吵了。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/17.mp3",
-              "start": 85.627,
-              "end": 88.387
-            },
-            {
-              "en": "I love music.",
-              "cn": "我爱音乐。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/18.mp3",
-              "start": 88.467,
-              "end": 89.848
-            },
-            {
-              "en": "I love beautiful classical music, like Swan Lake.",
-              "cn": "我喜欢优美的古典音乐，比如《天鹅湖》。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/19.mp3",
-              "start": 89.908,
-              "end": 93.888
-            },
-            {
-              "en": "I find classical pieces relaxing.",
-              "cn": "我觉得古典乐令人放松。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/20.mp3",
-              "start": 94.868,
-              "end": 97.628
-            },
-            {
-              "en": "They help me feel less stressed.",
-              "cn": "它们帮我减轻压力。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/21.mp3",
-              "start": 98.368,
-              "end": 100.468
-            },
-            {
-              "en": "I love classical music as well.",
-              "cn": "我也喜欢古典音乐。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/22.mp3",
-              "start": 101.548,
-              "end": 104.049
-            },
-            {
-              "en": "I can't wait for that concert.",
-              "cn": "我迫不及待想去那场音乐会了。",
-              "role": "",
-              "audio": "audio/u5/u5-int-a2/23.mp3",
-              "start": 105.069,
-              "end": 107.269
             }
           ]
         },
@@ -7119,7 +5773,7 @@
               "end": 46.502
             },
             {
-              "en": "Practising calligraphy requires a lot of attention, and back then this seemed impossible for me.",
+              "en": "Practising calligraphy requires a lot of attention, and back then, this seemed impossible for me.",
               "cn": "练习书法需要非常专注，当时这对我来说似乎是不可能的。",
               "role": "",
               "audio": "audio/u6/u6-reading/10.mp3",
@@ -7127,7 +5781,7 @@
               "end": 55.149
             },
             {
-              "en": "I could hardly sit still for more than a few minutes.",
+              "en": "I could hardly sit still for more than a few minutes!",
               "cn": "我很难坐得住超过几分钟。",
               "role": "",
               "audio": "audio/u6/u6-reading/11.mp3",
@@ -7135,7 +5789,7 @@
               "end": 59.148
             },
             {
-              "en": "Over time, I learnt to focus and I took pleasure in producing better work.",
+              "en": "Over time, I learnt to focus, and I took pleasure in producing better work.",
               "cn": "随着时间的推移，我学会了专注，并从写出更好的作品中获得乐趣。",
               "role": "",
               "audio": "audio/u6/u6-reading/12.mp3",
@@ -7362,280 +6016,6 @@
               "audio": "audio/u6/u6-int-a/15.mp3",
               "start": 66.301,
               "end": 70.716
-            }
-          ]
-        },
-        {
-          "id": "u6-int-b1",
-          "section": "integration",
-          "key": "B1",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 71.759,
-          "lines": [
-            {
-              "en": "Traditional Chinese painting is one of the oldest art forms in the world.",
-              "cn": "中国画是世界上最古老的艺术形式之一。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/01.mp3",
-              "start": 12.543,
-              "end": 17.245
-            },
-            {
-              "en": "The main tools and materials used in this style of painting are brushes, ink and paper or silk.",
-              "cn": "这种绘画使用的主要工具和材料是毛笔、墨以及纸或丝绢。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/02.mp3",
-              "start": 18.265,
-              "end": 25.307
-            },
-            {
-              "en": "In Chinese paintings, there are three popular subjects, landscapes, animals and plants, and people.",
-              "cn": "在中国画中，有三种受欢迎的主题：山水、动植物和人物。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/03.mp3",
-              "start": 26.287,
-              "end": 34.549
-            },
-            {
-              "en": "There are two common methods of traditional Chinese painting.",
-              "cn": "中国传统绘画有两种常见的方法。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/04.mp3",
-              "start": 35.749,
-              "end": 39.27
-            },
-            {
-              "en": "Gongbi is a method that requires very careful and tidy brushwork.",
-              "cn": "工笔是一种需要非常细致整齐笔法的方法。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/05.mp3",
-              "start": 40.351,
-              "end": 45.612
-            },
-            {
-              "en": "It aims more at similarity in form.",
-              "cn": "它更注重形似。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/06.mp3",
-              "start": 46.632,
-              "end": 48.973
-            },
-            {
-              "en": "Xieyi, on the other hand, allows painters to paint more freely.",
-              "cn": "另一方面，写意允许画家更自由地作画。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/07.mp3",
-              "start": 49.8,
-              "end": 54.68
-            },
-            {
-              "en": "In Xieyi paintings, artists quickly draw their thoughts.",
-              "cn": "在写意画中，艺术家迅速画出他们的想法。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/08.mp3",
-              "start": 55.2,
-              "end": 59.88
-            },
-            {
-              "en": "A painting that has long flowing brushwork is most likely a Xieyi painting.",
-              "cn": "具有长而流畅笔法的画很可能是写意画。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/09.mp3",
-              "start": 60.6,
-              "end": 66.44
-            },
-            {
-              "en": "This style of painting aims more at similarity in spirit.",
-              "cn": "这种绘画风格更注重神似。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b1/10.mp3",
-              "start": 67.858,
-              "end": 71.759
-            }
-          ]
-        },
-        {
-          "id": "u6-int-b2",
-          "section": "integration",
-          "key": "B2",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 89.61,
-          "lines": [
-            {
-              "en": "Do you know the painter Vincent van Gogh?",
-              "cn": "你知道画家文森特·梵高吗？",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/01.mp3",
-              "start": 14.482,
-              "end": 18.302
-            },
-            {
-              "en": "Yes, I've seen some of his paintings.",
-              "cn": "知道，我看过一些他的画。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/02.mp3",
-              "start": 19.062,
-              "end": 21.902
-            },
-            {
-              "en": "Aren't they beautiful?",
-              "cn": "它们是不是很美？",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/03.mp3",
-              "start": 22.382,
-              "end": 23.823
-            },
-            {
-              "en": "They're very bright and colourful.",
-              "cn": "它们非常明亮、色彩丰富。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/04.mp3",
-              "start": 24.603,
-              "end": 26.663
-            },
-            {
-              "en": "My favourite is The Starry Night.",
-              "cn": "我最喜欢的是《星月夜》。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/05.mp3",
-              "start": 27.503,
-              "end": 29.883
-            },
-            {
-              "en": "Van Gogh used lots of blues and greys to show the night sky.",
-              "cn": "梵高用了许多蓝色和灰色来表现夜空。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/06.mp3",
-              "start": 30.723,
-              "end": 35.504
-            },
-            {
-              "en": "Oh yes, I love that painting too.",
-              "cn": "哦是的，我也喜欢那幅画。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/07.mp3",
-              "start": 36.684,
-              "end": 39.144
-            },
-            {
-              "en": "Do you like any other painters?",
-              "cn": "你还喜欢其他画家吗？",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/08.mp3",
-              "start": 40.284,
-              "end": 42.125
-            },
-            {
-              "en": "I also love Leonardo da Vinci.",
-              "cn": "我也喜欢列奥纳多·达·芬奇。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/09.mp3",
-              "start": 43.285,
-              "end": 46.405
-            },
-            {
-              "en": "He painted the Mona Lisa, right?",
-              "cn": "他画了《蒙娜丽莎》，对吧？",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/10.mp3",
-              "start": 47.005,
-              "end": 49.185
-            },
-            {
-              "en": "That's right.",
-              "cn": "没错。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/11.mp3",
-              "start": 50.245,
-              "end": 51.046
-            },
-            {
-              "en": "The picture is famous for the lady's smile.",
-              "cn": "这幅画以女士的微笑闻名。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/12.mp3",
-              "start": 51.806,
-              "end": 55.166
-            },
-            {
-              "en": "It's hanging in a museum in Paris.",
-              "cn": "它挂在巴黎的一家博物馆里。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/13.mp3",
-              "start": 55.33,
-              "end": 57.81
-            },
-            {
-              "en": "I'd love to see it one day.",
-              "cn": "我希望有一天能亲眼看到它。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/14.mp3",
-              "start": 58.826,
-              "end": 60.807
-            },
-            {
-              "en": "Do you have any favourite Western painters?",
-              "cn": "你有喜欢的西方画家吗？",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/15.mp3",
-              "start": 61.807,
-              "end": 64.627
-            },
-            {
-              "en": "I like Pablo Picasso, a modern artist from Spain.",
-              "cn": "我喜欢来自西班牙的现代艺术家巴勃罗·毕加索。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/16.mp3",
-              "start": 65.407,
-              "end": 69.348
-            },
-            {
-              "en": "He often used lots of strange shapes to create faces.",
-              "cn": "他经常用许多奇怪的形状来创造面孔。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/17.mp3",
-              "start": 70.088,
-              "end": 73.688
-            },
-            {
-              "en": "Sometimes it can be hard to see the faces unless you use your imagination.",
-              "cn": "有时除非发挥想象力，否则很难看出那些面孔。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/18.mp3",
-              "start": 74.408,
-              "end": 79.389
-            },
-            {
-              "en": "What's your favourite Picasso painting?",
-              "cn": "你最喜欢的毕加索画作是哪幅？",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/19.mp3",
-              "start": 80.029,
-              "end": 82.789
-            },
-            {
-              "en": "The Three Musicians.",
-              "cn": "《三个音乐家》。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/20.mp3",
-              "start": 83.669,
-              "end": 84.989
-            },
-            {
-              "en": "It's a large painting, more than two metres tall and wide.",
-              "cn": "这是一幅大画，高和宽都超过两米。",
-              "role": "",
-              "audio": "audio/u6/u6-int-b2/21.mp3",
-              "start": 85.75,
-              "end": 89.61
             }
           ]
         },
@@ -8318,7 +6698,7 @@
           "duration": 44.67,
           "lines": [
             {
-              "en": "What's your favourite type of film, Daniel?",
+              "en": "What's your favourite type of films, Daniel?",
               "cn": "丹尼尔，你最喜欢哪类电影？",
               "role": "",
               "audio": "audio/u7/u7-welcome-b/01.mp3",
@@ -8601,256 +6981,6 @@
               "audio": "audio/u7/u7-reading/23.mp3",
               "start": 131.108,
               "end": 139.65
-            }
-          ]
-        },
-        {
-          "id": "u7-int-a1",
-          "section": "integration",
-          "key": "A1",
-          "title": "All about films",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 99.212,
-          "lines": [
-            {
-              "en": "The Sunshine Town Film Festival starts this Friday and runs all weekend.",
-              "cn": "阳光镇电影节本周五开始，持续整个周末。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/01.mp3",
-              "start": 19.84,
-              "end": 25.42
-            },
-            {
-              "en": "This three-day event is a wonderful cultural experience that is sure to please local film fans.",
-              "cn": "这个为期三天的活动是一次极好的文化体验，一定会让当地影迷满意。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/02.mp3",
-              "start": 26.36,
-              "end": 33.1
-            },
-            {
-              "en": "Three different cinemas are taking part in this year's festival.",
-              "cn": "三家不同的电影院参加了今年的电影节。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/03.mp3",
-              "start": 34.18,
-              "end": 38.56
-            },
-            {
-              "en": "Olympic Cinema on Olympic Road will show a documentary called Tales of Old Beijing.",
-              "cn": "奥林匹克路上的奥林匹克电影院将放映一部名为《老北京的故事》的纪录片。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/04.mp3",
-              "start": 39.805,
-              "end": 45.646
-            },
-            {
-              "en": "This film is great for people of all ages.",
-              "cn": "这部电影适合各个年龄段的人观看。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/05.mp3",
-              "start": 47.026,
-              "end": 49.706
-            },
-            {
-              "en": "The ticket price for this film is 40 yuan.",
-              "cn": "这部电影的票价是40元。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/06.mp3",
-              "start": 50.806,
-              "end": 53.747
-            },
-            {
-              "en": "At Sunshine Cinema on Sunshine Road, you can watch the exciting film The World of Dinosaurs.",
-              "cn": "在阳光路上的阳光电影院，你可以观看激动人心的电影《恐龙世界》。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/07.mp3",
-              "start": 54.747,
-              "end": 61.448
-            },
-            {
-              "en": "This film is suitable for all ages.",
-              "cn": "这部电影适合所有年龄段的人。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/08.mp3",
-              "start": 62.348,
-              "end": 64.588
-            },
-            {
-              "en": "The ticket price here is also 40 yuan.",
-              "cn": "这里的票价也是40元。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/09.mp3",
-              "start": 65.308,
-              "end": 68.028
-            },
-            {
-              "en": "The third cinema of the festival is ABC Cinema on Forest Road.",
-              "cn": "电影节的第三家电影院是森林路上的ABC电影院。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/10.mp3",
-              "start": 69.188,
-              "end": 74.169
-            },
-            {
-              "en": "This cinema will show the comedy film Road Trip to Shanghai.",
-              "cn": "这家电影院将放映喜剧片《上海之旅》。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/11.mp3",
-              "start": 75.029,
-              "end": 79.13
-            },
-            {
-              "en": "It is suitable for people over 12.",
-              "cn": "它适合12岁以上的人观看。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/12.mp3",
-              "start": 80.27,
-              "end": 82.39
-            },
-            {
-              "en": "The ticket price for this film is usually 60 yuan.",
-              "cn": "这部电影的票价通常是60元。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/13.mp3",
-              "start": 83.35,
-              "end": 86.871
-            },
-            {
-              "en": "However, the cinema offers tickets for 30 yuan on Saturday afternoon so that more people can go.",
-              "cn": "不过，电影院周六下午提供30元的票，以便更多人能去看。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/14.mp3",
-              "start": 87.44,
-              "end": 94.38
-            },
-            {
-              "en": "Don't miss your chance to take part in this year's film festival.",
-              "cn": "不要错过参加今年电影节的机会。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a1/15.mp3",
-              "start": 95.512,
-              "end": 99.212
-            }
-          ]
-        },
-        {
-          "id": "u7-int-a2",
-          "section": "integration",
-          "key": "A2",
-          "title": "All about films",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 86.935,
-          "lines": [
-            {
-              "en": "Keep listening for information about what's on this week at the film festival in Sunshine Town.",
-              "cn": "请继续收听本周阳光镇电影节的上映信息。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/01.mp3",
-              "start": 12.822,
-              "end": 19.423
-            },
-            {
-              "en": "First, Tales of Old Beijing is now on at Olympic Cinema.",
-              "cn": "首先，《老北京的故事》正在奥林匹克电影院上映。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/02.mp3",
-              "start": 20.443,
-              "end": 25.244
-            },
-            {
-              "en": "It's a three-hour documentary about what Beijing was like many years ago.",
-              "cn": "这是一部三小时的纪录片，讲述许多年前北京的样子。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/03.mp3",
-              "start": 26.464,
-              "end": 31.545
-            },
-            {
-              "en": "This film tells the story of a family that once lived in a hutong, so there are lots of peaceful scenes of the hutong.",
-              "cn": "这部电影讲述了一个曾经生活在胡同里的家庭的故事，所以有许多宁静的胡同场景。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/04.mp3",
-              "start": 32.585,
-              "end": 40.567
-            },
-            {
-              "en": "Next, The World of Dinosaurs is now showing at Sunshine Cinema.",
-              "cn": "接下来，《恐龙世界》正在阳光电影院上映。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/05.mp3",
-              "start": 41.767,
-              "end": 46.548
-            },
-            {
-              "en": "It's an amazing science fiction film which brings dinosaurs alive on screen.",
-              "cn": "这是一部令人惊叹的科幻电影，让恐龙在银幕上活了起来。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/06.mp3",
-              "start": 47.408,
-              "end": 52.629
-            },
-            {
-              "en": "It tells the story of a baby dinosaur who is chosen to be the future king of the dinosaur world.",
-              "cn": "它讲述了一只被选为恐龙世界未来之王的恐龙宝宝的故事。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/07.mp3",
-              "start": 53,
-              "end": 60.4
-            },
-            {
-              "en": "Finally, at ABC Cinema, there's a comedy film called Road Trip to Shanghai.",
-              "cn": "最后，在ABC电影院，有一部叫《上海之旅》的喜剧电影。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/08.mp3",
-              "start": 61.59,
-              "end": 67.771
-            },
-            {
-              "en": "It tells the story of two friends who travel to Shanghai for a holiday.",
-              "cn": "它讲述了两个朋友去上海度假的故事。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/09.mp3",
-              "start": 68.792,
-              "end": 73.612
-            },
-            {
-              "en": "Along the way, they have some great adventures and lots of laughs.",
-              "cn": "一路上，他们经历了一些精彩的冒险，笑声不断。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/10.mp3",
-              "start": 74.552,
-              "end": 78.413
-            },
-            {
-              "en": "Although this is a comedy, it also has some exciting action.",
-              "cn": "虽然这是一部喜剧，但也有一些激动人心的动作场面。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/11.mp3",
-              "start": 79.433,
-              "end": 83.374
-            },
-            {
-              "en": "Thanks for listening.",
-              "cn": "感谢收听。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/12.mp3",
-              "start": 84.214,
-              "end": 85.194
-            },
-            {
-              "en": "And happy film watching.",
-              "cn": "祝观影愉快。",
-              "role": "",
-              "audio": "audio/u7/u7-int-a2/13.mp3",
-              "start": 85.614,
-              "end": 86.935
             }
           ]
         },
@@ -9446,7 +7576,7 @@
               "end": 14.915
             },
             {
-              "en": "\"Eight, seven ...\" Johnsy was counting, and a little later, \"... six ...\" in a voice still lower.",
+              "en": "\"Eight, seven …\" Johnsy was counting, and a little later, \"… six …\" in a voice still lower.",
               "cn": "“八、七……”琼西在数着，过了一会儿，“……六……”声音更低了。",
               "role": "",
               "audio": "audio/u8/u8-reading/04.mp3",
@@ -9929,288 +8059,6 @@
               "audio": "audio/u8/u8-int-a/26.mp3",
               "start": 71.424,
               "end": 73.515
-            }
-          ]
-        },
-        {
-          "id": "u8-int-b1",
-          "section": "integration",
-          "key": "B1",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 97.127,
-          "lines": [
-            {
-              "en": "In the history of literature, many writers have written about nature.",
-              "cn": "在文学史上，许多作家都写过自然。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/01.mp3",
-              "start": 14.461,
-              "end": 19.261
-            },
-            {
-              "en": "Let's look at three examples.",
-              "cn": "我们来看三个例子。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/02.mp3",
-              "start": 20.481,
-              "end": 22.602
-            },
-            {
-              "en": "The great Chinese writer, Zhu Ziqing, wrote many works about nature, such as Moonlight Over the Lotus Pond.",
-              "cn": "伟大的中国作家朱自清写过许多关于自然的作品，比如《荷塘月色》。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/03.mp3",
-              "start": 23.11,
-              "end": 33.84
-            },
-            {
-              "en": "His writings are full of strong feelings and images of nature.",
-              "cn": "他的作品充满强烈的情感和自然的意象。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/04.mp3",
-              "start": 35.583,
-              "end": 40.483
-            },
-            {
-              "en": "He was a master of language.",
-              "cn": "他是语言大师。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/05.mp3",
-              "start": 41.823,
-              "end": 43.943
-            },
-            {
-              "en": "He was able to paint beautiful images in his unique style.",
-              "cn": "他能用独特的风格描绘美丽的意象。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/06.mp3",
-              "start": 45.423,
-              "end": 50.124
-            },
-            {
-              "en": "Another example is Henry David Thoreau, an American writer.",
-              "cn": "另一个例子是美国作家亨利·戴维·梭罗。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/07.mp3",
-              "start": 51.444,
-              "end": 54.764
-            },
-            {
-              "en": "He once lived in a quiet forest for more than two years.",
-              "cn": "他曾在安静的森林里住了两年多。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/08.mp3",
-              "start": 57.36,
-              "end": 62.08
-            },
-            {
-              "en": "There, he wrote his most famous work, Walden.",
-              "cn": "在那里，他写下了他最著名的作品《瓦尔登湖》。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/09.mp3",
-              "start": 63.304,
-              "end": 67.685
-            },
-            {
-              "en": "In this book, Thoreau talks about his love for nature and the importance of nature in our lives.",
-              "cn": "在这本书中，梭罗谈到了他对自然的热爱以及自然在我们生活中的重要性。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/10.mp3",
-              "start": 69.325,
-              "end": 76.885
-            },
-            {
-              "en": "The English poet, William Wordsworth, is another writer who was moved by nature.",
-              "cn": "英国诗人威廉·华兹华斯是另一位被自然打动的作家。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/11.mp3",
-              "start": 79.446,
-              "end": 85.806
-            },
-            {
-              "en": "His writings show his great respect for the power of nature, and his love for nature.",
-              "cn": "他的作品表现出他对自然力量的极大敬畏，以及对自然的热爱。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/12.mp3",
-              "start": 87.386,
-              "end": 93.147
-            },
-            {
-              "en": "He believed we could learn so much from the natural world.",
-              "cn": "他相信我们能从自然界学到很多。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b1/13.mp3",
-              "start": 93.167,
-              "end": 97.127
-            }
-          ]
-        },
-        {
-          "id": "u8-int-b2",
-          "section": "integration",
-          "key": "B2",
-          "title": "",
-          "note": {
-            "en": "",
-            "cn": ""
-          },
-          "duration": 112.645,
-          "lines": [
-            {
-              "en": "Mr Wu, what makes a good piece of literature?",
-              "cn": "吴老师，什么成就一篇好文学作品？",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/01.mp3",
-              "start": 12.09,
-              "end": 16.11
-            },
-            {
-              "en": "Great literature usually has three key qualities.",
-              "cn": "伟大的文学通常有三个关键特质。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/02.mp3",
-              "start": 18.621,
-              "end": 22.461
-            },
-            {
-              "en": "First, good literature should describe feelings and problems that are common to everyone.",
-              "cn": "首先，好的文学应该描写人人共有的情感和问题。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/03.mp3",
-              "start": 23.261,
-              "end": 30.741
-            },
-            {
-              "en": "Think about the play Romeo and Juliet by William Shakespeare.",
-              "cn": "想想威廉·莎士比亚的戏剧《罗密欧与朱丽叶》。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/04.mp3",
-              "start": 32.602,
-              "end": 37.842
-            },
-            {
-              "en": "People in many different countries have been able to connect with this love story over many years.",
-              "cn": "许多不同国家的人们多年来都能与这个爱情故事产生共鸣。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/05.mp3",
-              "start": 39.562,
-              "end": 46.542
-            },
-            {
-              "en": "Okay, I see.",
-              "cn": "好的，我明白了。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/06.mp3",
-              "start": 49.542,
-              "end": 50.982
-            },
-            {
-              "en": "Second, good literature is an art form of language.",
-              "cn": "其次，好的文学是语言的艺术形式。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/07.mp3",
-              "start": 53.723,
-              "end": 58.083
-            },
-            {
-              "en": "Great writers use language as a tool to show their thoughts and feelings.",
-              "cn": "伟大的作家用语言作为工具来表达他们的思想和情感。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/08.mp3",
-              "start": 59.963,
-              "end": 65.003
-            },
-            {
-              "en": "As well as the natures of their characters.",
-              "cn": "以及他们人物的性格。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/09.mp3",
-              "start": 64.72,
-              "end": 68.2
-            },
-            {
-              "en": "Like Ernest Hemingway.",
-              "cn": "比如欧内斯特·海明威。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/10.mp3",
-              "start": 70.583,
-              "end": 72.063
-            },
-            {
-              "en": "In his novel The Old Man and the Sea, he uses simple words and short sentences.",
-              "cn": "在他的小说《老人与海》中，他使用简单的词汇和短句。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/11.mp3",
-              "start": 73.303,
-              "end": 80.164
-            },
-            {
-              "en": "But they are really powerful.",
-              "cn": "但它们非常有力量。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/12.mp3",
-              "start": 80.944,
-              "end": 82.844
-            },
-            {
-              "en": "This shows the old man's strong character.",
-              "cn": "这展现了老人坚强的性格。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/13.mp3",
-              "start": 83.984,
-              "end": 86.824
-            },
-            {
-              "en": "Yes, exactly.",
-              "cn": "是的，正是如此。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/14.mp3",
-              "start": 88.564,
-              "end": 89.964
-            },
-            {
-              "en": "What's the last quality?",
-              "cn": "最后一个特质是什么？",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/15.mp3",
-              "start": 90.06,
-              "end": 93.15
-            },
-            {
-              "en": "It should last a long time.",
-              "cn": "它应该经久不衰。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/16.mp3",
-              "start": 95.604,
-              "end": 97.285
-            },
-            {
-              "en": "Li Bai and Du Fu, for example, are both writers who lived in the 8th century.",
-              "cn": "例如，李白和杜甫都是生活在8世纪的作家。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/17.mp3",
-              "start": 98.045,
-              "end": 104.605
-            },
-            {
-              "en": "Their poems have lasted for more than a thousand years.",
-              "cn": "他们的诗歌已经流传了一千多年。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/18.mp3",
-              "start": 105.805,
-              "end": 109.545
-            },
-            {
-              "en": "People still read them today.",
-              "cn": "今天人们仍在读他们的作品。",
-              "role": "",
-              "audio": "audio/u8/u8-int-b2/19.mp3",
-              "start": 110.785,
-              "end": 112.645
             }
           ]
         },
