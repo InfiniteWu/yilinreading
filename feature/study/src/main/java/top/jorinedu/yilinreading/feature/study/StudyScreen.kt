@@ -90,6 +90,7 @@ fun StudyScreen(
     onCycleMask: () -> Unit,
     onCycleFont: () -> Unit,
     onPlayWord: (Int) -> Unit,
+    onPlayWordExample: (Word) -> Unit,
     onWordClick: (Word) -> Unit,
     onDismissWordSheet: () -> Unit,
     onToggleWordPlayAll: () -> Unit,
@@ -198,7 +199,7 @@ fun StudyScreen(
                 else -> Column(Modifier.fillMaxSize()) {
                     SectionTabs(state.sections, state.selectedSection, onSectionSelect)
                     if (state.isWordsTab) {
-                        WordsContent(state, onPlayWord, onWordClick, onToggleWordPlayAll, onToggleDictation)
+                        WordsContent(state, onPlayWord, onPlayWordExample, onWordClick, onToggleWordPlayAll, onToggleDictation)
                     } else {
                         PartChips(state.parts, state.selectedPartId, onPartSelect)
                         LinesContent(state, onLineClick, onWordClick, requestShadowing)
@@ -208,8 +209,12 @@ fun StudyScreen(
         }
     }
 
-    if (state.wordSheet != null) {
-        WordSheet(word = state.wordSheet, onDismiss = onDismissWordSheet)
+    state.wordSheet?.let { sheetWord ->
+        WordSheet(
+            word = sheetWord,
+            onDismiss = onDismissWordSheet,
+            onPlayExample = { onPlayWordExample(sheetWord) },
+        )
     }
 
     if (shadowingState.visible) {
@@ -403,6 +408,7 @@ private fun LineRow(
 private fun WordsContent(
     state: StudyUiState,
     onPlayWord: (Int) -> Unit,
+    onPlayWordExample: (Word) -> Unit,
     onWordClick: (Word) -> Unit,
     onToggleWordPlayAll: () -> Unit,
     onToggleDictation: () -> Unit,
@@ -440,6 +446,7 @@ private fun WordsContent(
                     dictation = dictation,
                     onClick = { onWordClick(word) },
                     onPlay = { onPlayWord(index) },
+                    onPlayExample = { onPlayWordExample(word) },
                 )
                 HorizontalDivider(color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f))
             }
@@ -454,6 +461,7 @@ private fun WordRow(
     dictation: Boolean,
     onClick: () -> Unit,
     onPlay: () -> Unit,
+    onPlayExample: () -> Unit,
 ) {
     Row(
         modifier = Modifier
@@ -491,13 +499,29 @@ private fun WordRow(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             if (!dictation && word.example.isNotBlank()) {
-                Text(
-                    text = word.example,
-                    fontSize = 13.sp,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f),
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        text = word.example,
+                        fontSize = 13.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f),
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f),
+                    )
+                    if (word.exampleAudio.isNotBlank()) {
+                        IconButton(
+                            onClick = onPlayExample,
+                            modifier = Modifier.size(32.dp),
+                        ) {
+                            Icon(
+                                Icons.Filled.PlayArrow,
+                                contentDescription = "播放例句",
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(18.dp),
+                            )
+                        }
+                    }
+                }
             }
         }
         TextButton(
@@ -509,7 +533,7 @@ private fun WordRow(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun WordSheet(word: Word, onDismiss: () -> Unit) {
+private fun WordSheet(word: Word, onDismiss: () -> Unit, onPlayExample: () -> Unit) {
     ModalBottomSheet(onDismissRequest = onDismiss) {
         Column(
             modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(bottom = 32.dp),
@@ -523,7 +547,26 @@ private fun WordSheet(word: Word, onDismiss: () -> Unit) {
             Text(word.cn, fontSize = 16.sp, color = MaterialTheme.colorScheme.onSurface)
             if (word.example.isNotBlank()) {
                 Spacer(Modifier.height(6.dp))
-                Text("例句", fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        "例句",
+                        fontSize = 12.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.weight(1f),
+                    )
+                    if (word.exampleAudio.isNotBlank()) {
+                        IconButton(
+                            onClick = onPlayExample,
+                            modifier = Modifier.size(36.dp),
+                        ) {
+                            Icon(
+                                Icons.Filled.PlayArrow,
+                                contentDescription = "播放例句",
+                                tint = MaterialTheme.colorScheme.primary,
+                            )
+                        }
+                    }
+                }
                 Text(word.example, fontSize = 15.sp)
             }
         }

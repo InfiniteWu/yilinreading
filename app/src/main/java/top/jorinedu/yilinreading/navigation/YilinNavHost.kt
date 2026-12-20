@@ -129,6 +129,7 @@ fun YilinNavHost(container: AppContainer) {
                 onCycleMask = viewModel::cycleMaskMode,
                 onCycleFont = viewModel::cycleFontScale,
                 onPlayWord = viewModel::playWord,
+                onPlayWordExample = viewModel::playWordExample,
                 onWordClick = viewModel::onWordClick,
                 onDismissWordSheet = viewModel::dismissWordSheet,
                 onToggleWordPlayAll = viewModel::toggleWordPlayAll,

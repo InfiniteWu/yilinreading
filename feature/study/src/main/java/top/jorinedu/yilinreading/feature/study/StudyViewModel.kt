@@ -306,6 +306,14 @@ class StudyViewModel(
         audioPlayer.playOne(uriFor(word.audio))
     }
 
+    /** 播放生词例句音频（与单词发音分开）。 */
+    fun playWordExample(word: Word) {
+        stopWordLoop()
+        cancelSequence(stopPlayer = true)
+        if (word.exampleAudio.isBlank()) return
+        audioPlayer.playOne(uriFor(word.exampleAudio))
+    }
+
     fun onWordClick(word: Word) {
         _state.update { it.copy(wordSheet = word) }
     }
