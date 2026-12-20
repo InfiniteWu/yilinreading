@@ -22,8 +22,8 @@ android {
         applicationId = "top.jorinedu.yilinreading"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
-        versionCode = 4
-        versionName = "0.4beta"
+        versionCode = 5
+        versionName = "0.5beta"
     }
 
     buildFeatures {
